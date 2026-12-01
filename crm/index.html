@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProfitLane founder workspace for customer discovery, outreach and pilot research.">
+  <title>ProfitLane — Founder CRM</title>
+  <link rel="stylesheet" href="../brand/brand.css">
+  <link rel="stylesheet" href="crm.css">
+  <script src="seed-data.js" defer></script>
+  <script src="crm.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to workspace</a>
+<aside class="sidebar" aria-label="Workspace navigation">
+  <a class="identity" href="index.html" aria-label="ProfitLane CRM home"><img src="../brand/logo.svg" alt="ProfitLane" width="220" height="56"></a>
+  <p class="rail-label">FOUNDER WORKSPACE</p>
+  <nav aria-label="Main navigation">
+    <button data-view="dashboard" aria-current="page"><span aria-hidden="true">◫</span> Overview</button>
+    <button data-view="prospects"><span aria-hidden="true">☷</span> Prospects <span id="nav-count" class="nav-count">25</span></button>
+    <button data-view="followups"><span aria-hidden="true">◷</span> Follow-ups</button>
+    <button data-view="insights"><span aria-hidden="true">›</span> Product Insights</button>
+  </nav>
+  <div class="rail-bottom">
+    <p>Made for dispatchers<br>by dispatchers.</p>
+    <p class="rail-note">A local space to listen,<br>learn and build relationships.</p>
+    <button id="export-data">Export backup ↓</button>
+    <button id="reset-data">Reset Demo Data</button>
+    <span id="storage-state">Stored in this browser only</span>
+  </div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><span>ProfitLane <span aria-hidden="true">/</span> Customer discovery</span><span class="prototype">Local prototype · No messages sent</span></header>
+  <main id="main" tabindex="-1">
+    <div id="storage-warning" class="alert" role="alert" hidden></div>
+    <div class="page-heading"><div><p class="kicker" id="page-kicker">BUILD RELATIONSHIPS. LEARN WHAT MATTERS.</p><h1 id="page-title">Your next move, in view.</h1><p id="page-description">Meet the dispatchers who can help shape ProfitLane.</p></div><button id="add-prospect" class="btn primary">＋ Add prospect</button></div>
+    <div id="view-content"></div>
+    <footer class="workspace-footer"><strong>People first. Better information. Your call.</strong><p>Prospect information is based on publicly available business information. Inclusion does not imply endorsement, interest, or an existing relationship with ProfitLane. Verify contact information before outreach.</p><p>ProfitLane Internal Lead-Fit Scores are internal assessments, not business ratings or predictions of purchase. Product concepts are in development and do not guarantee higher rates or profits.</p><button id="score-help" class="text-btn">How lead-fit scoring works ›</button></footer>
+  </main>
+</div>
+<dialog id="prospect-dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+<dialog id="help-dialog" aria-labelledby="help-title"><div class="dialog-head"><div><p class="kicker">TRANSPARENT BY DESIGN</p><h2 id="help-title">ProfitLane Internal Lead-Fit Score</h2></div><button class="icon-btn" data-close="help-dialog" aria-label="Close score explanation">×</button></div><div class="dialog-body"><p>An internal way to organize research and outreach. It is not an objective rating of a business, a purchase prediction, or the proposed load score.</p><div id="score-criteria"></div><p>90–100 Exceptional Fit · 80–89 Strong Fit · 70–79 Good Fit · 60–69 Moderate Fit · Below 60 Lower Priority.</p><p>The first 11 seed scores were supplied by the project owner and are labeled as supplied assessments. Remaining scores use documented criteria from the supplied descriptions. Missing evidence earns no points. You can review the criteria or enter a manual score with a reason as you learn more.</p><p>Priority is a separate outreach decision: A+ highest priority; A strong; B+ above-average; B worth pursuing; C lower priority. Pipeline stages record actual progress. Changing a score does not change either.</p></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="alert">Enable JavaScript to use this local CRM. It does not contact external services.</p></noscript>
+</body>
+</html>

@@ -7,14 +7,15 @@ import csv, json
 ROOT = Path(__file__).resolve().parent
 # title, pillar, hook, format, main message, caption, CTA
 ideas = [
-    ('What’s missing from the offer?',
+    ('AI on the dispatcher’s side',
      'Brand awareness',
-     'What would you ask before you book?',
-     'Desk-side conversation with Angel and an overhead checklist reveal',
-     'Angel opens with pickup miles and appointment times, then explains why he wants to build a tool that '
-     'supports independent dispatchers during that review.',
-     'Meet Angel and the dispatch questions behind ProfitLane. In development.',
-     'Follow @profitlane.dispatch for load-review tips and development updates.'),
+     'Where should AI help dispatchers?',
+     'Angel to camera with two paper concept cards',
+     'Angel explains how ProfitLane aims to put AI on the dispatcher’s side of a broker conversation. '
+     'Lead with proposed AI system tracking for identifying logistics companies that use AI in broker '
+     'communications, then introduce the proposed 1–100 load recommendation. The dispatcher decides how to proceed.',
+     'In development. Angel explains why ProfitLane is exploring AI system tracking and load recommendations for dispatchers.',
+     'Follow @profitlane.dispatch and tell Angel when you’d want a person on the other end.'),
     ('Your first call is to the truck',
      'Engagement',
      'What do you confirm with the driver first?',
@@ -23,15 +24,15 @@ ideas = [
      'loads.',
      'Before the search, get clear on where and when the truck is ready.',
      'Which detail do you confirm first?'),
-    ('The miles before the load',
+    ('Why deadhead belongs in a load score',
      'Education',
-     'Did you count the miles to pickup?',
-     'Overhead route strip and calculator reveal',
-     'Show how adding pre-pickup deadhead changes revenue per mile. In the illustrative calculation, $1,200 across '
-     '500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through '
-     'delivery.',
-     'Illustrative calculation. The empty drive changes what the offer pays per mile driven.',
-     'Save the total-miles check for your next load review.'),
+     'Would your load score count deadhead?',
+     'Angel’s tabletop route and calculator reveal',
+     'Angel shows why he wants pre-pickup deadhead included in the proposed 1–100 load recommendation. '
+     'In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. '
+     'With 100 deadhead miles, it’s $2.00 per total mile through delivery.',
+     'Illustrative calculation. Angel shows why empty miles matter to the load recommendation concept. In development.',
+     'Save the total-miles check and tell Angel what else you’d want to see alongside a score.'),
     ('Can this truck haul it?',
      'Industry tips',
      'Pallet count is only one part of the fit check.',
@@ -261,8 +262,16 @@ for i,(title,category,hook,fmt,msg,caption,cta) in enumerate(ideas):
 # Original creative treatments. All lines for Angel are draft dialogue for his approval,
 # based on his stated vision, not historical quotations or invented experiences.
 creative = [
-    dict(concept='Angel flips the offer checklist to reveal the questions behind ProfitLane.', purpose='Introduce the project through the work independent dispatchers do before booking.', cast='Angel speaks across the desk to the viewer.', props='Blank checklist, paper route arrow, notebook and approved logo.', setup='Use a desk-height master shot with overhead inserts on the checklist.'),
-    dict(concept='The empty leg slides into frame and changes the calculation.', purpose='Include pre-pickup deadhead when comparing revenue per mile through delivery.', cast='One host narrates a tabletop walkthrough.', props='Two route strips, pickup pin, marker and calculator.', setup='Film overhead. Keep the illustrative calculation label visible whenever figures appear.'),
+    dict(concept='Angel puts two questions on the dispatch desk: who’s on the other end, and what does the load look like for this truck?',
+         purpose='Lead with Angel’s proposed use of AI in broker communication and introduce the load recommendation.',
+         cast='Angel speaks directly to the viewer.',
+         props='Two paper cards labeled AI SYSTEM TRACKING and LOAD RECOMMENDATION, plus paper call and route icons.',
+         setup='Film Angel at eye level with overhead inserts. Keep IN DEVELOPMENT visible while discussing either concept. Use unlabeled paper icons for the broker and dispatcher.'),
+    dict(concept='Angel slides the empty leg into frame and shows why it belongs in a load review.',
+         purpose='Show one proposed load recommendation input by calculating revenue per mile with and without pre-pickup deadhead.',
+         cast='Angel speaks to camera and narrates the tabletop math.',
+         props='Two route strips, pickup pin, marker, calculator and a paper IN DEVELOPMENT card.',
+         setup='Film Angel at eye level and cut to the overhead route. Keep ILLUSTRATIVE CALCULATION visible whenever sample figures appear. Label the proposed score IN DEVELOPMENT and show only the proposed range.'),
     dict(concept='The viewer guesses what remains as expense cards slide into the payment.', purpose='Distinguish payment, a partial remainder and actual take-home pay.', cast='Helper’s hands and a conversational helper voiceover. Angel does not appear.', props='Paper $1,200 payment card, removable $400 fuel / $50 toll / $300 allocated-cost cards, folded question flap, calculator.', setup='Film overhead on off-white paper. Build each calculation in camera; use a phone editor only for counters and a two-second countdown. Keep the illustrative label visible whenever calculation figures appear.'),
     dict(concept='A client-to-client conversation about what Angel would tell a newer dispatcher.', purpose='Connect Angel’s trucking background and his priorities for newer dispatchers to the project.', cast='Angel answers across the desk. Let him describe his approximately eight years in trucking in his own words once he confirms the wording.', props='Notebook, blank review cards and phone stand.', setup='Film at eye level. Treat the lines as interview prompts and use Angel’s approved wording for his background and answers.'),
     dict(concept='A toy truck crosses a paper route while fuel counters fill a cup.', purpose='Show where estimated gallons and fuel cost come from, with units visible.', cast='Helper’s hands and natural voiceover; optional helper face for the opening. Angel does not appear.', props='Toy truck or folded paper truck, 600-mile route strip, ten paper tokens marked 10 gallons each, empty clear cup, calculator, $4-per-gallon card.', setup='Film overhead for movement and a side close-up for the cup. Tokens are symbols; use no liquids, fuel, driving footage or real route claim. Keep the illustrative label visible whenever calculation figures appear.'),
@@ -275,22 +284,22 @@ creative = [
 # End time, exact role-labeled dialogue, action, overlay, camera, transition/graphics, sound.
 filming = [
     [
-        (3, [('Angel', 'What would you ask before you book?')], 'Angel flips over a blank load-review checklist.', 'Before you book', 'Tight insert on the flip, then Angel at the desk.', 'Cut on the card movement.', 'Open on Angel’s voice.'),
-        (15, [('Angel', 'I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.')], 'Draw an empty leg leading into the pickup pin.', 'Where is the truck empty?', 'Overhead checklist insert.', 'Underline miles to pickup in amber.', 'Leave a beat for the route to read.'),
-        (28, [('Angel', 'Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.')], 'Put an appointment card next to a truck availability card.', 'Can the driver make the window?', 'Desk-height close-up.', 'Cut as the cards meet.', 'Keep the tone conversational.'),
-        (41, [('Angel', 'That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.')], 'Angel turns the checklist toward the viewer.', 'Independent dispatchers first', 'Eye-level desk shot.', 'Keep the checklist in the foreground.', 'Speak as if answering one person at the desk.'),
-        (53, [('Angel', 'I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.')], 'Show two paper concept tabs next to the checklist.', 'Proposed concepts • In development', 'Quick overhead insert, then back to Angel.', 'Keep the development label visible while tabs are on screen.', 'Read the ideas without a sales cadence.'),
-        (63, [('Angel', 'Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.')], 'Angel taps the checklist header.', 'Miles • time • expenses', 'Desk-height close-up.', 'Reveal the words one at a time.', 'Keep the paper taps below the voice.'),
-        (73, [('Angel', 'Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?')], 'Angle the checklist toward the viewer with a blank top line.', '@profitlane.dispatch', 'Return to the opening shot.', 'Hold the blank line before looping to the flip.', 'End on room tone.'),
+        (3, [('Angel', 'Where should AI help dispatchers?')], 'Angel looks into the phone camera and puts the first paper card on the desk.', 'AI on the dispatcher’s side', 'Eye-level close-up.', 'Open on Angel and cut to the card.', 'Start on Angel’s voice.'),
+        (15, [('Angel', 'If a broker’s messages or rate replies are automated, would that change how you follow up? That decision is why I’m exploring AI system tracking for ProfitLane.')], 'Place a paper message icon between two unnamed sides of a conversation.', 'Proposed AI system tracking • In development', 'Quick overhead insert, then back to Angel.', 'Underline follow up in amber.', 'Give the question a short pause.'),
+        (28, [('Angel', 'The idea is to help dispatchers identify logistics companies that use AI to communicate or negotiate with them. Then you can decide who you want to work with.')], 'Angel points to the concept card and leaves room for a follow-up question.', 'Identify AI use in broker communication', 'Desk-height close-up.', 'Hold the paper label beside the message icon.', 'Keep the delivery conversational.'),
+        (41, [('Angel', 'That’s what I mean by putting AI on the dispatcher’s side. If you need someone to confirm a pickup exception or talk through a rate, you choose how to follow up.')], 'Write pickup exceptions and rate questions on a blank note.', 'Pickup exceptions • Rate questions', 'Overhead on the note, then eye level.', 'Reveal the two questions one at a time.', 'Use a natural pause between examples.'),
+        (54, [('Angel', 'I’m also exploring a one-to-one-hundred load recommendation. I want it to consider what the load pays and what the truck has to do to make the trip.')], 'Place the load recommendation card next to the route icon.', 'Proposed 1–100 recommendation • In development', 'Overhead insert.', 'Place the second concept card separately from AI system tracking.', 'Give the range a short reading beat.'),
+        (66, [('Angel', 'Both ideas are in development. The dispatcher makes the call. Next I’ll show you why the miles to pickup belong in that load review.')], 'Move the empty route strip beside the recommendation card.', 'Next up • The miles to pickup', 'Desk-height close-up.', 'End the insert on the route strip.', 'Keep the emphasis on the next practical question.'),
+        (76, [('Angel', 'When would you want a person on the other end of a broker conversation? Tell me what you’d ask them.')], 'Angel turns the blank follow-up note toward the viewer.', '@profitlane.dispatch', 'Return to the opening shot.', 'Hold on the question before ending.', 'End on room tone.'),
     ],
     [
-        (3, [('Host', 'Did you count the miles to pickup?')], 'Slide the empty route strip up to the pickup pin.', 'Illustrative calculation', 'Close overhead.', 'Cut on the two strips meeting.', 'Use one paper tap.'),
-        (15, [('Host', 'Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.')], 'Place the payment above the loaded strip and write the division.', '$1,200 ÷ 500 loaded mi = $2.40/loaded mi', 'Locked overhead.', 'Hold the units beside the result.', 'Read the units out loud.'),
-        (28, [('Host', 'Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.')], 'Unfold the strip before pickup and mark its start as truck empty.', '100 deadhead miles to pickup', 'Wider overhead shot.', 'Reveal the extra strip before showing the sum.', 'Pause between the question and the mileage.'),
-        (41, [('Host', 'Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.')], 'Join the strips and write the total underneath.', '100 + 500 = 600 total miles', 'Top down with both ends visible.', 'Hold the equation in the same frame as the route.', 'Use one marker sound.'),
-        (54, [('Host', 'Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.')], 'Place the two results side by side.', '$1,200 ÷ 600 mi = $2.00/total mi', 'Close-up on both units.', 'Underline total miles on the second result.', 'Leave a short reading pause.'),
-        (67, [('Host', 'On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.')], 'Point to the route start and pickup pin.', 'Confirm empty location and pickup', 'Overhead with a quick eye-level insert.', 'Trace the route with a pencil.', 'Deliver as a tip someone could use at the desk.'),
-        (78, [('Host', 'Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?')], 'Leave both route strips and the pickup pin visible.', 'Where is the truck empty?', 'Return to the opening crop.', 'Reset the empty strip for the loop.', 'Finish on the question.'),
+        (3, [('Angel', 'Would your load score count deadhead?')], 'Angel slides the empty route strip up to the pickup pin.', 'Deadhead • Miles to pickup', 'Eye level, then close overhead.', 'Cut on the two strips meeting.', 'Use one paper tap.'),
+        (15, [('Angel', 'I want the ProfitLane recommendation to count those miles. The score is in development. Here’s an illustrative calculation you can do yourself.')], 'Show the paper concept card, then clear it to bring in the calculator.', 'Proposed load score • In development', 'Desk-height close-up into overhead.', 'Switch to the illustrative label before revealing the figures.', 'Leave a short pause before the math.'),
+        (28, [('Angel', 'Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile. Now check where the truck will be empty.')], 'Place the payment above the loaded strip and write the division.', '$1,200 ÷ 500 loaded mi = $2.40/loaded mi', 'Locked overhead.', 'Hold the units beside the result.', 'Read the units out loud.'),
+        (41, [('Angel', 'In this calculation, pickup is another hundred miles away. That’s six hundred miles from the truck’s empty location through delivery.')], 'Unfold and join the route strips, then write the total.', '100 + 500 = 600 total miles', 'Top down with both ends visible.', 'Hold the equation alongside the route.', 'Use one marker sound.'),
+        (54, [('Angel', 'Divide the same payment by six hundred and you get two dollars per total mile in revenue. That still needs to cover fuel and the rest of the trip costs.')], 'Place the two results side by side.', '$1,200 ÷ 600 mi = $2.00/total mi', 'Close-up on both units.', 'Underline total miles on the second result.', 'Leave a short reading pause.'),
+        (67, [('Angel', 'That’s why deadhead belongs alongside pay in the proposed score. Confirm where and when the truck empties, then check the route to pickup before you decide.')], 'Point to the route start and pickup pin.', 'Proposed input • Pre-pickup deadhead', 'Overhead with a quick eye-level insert.', 'Trace the route with a pencil.', 'Deliver as advice someone can use on their next offer.'),
+        (78, [('Angel', 'Save this for your next load review. What else would you want to see alongside a score before making the call?')], 'Angel turns back to the viewer with the route in frame.', 'What else would you check?', 'Return to the opening crop.', 'Reset the empty strip for the loop.', 'Finish on the question.'),
     ],
     [
         (3, [('Host', 'Twelve hundred. How much stays?')], 'Hands cover a folded remainder flap under a $1,200 payment card.', 'Illustrative expense calculation', 'Overhead close-up; no presenter introduction.', 'Quick push-in made by moving the phone slightly closer in a second take.', 'Paper tap marks the hook.'),
@@ -395,7 +404,7 @@ s="""# First ten TikTok videos · creative filming scripts
 
 These are complete draft scripts with role-labeled dialogue and timed storyboards. **SAY** contains the words to record; read only your role's lines. Camera, action, edit, sound and overlay instructions are not spoken. Timecodes are elapsed minutes:seconds and are planned edit timings, not measured footage. Rehearse at a natural pace and adjust boundaries without rushing; countdowns and reveals include short visual holds.
 
-Angel speaks in videos **1, 4, 6 and 10**. Use his lines as draft prompts and confirm his background wording with him before filming. Videos **2 and 7** walk viewers through miles and broker-call wording. Videos **3, 5 and 8** use labeled illustrations to explain expenses, fuel and deadhead. Video **9** uses paper cards to explain two proposed concepts.
+Angel speaks in videos **1, 2, 4, 6 and 10**. Video **1** explains his reasons for incorporating AI, and **2** shows why deadhead matters to the proposed recommendation. Use his lines as draft prompts and confirm his background wording with him before filming. Video **7** walks viewers through broker-call wording. Videos **3, 5 and 8** use labeled illustrations to explain expenses, fuel and deadhead. Video **9** uses paper cards to explain two proposed concepts.
 
 ## Small-business production kit
 

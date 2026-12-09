@@ -4,7 +4,7 @@
 
 These are complete draft scripts with role-labeled dialogue and timed storyboards. **SAY** contains the words to record; read only your role's lines. Camera, action, edit, sound and overlay instructions are not spoken. Timecodes are elapsed minutes:seconds and are planned edit timings, not measured footage. Rehearse at a natural pace and adjust boundaries without rushing; countdowns and reveals include short visual holds.
 
-Angel speaks in videos **1, 4, 6 and 10**. Use his lines as draft prompts and confirm his background wording with him before filming. Videos **2 and 7** walk viewers through miles and broker-call wording. Videos **3, 5 and 8** use labeled illustrations to explain expenses, fuel and deadhead. Video **9** uses paper cards to explain two proposed concepts.
+Angel speaks in videos **1, 2, 4, 6 and 10**. Video **1** explains his reasons for incorporating AI, and **2** shows why deadhead matters to the proposed recommendation. Use his lines as draft prompts and confirm his background wording with him before filming. Video **7** walks viewers through broker-call wording. Videos **3, 5 and 8** use labeled illustrations to explain expenses, fuel and deadhead. Video **9** uses paper cards to explain two proposed concepts.
 
 ## Small-business production kit
 
@@ -18,8 +18,8 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 ## Video index and format balance
 
-1. **What’s missing from the offer?** — Desk-side conversation with Angel and an overhead checklist reveal · About 73 seconds
-2. **The miles before the load** — Overhead route strip and calculator reveal · About 78 seconds
+1. **AI on the dispatcher’s side** — Angel to camera with two paper concept cards · About 76 seconds
+2. **Why deadhead belongs in a load score** — Angel’s tabletop route and calculator reveal · About 78 seconds
 3. **Where the load payment goes** — Hands-only expense-card reveal · About 82 seconds
 4. **Angel’s first questions for a new dispatcher** — Client-to-client founder Q&A at the desk · About 75 seconds
 5. **Fuel math you can check** — Desk-side route and fuel-token demonstration · About 77 seconds
@@ -29,175 +29,175 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 9. **Two questions behind ProfitLane** — Overhead paper concept walkthrough · About 90 seconds
 10. **What Angel confirms before saying yes** — Angel desk Q&A with an unanswered-field reveal · About 77 seconds
 
-## 1. What’s missing from the offer?
+## 1. AI on the dispatcher’s side
 
 **Draft slot:** Day 1 · 2026-11-09
 
-**Target length:** About 73 seconds · 147 spoken words plus visual holds
+**Target length:** About 76 seconds · 162 spoken words plus visual holds
 
-**Creative concept:** Angel flips the offer checklist to reveal the questions behind ProfitLane.
+**Creative concept:** Angel puts two questions on the dispatch desk: who’s on the other end, and what does the load look like for this truck?
 
-**Purpose:** Introduce the project through the work independent dispatchers do before booking.
+**Purpose:** Lead with Angel’s proposed use of AI in broker communication and introduce the load recommendation.
 
-**Who appears / roles:** Angel speaks across the desk to the viewer.
+**Who appears / roles:** Angel speaks directly to the viewer.
 
-**Props / materials:** Blank checklist, paper route arrow, notebook and approved logo.
+**Props / materials:** Two paper cards labeled AI SYSTEM TRACKING and LOAD RECOMMENDATION, plus paper call and route icons.
 
-**Low-budget setup:** Use a desk-height master shot with overhead inserts on the checklist.
+**Low-budget setup:** Film Angel at eye level with overhead inserts. Keep IN DEVELOPMENT visible while discussing either concept. Use unlabeled paper icons for the broker and dispatcher.
 
-**Opening hook:** What would you ask before you book?
+**Opening hook:** Where should AI help dispatchers?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Angel:** What would you ask before you book?
+> **Angel:** Where should AI help dispatchers?
 
-**SHOW / ACTION:** Angel flips over a blank load-review checklist.
+**SHOW / ACTION:** Angel looks into the phone camera and puts the first paper card on the desk.
 
-**CAMERA / ANGLE:** Tight insert on the flip, then Angel at the desk.
+**CAMERA / ANGLE:** Eye-level close-up.
 
-**TRANSITION / GRAPHICS:** Cut on the card movement.
+**TRANSITION / GRAPHICS:** Open on Angel and cut to the card.
 
-**ON-SCREEN TEXT:** Before you book
+**ON-SCREEN TEXT:** AI on the dispatcher’s side
 
-**SOUND / DELIVERY:** Open on Angel’s voice.
+**SOUND / DELIVERY:** Start on Angel’s voice.
 
 ### 00:03–00:15
 
 **SAY**
 
-> **Angel:** I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.
+> **Angel:** If a broker’s messages or rate replies are automated, would that change how you follow up? That decision is why I’m exploring AI system tracking for ProfitLane.
 
-**SHOW / ACTION:** Draw an empty leg leading into the pickup pin.
+**SHOW / ACTION:** Place a paper message icon between two unnamed sides of a conversation.
 
-**CAMERA / ANGLE:** Overhead checklist insert.
+**CAMERA / ANGLE:** Quick overhead insert, then back to Angel.
 
-**TRANSITION / GRAPHICS:** Underline miles to pickup in amber.
+**TRANSITION / GRAPHICS:** Underline follow up in amber.
 
-**ON-SCREEN TEXT:** Where is the truck empty?
+**ON-SCREEN TEXT:** Proposed AI system tracking • In development
 
-**SOUND / DELIVERY:** Leave a beat for the route to read.
+**SOUND / DELIVERY:** Give the question a short pause.
 
 ### 00:15–00:28
 
 **SAY**
 
-> **Angel:** Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.
+> **Angel:** The idea is to help dispatchers identify logistics companies that use AI to communicate or negotiate with them. Then you can decide who you want to work with.
 
-**SHOW / ACTION:** Put an appointment card next to a truck availability card.
+**SHOW / ACTION:** Angel points to the concept card and leaves room for a follow-up question.
 
 **CAMERA / ANGLE:** Desk-height close-up.
 
-**TRANSITION / GRAPHICS:** Cut as the cards meet.
+**TRANSITION / GRAPHICS:** Hold the paper label beside the message icon.
 
-**ON-SCREEN TEXT:** Can the driver make the window?
+**ON-SCREEN TEXT:** Identify AI use in broker communication
 
-**SOUND / DELIVERY:** Keep the tone conversational.
+**SOUND / DELIVERY:** Keep the delivery conversational.
 
 ### 00:28–00:41
 
 **SAY**
 
-> **Angel:** That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.
+> **Angel:** That’s what I mean by putting AI on the dispatcher’s side. If you need someone to confirm a pickup exception or talk through a rate, you choose how to follow up.
 
-**SHOW / ACTION:** Angel turns the checklist toward the viewer.
+**SHOW / ACTION:** Write pickup exceptions and rate questions on a blank note.
 
-**CAMERA / ANGLE:** Eye-level desk shot.
+**CAMERA / ANGLE:** Overhead on the note, then eye level.
 
-**TRANSITION / GRAPHICS:** Keep the checklist in the foreground.
+**TRANSITION / GRAPHICS:** Reveal the two questions one at a time.
 
-**ON-SCREEN TEXT:** Independent dispatchers first
+**ON-SCREEN TEXT:** Pickup exceptions • Rate questions
 
-**SOUND / DELIVERY:** Speak as if answering one person at the desk.
+**SOUND / DELIVERY:** Use a natural pause between examples.
 
-### 00:41–00:53
-
-**SAY**
-
-> **Angel:** I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.
-
-**SHOW / ACTION:** Show two paper concept tabs next to the checklist.
-
-**CAMERA / ANGLE:** Quick overhead insert, then back to Angel.
-
-**TRANSITION / GRAPHICS:** Keep the development label visible while tabs are on screen.
-
-**ON-SCREEN TEXT:** Proposed concepts • In development
-
-**SOUND / DELIVERY:** Read the ideas without a sales cadence.
-
-### 00:53–01:03
+### 00:41–00:54
 
 **SAY**
 
-> **Angel:** Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.
+> **Angel:** I’m also exploring a one-to-one-hundred load recommendation. I want it to consider what the load pays and what the truck has to do to make the trip.
 
-**SHOW / ACTION:** Angel taps the checklist header.
+**SHOW / ACTION:** Place the load recommendation card next to the route icon.
+
+**CAMERA / ANGLE:** Overhead insert.
+
+**TRANSITION / GRAPHICS:** Place the second concept card separately from AI system tracking.
+
+**ON-SCREEN TEXT:** Proposed 1–100 recommendation • In development
+
+**SOUND / DELIVERY:** Give the range a short reading beat.
+
+### 00:54–01:06
+
+**SAY**
+
+> **Angel:** Both ideas are in development. The dispatcher makes the call. Next I’ll show you why the miles to pickup belong in that load review.
+
+**SHOW / ACTION:** Move the empty route strip beside the recommendation card.
 
 **CAMERA / ANGLE:** Desk-height close-up.
 
-**TRANSITION / GRAPHICS:** Reveal the words one at a time.
+**TRANSITION / GRAPHICS:** End the insert on the route strip.
 
-**ON-SCREEN TEXT:** Miles • time • expenses
+**ON-SCREEN TEXT:** Next up • The miles to pickup
 
-**SOUND / DELIVERY:** Keep the paper taps below the voice.
+**SOUND / DELIVERY:** Keep the emphasis on the next practical question.
 
-### 01:03–01:13
+### 01:06–01:16
 
 **SAY**
 
-> **Angel:** Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?
+> **Angel:** When would you want a person on the other end of a broker conversation? Tell me what you’d ask them.
 
-**SHOW / ACTION:** Angle the checklist toward the viewer with a blank top line.
+**SHOW / ACTION:** Angel turns the blank follow-up note toward the viewer.
 
 **CAMERA / ANGLE:** Return to the opening shot.
 
-**TRANSITION / GRAPHICS:** Hold the blank line before looping to the flip.
+**TRANSITION / GRAPHICS:** Hold on the question before ending.
 
 **ON-SCREEN TEXT:** @profitlane.dispatch
 
 **SOUND / DELIVERY:** End on room tone.
 
-**Caption:** Meet Angel and the dispatch questions behind ProfitLane. In development.
+**Caption:** In development. Angel explains why ProfitLane is exploring AI system tracking and load recommendations for dispatchers.
 
 **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
 
-**Natural CTA / production condition:** Follow @profitlane.dispatch for load-review tips and development updates.
+**Natural CTA / production condition:** Follow @profitlane.dispatch and tell Angel when you’d want a person on the other end.
 
 ---
 
-## 2. The miles before the load
+## 2. Why deadhead belongs in a load score
 
 **Draft slot:** Day 3 · 2026-11-11
 
-**Target length:** About 78 seconds · 149 spoken words plus visual holds
+**Target length:** About 78 seconds · 152 spoken words plus visual holds
 
-**Creative concept:** The empty leg slides into frame and changes the calculation.
+**Creative concept:** Angel slides the empty leg into frame and shows why it belongs in a load review.
 
-**Purpose:** Include pre-pickup deadhead when comparing revenue per mile through delivery.
+**Purpose:** Show one proposed load recommendation input by calculating revenue per mile with and without pre-pickup deadhead.
 
-**Who appears / roles:** One host narrates a tabletop walkthrough.
+**Who appears / roles:** Angel speaks to camera and narrates the tabletop math.
 
-**Props / materials:** Two route strips, pickup pin, marker and calculator.
+**Props / materials:** Two route strips, pickup pin, marker, calculator and a paper IN DEVELOPMENT card.
 
-**Low-budget setup:** Film overhead. Keep the illustrative calculation label visible whenever figures appear.
+**Low-budget setup:** Film Angel at eye level and cut to the overhead route. Keep ILLUSTRATIVE CALCULATION visible whenever sample figures appear. Label the proposed score IN DEVELOPMENT and show only the proposed range.
 
-**Opening hook:** Did you count the miles to pickup?
+**Opening hook:** Would your load score count deadhead?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Host:** Did you count the miles to pickup?
+> **Angel:** Would your load score count deadhead?
 
-**SHOW / ACTION:** Slide the empty route strip up to the pickup pin.
+**SHOW / ACTION:** Angel slides the empty route strip up to the pickup pin.
 
-**CAMERA / ANGLE:** Close overhead.
+**CAMERA / ANGLE:** Eye level, then close overhead.
 
 **TRANSITION / GRAPHICS:** Cut on the two strips meeting.
 
-**ON-SCREEN TEXT:** Illustrative calculation
+**ON-SCREEN TEXT:** Deadhead • Miles to pickup
 
 **SOUND / DELIVERY:** Use one paper tap.
 
@@ -205,7 +205,23 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SAY**
 
-> **Host:** Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.
+> **Angel:** I want the ProfitLane recommendation to count those miles. The score is in development. Here’s an illustrative calculation you can do yourself.
+
+**SHOW / ACTION:** Show the paper concept card, then clear it to bring in the calculator.
+
+**CAMERA / ANGLE:** Desk-height close-up into overhead.
+
+**TRANSITION / GRAPHICS:** Switch to the illustrative label before revealing the figures.
+
+**ON-SCREEN TEXT:** Proposed load score • In development
+
+**SOUND / DELIVERY:** Leave a short pause before the math.
+
+### 00:15–00:28
+
+**SAY**
+
+> **Angel:** Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile. Now check where the truck will be empty.
 
 **SHOW / ACTION:** Place the payment above the loaded strip and write the division.
 
@@ -217,33 +233,17 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SOUND / DELIVERY:** Read the units out loud.
 
-### 00:15–00:28
-
-**SAY**
-
-> **Host:** Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.
-
-**SHOW / ACTION:** Unfold the strip before pickup and mark its start as truck empty.
-
-**CAMERA / ANGLE:** Wider overhead shot.
-
-**TRANSITION / GRAPHICS:** Reveal the extra strip before showing the sum.
-
-**ON-SCREEN TEXT:** 100 deadhead miles to pickup
-
-**SOUND / DELIVERY:** Pause between the question and the mileage.
-
 ### 00:28–00:41
 
 **SAY**
 
-> **Host:** Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.
+> **Angel:** In this calculation, pickup is another hundred miles away. That’s six hundred miles from the truck’s empty location through delivery.
 
-**SHOW / ACTION:** Join the strips and write the total underneath.
+**SHOW / ACTION:** Unfold and join the route strips, then write the total.
 
 **CAMERA / ANGLE:** Top down with both ends visible.
 
-**TRANSITION / GRAPHICS:** Hold the equation in the same frame as the route.
+**TRANSITION / GRAPHICS:** Hold the equation alongside the route.
 
 **ON-SCREEN TEXT:** 100 + 500 = 600 total miles
 
@@ -253,7 +253,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SAY**
 
-> **Host:** Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.
+> **Angel:** Divide the same payment by six hundred and you get two dollars per total mile in revenue. That still needs to cover fuel and the rest of the trip costs.
 
 **SHOW / ACTION:** Place the two results side by side.
 
@@ -269,7 +269,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SAY**
 
-> **Host:** On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.
+> **Angel:** That’s why deadhead belongs alongside pay in the proposed score. Confirm where and when the truck empties, then check the route to pickup before you decide.
 
 **SHOW / ACTION:** Point to the route start and pickup pin.
 
@@ -277,31 +277,31 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **TRANSITION / GRAPHICS:** Trace the route with a pencil.
 
-**ON-SCREEN TEXT:** Confirm empty location and pickup
+**ON-SCREEN TEXT:** Proposed input • Pre-pickup deadhead
 
-**SOUND / DELIVERY:** Deliver as a tip someone could use at the desk.
+**SOUND / DELIVERY:** Deliver as advice someone can use on their next offer.
 
 ### 01:07–01:18
 
 **SAY**
 
-> **Host:** Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?
+> **Angel:** Save this for your next load review. What else would you want to see alongside a score before making the call?
 
-**SHOW / ACTION:** Leave both route strips and the pickup pin visible.
+**SHOW / ACTION:** Angel turns back to the viewer with the route in frame.
 
 **CAMERA / ANGLE:** Return to the opening crop.
 
 **TRANSITION / GRAPHICS:** Reset the empty strip for the loop.
 
-**ON-SCREEN TEXT:** Where is the truck empty?
+**ON-SCREEN TEXT:** What else would you check?
 
 **SOUND / DELIVERY:** Finish on the question.
 
-**Caption:** Illustrative calculation. The empty drive changes what the offer pays per mile driven.
+**Caption:** Illustrative calculation. Angel shows why empty miles matter to the load recommendation concept. In development.
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Save the total-miles check for your next load review.
+**Natural CTA / production condition:** Save the total-miles check and tell Angel what else you’d want to see alongside a score.
 
 ---
 

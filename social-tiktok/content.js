@@ -4,14 +4,14 @@ window.PROFITLANE_CONTENT = {
       "day": 1,
       "date": "2026-11-09",
       "activity": "Publish",
-      "title": "What’s missing from the offer?",
+      "title": "AI on the dispatcher’s side",
       "category": "Brand awareness",
-      "hook": "What would you ask before you book?",
-      "format": "Desk-side conversation with Angel and an overhead checklist reveal",
-      "message": "Angel opens with pickup miles and appointment times, then explains why he wants to build a tool that supports independent dispatchers during that review.",
-      "caption": "Meet Angel and the dispatch questions behind ProfitLane. In development.",
+      "hook": "Where should AI help dispatchers?",
+      "format": "Angel to camera with two paper concept cards",
+      "message": "Angel explains how ProfitLane aims to put AI on the dispatcher’s side of a broker conversation. Lead with proposed AI system tracking for identifying logistics companies that use AI in broker communications, then introduce the proposed 1–100 load recommendation. The dispatcher decides how to proceed.",
+      "caption": "In development. Angel explains why ProfitLane is exploring AI system tracking and load recommendations for dispatchers.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for load-review tips and development updates."
+      "cta": "Follow @profitlane.dispatch and tell Angel when you’d want a person on the other end."
     },
     {
       "day": 2,
@@ -30,14 +30,14 @@ window.PROFITLANE_CONTENT = {
       "day": 3,
       "date": "2026-11-11",
       "activity": "Publish",
-      "title": "The miles before the load",
+      "title": "Why deadhead belongs in a load score",
       "category": "Education",
-      "hook": "Did you count the miles to pickup?",
-      "format": "Overhead route strip and calculator reveal",
-      "message": "Show how adding pre-pickup deadhead changes revenue per mile. In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through delivery.",
-      "caption": "Illustrative calculation. The empty drive changes what the offer pays per mile driven.",
+      "hook": "Would your load score count deadhead?",
+      "format": "Angel’s tabletop route and calculator reveal",
+      "message": "Angel shows why he wants pre-pickup deadhead included in the proposed 1–100 load recommendation. In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through delivery.",
+      "caption": "Illustrative calculation. Angel shows why empty miles matter to the load recommendation concept. In development.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Save the total-miles check for your next load review."
+      "cta": "Save the total-miles check and tell Angel what else you’d want to see alongside a score."
     },
     {
       "day": 4,
@@ -396,21 +396,21 @@ window.PROFITLANE_CONTENT = {
       "number": 1,
       "day": 1,
       "date": "2026-11-09",
-      "title": "What’s missing from the offer?",
-      "hook": "What would you ask before you book?",
-      "speaker": "Angel speaks across the desk to the viewer.",
-      "cast": "Angel speaks across the desk to the viewer.",
-      "concept": "Angel flips the offer checklist to reveal the questions behind ProfitLane.",
-      "purpose": "Introduce the project through the work independent dispatchers do before booking.",
-      "props": "Blank checklist, paper route arrow, notebook and approved logo.",
-      "setup": "Use a desk-height master shot with overhead inserts on the checklist.",
-      "format": "Desk-side conversation with Angel and an overhead checklist reveal",
-      "length": "About 73 seconds",
-      "duration": 73,
-      "word_count": 147,
-      "script": "Angel: What would you ask before you book?\n\nAngel: I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.\n\nAngel: Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.\n\nAngel: That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.\n\nAngel: I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.\n\nAngel: Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.\n\nAngel: Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?",
-      "scenes": "0–3s: Angel flips over a blank load-review checklist. Camera: Tight insert on the flip, then Angel at the desk. Edit: Cut on the card movement.\n3–15s: Draw an empty leg leading into the pickup pin. Camera: Overhead checklist insert. Edit: Underline miles to pickup in amber.\n15–28s: Put an appointment card next to a truck availability card. Camera: Desk-height close-up. Edit: Cut as the cards meet.\n28–41s: Angel turns the checklist toward the viewer. Camera: Eye-level desk shot. Edit: Keep the checklist in the foreground.\n41–53s: Show two paper concept tabs next to the checklist. Camera: Quick overhead insert, then back to Angel. Edit: Keep the development label visible while tabs are on screen.\n53–63s: Angel taps the checklist header. Camera: Desk-height close-up. Edit: Reveal the words one at a time.\n63–73s: Angle the checklist toward the viewer with a blank top line. Camera: Return to the opening shot. Edit: Hold the blank line before looping to the flip.",
-      "text": "0–3s: Before you book\n3–15s: Where is the truck empty?\n15–28s: Can the driver make the window?\n28–41s: Independent dispatchers first\n41–53s: Proposed concepts • In development\n53–63s: Miles • time • expenses\n63–73s: @profitlane.dispatch",
+      "title": "AI on the dispatcher’s side",
+      "hook": "Where should AI help dispatchers?",
+      "speaker": "Angel speaks directly to the viewer.",
+      "cast": "Angel speaks directly to the viewer.",
+      "concept": "Angel puts two questions on the dispatch desk: who’s on the other end, and what does the load look like for this truck?",
+      "purpose": "Lead with Angel’s proposed use of AI in broker communication and introduce the load recommendation.",
+      "props": "Two paper cards labeled AI SYSTEM TRACKING and LOAD RECOMMENDATION, plus paper call and route icons.",
+      "setup": "Film Angel at eye level with overhead inserts. Keep IN DEVELOPMENT visible while discussing either concept. Use unlabeled paper icons for the broker and dispatcher.",
+      "format": "Angel to camera with two paper concept cards",
+      "length": "About 76 seconds",
+      "duration": 76,
+      "word_count": 162,
+      "script": "Angel: Where should AI help dispatchers?\n\nAngel: If a broker’s messages or rate replies are automated, would that change how you follow up? That decision is why I’m exploring AI system tracking for ProfitLane.\n\nAngel: The idea is to help dispatchers identify logistics companies that use AI to communicate or negotiate with them. Then you can decide who you want to work with.\n\nAngel: That’s what I mean by putting AI on the dispatcher’s side. If you need someone to confirm a pickup exception or talk through a rate, you choose how to follow up.\n\nAngel: I’m also exploring a one-to-one-hundred load recommendation. I want it to consider what the load pays and what the truck has to do to make the trip.\n\nAngel: Both ideas are in development. The dispatcher makes the call. Next I’ll show you why the miles to pickup belong in that load review.\n\nAngel: When would you want a person on the other end of a broker conversation? Tell me what you’d ask them.",
+      "scenes": "0–3s: Angel looks into the phone camera and puts the first paper card on the desk. Camera: Eye-level close-up. Edit: Open on Angel and cut to the card.\n3–15s: Place a paper message icon between two unnamed sides of a conversation. Camera: Quick overhead insert, then back to Angel. Edit: Underline follow up in amber.\n15–28s: Angel points to the concept card and leaves room for a follow-up question. Camera: Desk-height close-up. Edit: Hold the paper label beside the message icon.\n28–41s: Write pickup exceptions and rate questions on a blank note. Camera: Overhead on the note, then eye level. Edit: Reveal the two questions one at a time.\n41–54s: Place the load recommendation card next to the route icon. Camera: Overhead insert. Edit: Place the second concept card separately from AI system tracking.\n54–66s: Move the empty route strip beside the recommendation card. Camera: Desk-height close-up. Edit: End the insert on the route strip.\n66–76s: Angel turns the blank follow-up note toward the viewer. Camera: Return to the opening shot. Edit: Hold on the question before ending.",
+      "text": "0–3s: AI on the dispatcher’s side\n3–15s: Proposed AI system tracking • In development\n15–28s: Identify AI use in broker communication\n28–41s: Pickup exceptions • Rate questions\n41–54s: Proposed 1–100 recommendation • In development\n54–66s: Next up • The miles to pickup\n66–76s: @profitlane.dispatch",
       "beats": [
         {
           "start": 0,
@@ -418,15 +418,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "What would you ask before you book?"
+              "line": "Where should AI help dispatchers?"
             }
           ],
-          "spoken": "Angel: What would you ask before you book?",
-          "visual": "Angel flips over a blank load-review checklist.",
-          "text": "Before you book",
-          "camera": "Tight insert on the flip, then Angel at the desk.",
-          "edit": "Cut on the card movement.",
-          "audio": "Open on Angel’s voice."
+          "spoken": "Angel: Where should AI help dispatchers?",
+          "visual": "Angel looks into the phone camera and puts the first paper card on the desk.",
+          "text": "AI on the dispatcher’s side",
+          "camera": "Eye-level close-up.",
+          "edit": "Open on Angel and cut to the card.",
+          "audio": "Start on Angel’s voice."
         },
         {
           "start": 3,
@@ -434,15 +434,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate."
+              "line": "If a broker’s messages or rate replies are automated, would that change how you follow up? That decision is why I’m exploring AI system tracking for ProfitLane."
             }
           ],
-          "spoken": "Angel: I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.",
-          "visual": "Draw an empty leg leading into the pickup pin.",
-          "text": "Where is the truck empty?",
-          "camera": "Overhead checklist insert.",
-          "edit": "Underline miles to pickup in amber.",
-          "audio": "Leave a beat for the route to read."
+          "spoken": "Angel: If a broker’s messages or rate replies are automated, would that change how you follow up? That decision is why I’m exploring AI system tracking for ProfitLane.",
+          "visual": "Place a paper message icon between two unnamed sides of a conversation.",
+          "text": "Proposed AI system tracking • In development",
+          "camera": "Quick overhead insert, then back to Angel.",
+          "edit": "Underline follow up in amber.",
+          "audio": "Give the question a short pause."
         },
         {
           "start": 15,
@@ -450,15 +450,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it."
+              "line": "The idea is to help dispatchers identify logistics companies that use AI to communicate or negotiate with them. Then you can decide who you want to work with."
             }
           ],
-          "spoken": "Angel: Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.",
-          "visual": "Put an appointment card next to a truck availability card.",
-          "text": "Can the driver make the window?",
+          "spoken": "Angel: The idea is to help dispatchers identify logistics companies that use AI to communicate or negotiate with them. Then you can decide who you want to work with.",
+          "visual": "Angel points to the concept card and leaves room for a follow-up question.",
+          "text": "Identify AI use in broker communication",
           "camera": "Desk-height close-up.",
-          "edit": "Cut as the cards meet.",
-          "audio": "Keep the tone conversational."
+          "edit": "Hold the paper label beside the message icon.",
+          "audio": "Keep the delivery conversational."
         },
         {
           "start": 28,
@@ -466,102 +466,102 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too."
+              "line": "That’s what I mean by putting AI on the dispatcher’s side. If you need someone to confirm a pickup exception or talk through a rate, you choose how to follow up."
             }
           ],
-          "spoken": "Angel: That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.",
-          "visual": "Angel turns the checklist toward the viewer.",
-          "text": "Independent dispatchers first",
-          "camera": "Eye-level desk shot.",
-          "edit": "Keep the checklist in the foreground.",
-          "audio": "Speak as if answering one person at the desk."
+          "spoken": "Angel: That’s what I mean by putting AI on the dispatcher’s side. If you need someone to confirm a pickup exception or talk through a rate, you choose how to follow up.",
+          "visual": "Write pickup exceptions and rate questions on a blank note.",
+          "text": "Pickup exceptions • Rate questions",
+          "camera": "Overhead on the note, then eye level.",
+          "edit": "Reveal the two questions one at a time.",
+          "audio": "Use a natural pause between examples."
         },
         {
           "start": 41,
-          "end": 53,
+          "end": 54,
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call."
+              "line": "I’m also exploring a one-to-one-hundred load recommendation. I want it to consider what the load pays and what the truck has to do to make the trip."
             }
           ],
-          "spoken": "Angel: I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.",
-          "visual": "Show two paper concept tabs next to the checklist.",
-          "text": "Proposed concepts • In development",
-          "camera": "Quick overhead insert, then back to Angel.",
-          "edit": "Keep the development label visible while tabs are on screen.",
-          "audio": "Read the ideas without a sales cadence."
+          "spoken": "Angel: I’m also exploring a one-to-one-hundred load recommendation. I want it to consider what the load pays and what the truck has to do to make the trip.",
+          "visual": "Place the load recommendation card next to the route icon.",
+          "text": "Proposed 1–100 recommendation • In development",
+          "camera": "Overhead insert.",
+          "edit": "Place the second concept card separately from AI system tracking.",
+          "audio": "Give the range a short reading beat."
         },
         {
-          "start": 53,
-          "end": 63,
+          "start": 54,
+          "end": 66,
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them."
+              "line": "Both ideas are in development. The dispatcher makes the call. Next I’ll show you why the miles to pickup belong in that load review."
             }
           ],
-          "spoken": "Angel: Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.",
-          "visual": "Angel taps the checklist header.",
-          "text": "Miles • time • expenses",
+          "spoken": "Angel: Both ideas are in development. The dispatcher makes the call. Next I’ll show you why the miles to pickup belong in that load review.",
+          "visual": "Move the empty route strip beside the recommendation card.",
+          "text": "Next up • The miles to pickup",
           "camera": "Desk-height close-up.",
-          "edit": "Reveal the words one at a time.",
-          "audio": "Keep the paper taps below the voice."
+          "edit": "End the insert on the route strip.",
+          "audio": "Keep the emphasis on the next practical question."
         },
         {
-          "start": 63,
-          "end": 73,
+          "start": 66,
+          "end": 76,
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?"
+              "line": "When would you want a person on the other end of a broker conversation? Tell me what you’d ask them."
             }
           ],
-          "spoken": "Angel: Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?",
-          "visual": "Angle the checklist toward the viewer with a blank top line.",
+          "spoken": "Angel: When would you want a person on the other end of a broker conversation? Tell me what you’d ask them.",
+          "visual": "Angel turns the blank follow-up note toward the viewer.",
           "text": "@profitlane.dispatch",
           "camera": "Return to the opening shot.",
-          "edit": "Hold the blank line before looping to the flip.",
+          "edit": "Hold on the question before ending.",
           "audio": "End on room tone."
         }
       ],
-      "caption": "Meet Angel and the dispatch questions behind ProfitLane. In development.",
+      "caption": "In development. Angel explains why ProfitLane is exploring AI system tracking and load recommendations for dispatchers.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for load-review tips and development updates."
+      "cta": "Follow @profitlane.dispatch and tell Angel when you’d want a person on the other end."
     },
     {
       "number": 2,
       "day": 3,
       "date": "2026-11-11",
-      "title": "The miles before the load",
-      "hook": "Did you count the miles to pickup?",
-      "speaker": "One host narrates a tabletop walkthrough.",
-      "cast": "One host narrates a tabletop walkthrough.",
-      "concept": "The empty leg slides into frame and changes the calculation.",
-      "purpose": "Include pre-pickup deadhead when comparing revenue per mile through delivery.",
-      "props": "Two route strips, pickup pin, marker and calculator.",
-      "setup": "Film overhead. Keep the illustrative calculation label visible whenever figures appear.",
-      "format": "Overhead route strip and calculator reveal",
+      "title": "Why deadhead belongs in a load score",
+      "hook": "Would your load score count deadhead?",
+      "speaker": "Angel speaks to camera and narrates the tabletop math.",
+      "cast": "Angel speaks to camera and narrates the tabletop math.",
+      "concept": "Angel slides the empty leg into frame and shows why it belongs in a load review.",
+      "purpose": "Show one proposed load recommendation input by calculating revenue per mile with and without pre-pickup deadhead.",
+      "props": "Two route strips, pickup pin, marker, calculator and a paper IN DEVELOPMENT card.",
+      "setup": "Film Angel at eye level and cut to the overhead route. Keep ILLUSTRATIVE CALCULATION visible whenever sample figures appear. Label the proposed score IN DEVELOPMENT and show only the proposed range.",
+      "format": "Angel’s tabletop route and calculator reveal",
       "length": "About 78 seconds",
       "duration": 78,
-      "word_count": 149,
-      "script": "Host: Did you count the miles to pickup?\n\nHost: Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.\n\nHost: Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.\n\nHost: Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.\n\nHost: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.\n\nHost: On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.\n\nHost: Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?",
-      "scenes": "0–3s: Slide the empty route strip up to the pickup pin. Camera: Close overhead. Edit: Cut on the two strips meeting.\n3–15s: Place the payment above the loaded strip and write the division. Camera: Locked overhead. Edit: Hold the units beside the result.\n15–28s: Unfold the strip before pickup and mark its start as truck empty. Camera: Wider overhead shot. Edit: Reveal the extra strip before showing the sum.\n28–41s: Join the strips and write the total underneath. Camera: Top down with both ends visible. Edit: Hold the equation in the same frame as the route.\n41–54s: Place the two results side by side. Camera: Close-up on both units. Edit: Underline total miles on the second result.\n54–67s: Point to the route start and pickup pin. Camera: Overhead with a quick eye-level insert. Edit: Trace the route with a pencil.\n67–78s: Leave both route strips and the pickup pin visible. Camera: Return to the opening crop. Edit: Reset the empty strip for the loop.",
-      "text": "0–3s: Illustrative calculation\n3–15s: $1,200 ÷ 500 loaded mi = $2.40/loaded mi\n15–28s: 100 deadhead miles to pickup\n28–41s: 100 + 500 = 600 total miles\n41–54s: $1,200 ÷ 600 mi = $2.00/total mi\n54–67s: Confirm empty location and pickup\n67–78s: Where is the truck empty?",
+      "word_count": 152,
+      "script": "Angel: Would your load score count deadhead?\n\nAngel: I want the ProfitLane recommendation to count those miles. The score is in development. Here’s an illustrative calculation you can do yourself.\n\nAngel: Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile. Now check where the truck will be empty.\n\nAngel: In this calculation, pickup is another hundred miles away. That’s six hundred miles from the truck’s empty location through delivery.\n\nAngel: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That still needs to cover fuel and the rest of the trip costs.\n\nAngel: That’s why deadhead belongs alongside pay in the proposed score. Confirm where and when the truck empties, then check the route to pickup before you decide.\n\nAngel: Save this for your next load review. What else would you want to see alongside a score before making the call?",
+      "scenes": "0–3s: Angel slides the empty route strip up to the pickup pin. Camera: Eye level, then close overhead. Edit: Cut on the two strips meeting.\n3–15s: Show the paper concept card, then clear it to bring in the calculator. Camera: Desk-height close-up into overhead. Edit: Switch to the illustrative label before revealing the figures.\n15–28s: Place the payment above the loaded strip and write the division. Camera: Locked overhead. Edit: Hold the units beside the result.\n28–41s: Unfold and join the route strips, then write the total. Camera: Top down with both ends visible. Edit: Hold the equation alongside the route.\n41–54s: Place the two results side by side. Camera: Close-up on both units. Edit: Underline total miles on the second result.\n54–67s: Point to the route start and pickup pin. Camera: Overhead with a quick eye-level insert. Edit: Trace the route with a pencil.\n67–78s: Angel turns back to the viewer with the route in frame. Camera: Return to the opening crop. Edit: Reset the empty strip for the loop.",
+      "text": "0–3s: Deadhead • Miles to pickup\n3–15s: Proposed load score • In development\n15–28s: $1,200 ÷ 500 loaded mi = $2.40/loaded mi\n28–41s: 100 + 500 = 600 total miles\n41–54s: $1,200 ÷ 600 mi = $2.00/total mi\n54–67s: Proposed input • Pre-pickup deadhead\n67–78s: What else would you check?",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "Did you count the miles to pickup?"
+              "speaker": "Angel",
+              "line": "Would your load score count deadhead?"
             }
           ],
-          "spoken": "Host: Did you count the miles to pickup?",
-          "visual": "Slide the empty route strip up to the pickup pin.",
-          "text": "Illustrative calculation",
-          "camera": "Close overhead.",
+          "spoken": "Angel: Would your load score count deadhead?",
+          "visual": "Angel slides the empty route strip up to the pickup pin.",
+          "text": "Deadhead • Miles to pickup",
+          "camera": "Eye level, then close overhead.",
           "edit": "Cut on the two strips meeting.",
           "audio": "Use one paper tap."
         },
@@ -570,11 +570,27 @@ window.PROFITLANE_CONTENT = {
           "end": 15,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile."
+              "speaker": "Angel",
+              "line": "I want the ProfitLane recommendation to count those miles. The score is in development. Here’s an illustrative calculation you can do yourself."
             }
           ],
-          "spoken": "Host: Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.",
+          "spoken": "Angel: I want the ProfitLane recommendation to count those miles. The score is in development. Here’s an illustrative calculation you can do yourself.",
+          "visual": "Show the paper concept card, then clear it to bring in the calculator.",
+          "text": "Proposed load score • In development",
+          "camera": "Desk-height close-up into overhead.",
+          "edit": "Switch to the illustrative label before revealing the figures.",
+          "audio": "Leave a short pause before the math."
+        },
+        {
+          "start": 15,
+          "end": 28,
+          "dialogue": [
+            {
+              "speaker": "Angel",
+              "line": "Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile. Now check where the truck will be empty."
+            }
+          ],
+          "spoken": "Angel: Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile. Now check where the truck will be empty.",
           "visual": "Place the payment above the loaded strip and write the division.",
           "text": "$1,200 ÷ 500 loaded mi = $2.40/loaded mi",
           "camera": "Locked overhead.",
@@ -582,35 +598,19 @@ window.PROFITLANE_CONTENT = {
           "audio": "Read the units out loud."
         },
         {
-          "start": 15,
-          "end": 28,
-          "dialogue": [
-            {
-              "speaker": "Host",
-              "line": "Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away."
-            }
-          ],
-          "spoken": "Host: Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.",
-          "visual": "Unfold the strip before pickup and mark its start as truck empty.",
-          "text": "100 deadhead miles to pickup",
-          "camera": "Wider overhead shot.",
-          "edit": "Reveal the extra strip before showing the sum.",
-          "audio": "Pause between the question and the mileage."
-        },
-        {
           "start": 28,
           "end": 41,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery."
+              "speaker": "Angel",
+              "line": "In this calculation, pickup is another hundred miles away. That’s six hundred miles from the truck’s empty location through delivery."
             }
           ],
-          "spoken": "Host: Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.",
-          "visual": "Join the strips and write the total underneath.",
+          "spoken": "Angel: In this calculation, pickup is another hundred miles away. That’s six hundred miles from the truck’s empty location through delivery.",
+          "visual": "Unfold and join the route strips, then write the total.",
           "text": "100 + 500 = 600 total miles",
           "camera": "Top down with both ends visible.",
-          "edit": "Hold the equation in the same frame as the route.",
+          "edit": "Hold the equation alongside the route.",
           "audio": "Use one marker sound."
         },
         {
@@ -618,11 +618,11 @@ window.PROFITLANE_CONTENT = {
           "end": 54,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs."
+              "speaker": "Angel",
+              "line": "Divide the same payment by six hundred and you get two dollars per total mile in revenue. That still needs to cover fuel and the rest of the trip costs."
             }
           ],
-          "spoken": "Host: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.",
+          "spoken": "Angel: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That still needs to cover fuel and the rest of the trip costs.",
           "visual": "Place the two results side by side.",
           "text": "$1,200 ÷ 600 mi = $2.00/total mi",
           "camera": "Close-up on both units.",
@@ -634,37 +634,37 @@ window.PROFITLANE_CONTENT = {
           "end": 67,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison."
+              "speaker": "Angel",
+              "line": "That’s why deadhead belongs alongside pay in the proposed score. Confirm where and when the truck empties, then check the route to pickup before you decide."
             }
           ],
-          "spoken": "Host: On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.",
+          "spoken": "Angel: That’s why deadhead belongs alongside pay in the proposed score. Confirm where and when the truck empties, then check the route to pickup before you decide.",
           "visual": "Point to the route start and pickup pin.",
-          "text": "Confirm empty location and pickup",
+          "text": "Proposed input • Pre-pickup deadhead",
           "camera": "Overhead with a quick eye-level insert.",
           "edit": "Trace the route with a pencil.",
-          "audio": "Deliver as a tip someone could use at the desk."
+          "audio": "Deliver as advice someone can use on their next offer."
         },
         {
           "start": 67,
           "end": 78,
           "dialogue": [
             {
-              "speaker": "Host",
-              "line": "Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?"
+              "speaker": "Angel",
+              "line": "Save this for your next load review. What else would you want to see alongside a score before making the call?"
             }
           ],
-          "spoken": "Host: Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?",
-          "visual": "Leave both route strips and the pickup pin visible.",
-          "text": "Where is the truck empty?",
+          "spoken": "Angel: Save this for your next load review. What else would you want to see alongside a score before making the call?",
+          "visual": "Angel turns back to the viewer with the route in frame.",
+          "text": "What else would you check?",
           "camera": "Return to the opening crop.",
           "edit": "Reset the empty strip for the loop.",
           "audio": "Finish on the question."
         }
       ],
-      "caption": "Illustrative calculation. The empty drive changes what the offer pays per mile driven.",
+      "caption": "Illustrative calculation. Angel shows why empty miles matter to the load recommendation concept. In development.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Save the total-miles check for your next load review."
+      "cta": "Save the total-miles check and tell Angel what else you’d want to see alongside a score."
     },
     {
       "number": 3,

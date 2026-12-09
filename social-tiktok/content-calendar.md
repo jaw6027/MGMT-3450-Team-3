@@ -4,14 +4,14 @@ Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 
 
 ## Day 1 · 2026-11-09 · Publish
 
-- **Video topic / reserve idea:** What’s missing from the offer?
+- **Video topic / reserve idea:** AI on the dispatcher’s side
 - **Pillar:** Brand awareness
-- **Hook:** What would you ask before you book?
-- **Format:** Desk-side conversation with Angel and an overhead checklist reveal
-- **Main message:** Angel opens with pickup miles and appointment times, then explains why he wants to build a tool that supports independent dispatchers during that review.
-- **Caption:** Meet Angel and the dispatch questions behind ProfitLane. In development.
+- **Hook:** Where should AI help dispatchers?
+- **Format:** Angel to camera with two paper concept cards
+- **Main message:** Angel explains how ProfitLane aims to put AI on the dispatcher’s side of a broker conversation. Lead with proposed AI system tracking for identifying logistics companies that use AI in broker communications, then introduce the proposed 1–100 load recommendation. The dispatcher decides how to proceed.
+- **Caption:** In development. Angel explains why ProfitLane is exploring AI system tracking and load recommendations for dispatchers.
 - **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
-- **CTA:** Follow @profitlane.dispatch for load-review tips and development updates.
+- **CTA:** Follow @profitlane.dispatch and tell Angel when you’d want a person on the other end.
 
 ## Day 2 · 2026-11-10 · Prepare & engage
 
@@ -27,14 +27,14 @@ Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 
 
 ## Day 3 · 2026-11-11 · Publish
 
-- **Video topic / reserve idea:** The miles before the load
+- **Video topic / reserve idea:** Why deadhead belongs in a load score
 - **Pillar:** Education
-- **Hook:** Did you count the miles to pickup?
-- **Format:** Overhead route strip and calculator reveal
-- **Main message:** Show how adding pre-pickup deadhead changes revenue per mile. In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through delivery.
-- **Caption:** Illustrative calculation. The empty drive changes what the offer pays per mile driven.
+- **Hook:** Would your load score count deadhead?
+- **Format:** Angel’s tabletop route and calculator reveal
+- **Main message:** Angel shows why he wants pre-pickup deadhead included in the proposed 1–100 load recommendation. In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through delivery.
+- **Caption:** Illustrative calculation. Angel shows why empty miles matter to the load recommendation concept. In development.
 - **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
-- **CTA:** Save the total-miles check for your next load review.
+- **CTA:** Save the total-miles check and tell Angel what else you’d want to see alongside a score.
 
 ## Day 4 · 2026-11-12 · Prepare & engage
 

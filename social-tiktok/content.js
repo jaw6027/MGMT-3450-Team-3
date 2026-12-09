@@ -4,27 +4,27 @@ window.PROFITLANE_CONTENT = {
       "day": 1,
       "date": "2026-11-09",
       "activity": "Publish",
-      "title": "AI beside the dispatcher",
+      "title": "What’s missing from the offer?",
       "category": "Brand awareness",
-      "hook": "Replace the dispatcher? No. Assist them.",
-      "format": "Desk-side conversation with Angel",
-      "message": "Introduce ProfitLane to independent dispatchers; proposed AI system tracking and recommendation-score concepts support human judgment.",
-      "caption": "Who makes the call at your dispatch desk? Angel’s answer is the starting point for ProfitLane. In development.",
+      "hook": "What would you ask before you book?",
+      "format": "Desk-side conversation with Angel and an overhead checklist reveal",
+      "message": "Angel opens with pickup miles and appointment times, then explains why he wants to build a tool that supports independent dispatchers during that review.",
+      "caption": "Meet Angel and the dispatch questions behind ProfitLane. In development.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for practical conversations and honest product updates."
+      "cta": "Follow @profitlane.dispatch for load-review tips and development updates."
     },
     {
       "day": 2,
       "date": "2026-11-10",
       "activity": "Prepare & engage",
-      "title": "Your load-review routine",
+      "title": "Your first call is to the truck",
       "category": "Engagement",
-      "hook": "What do you check before you even discuss the rate?",
-      "format": "Question card + talking head",
-      "message": "Listen to real workflows before choosing features.",
-      "caption": "Every dispatcher has a first check. What is yours?",
+      "hook": "What do you confirm with the driver first?",
+      "format": "Quick poll with three cards",
+      "message": "Ask viewers how they confirm the truck’s empty location, ready time and equipment before searching for loads.",
+      "caption": "Before the search, get clear on where and when the truck is ready.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Comment with one check, without sharing private load details."
+      "cta": "Which detail do you confirm first?"
     },
     {
       "day": 3,
@@ -32,90 +32,90 @@ window.PROFITLANE_CONTENT = {
       "activity": "Publish",
       "title": "The miles before the load",
       "category": "Education",
-      "hook": "Five hundred miles. From where?",
-      "format": "Fictional dispatcher–broker phone role-play",
-      "message": "Add deadhead to loaded miles before comparing revenue per mile.",
-      "caption": "Fictional offer: $1,200, 500 loaded miles… plus the miles before pickup. What would you ask next?",
+      "hook": "Did you count the miles to pickup?",
+      "format": "Overhead route strip and calculator reveal",
+      "message": "Show how adding pre-pickup deadhead changes revenue per mile. In the illustrative calculation, $1,200 across 500 loaded miles is $2.40 per loaded mile. With 100 deadhead miles, it’s $2.00 per total mile through delivery.",
+      "caption": "Illustrative calculation. The empty drive changes what the offer pays per mile driven.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Comment with the first detail you would confirm before discussing the rate."
+      "cta": "Save the total-miles check for your next load review."
     },
     {
       "day": 4,
       "date": "2026-11-12",
       "activity": "Prepare & engage",
-      "title": "A better filming checklist",
+      "title": "Can this truck haul it?",
       "category": "Industry tips",
-      "hook": "A useful load video starts with clean inputs.",
-      "format": "Desk checklist",
-      "message": "Use fictional load data and clear labels in educational content.",
-      "caption": "No private rate confirmations needed to teach the basics.",
+      "hook": "Pallet count is only one part of the fit check.",
+      "format": "Fast equipment checklist",
+      "message": "Confirm equipment type, dimensions, weight, pallet count and any loading requirements with the broker and driver. Use a blank checklist on camera.",
+      "caption": "A quick fit check can surface questions before the truck heads to pickup.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Which input would you explain first?"
+      "cta": "What requirement do you always double-check?"
     },
     {
       "day": 5,
       "date": "2026-11-13",
       "activity": "Publish",
-      "title": "Revenue is not take-home pay",
+      "title": "Where the load payment goes",
       "category": "Education",
       "hook": "Twelve hundred. How much stays?",
-      "format": "Hands-only money-and-cost reveal challenge",
-      "message": "Subtract relevant costs; revenue per mile alone is incomplete.",
-      "caption": "The payment card says $1,200. What has it still got to cover? All numbers are fictional teaching inputs.",
+      "format": "Hands-only expense-card reveal",
+      "message": "Use an illustrative worksheet to subtract fuel, tolls and other allocated operating costs. Explain what a partial remainder represents and check for missing or double-counted costs.",
+      "caption": "Illustrative amounts. Give each expense its own line before estimating what’s left.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Name one cost you would check before calling a remainder take-home pay."
+      "cta": "Which expense would you add to the worksheet?"
     },
     {
       "day": 6,
       "date": "2026-11-14",
       "activity": "Review & respond",
-      "title": "Build the next cost checklist",
+      "title": "Who pays the lumper?",
       "category": "Industry tips",
-      "hook": "Which cost is easiest to leave out?",
-      "format": "Checklist draft",
-      "message": "Include fuel, tolls, time and allocated operating costs.",
-      "caption": "Help us build a more useful review checklist.",
+      "hook": "Who’s paying for unloading?",
+      "format": "Receipt-envelope reveal using blank props",
+      "message": "Explain what to confirm when a facility uses a paid unloading service. Ask who pays upfront, whether reimbursement is available, and what approval and receipt are required.",
+      "caption": "Get the unloading payment process in writing before the delivery.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Suggest one overlooked cost."
+      "cta": "Save the three questions for your next check-in."
     },
     {
       "day": 7,
       "date": "2026-11-15",
       "activity": "Review & respond",
-      "title": "One week of questions",
+      "title": "The two-word ETA",
       "category": "Engagement",
-      "hook": "What did this week leave unanswered?",
-      "format": "Comment roundup",
-      "message": "Use audience questions to choose the next explanation.",
-      "caption": "We are listening before adding more concepts.",
+      "hook": "“Almost there” leaves the desk guessing.",
+      "format": "Text-overlay gag followed by a quick tip",
+      "message": "Turn “almost there” into a useful update with an ETA, time zone and any delay that could affect the appointment. Use generic text cards.",
+      "caption": "A useful ETA gives the next person something to plan around.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Leave a question for next week."
+      "cta": "What belongs in every ETA update?"
     },
     {
       "day": 8,
       "date": "2026-11-16",
       "activity": "Publish",
-      "title": "Angel and the mission",
+      "title": "Angel’s first questions for a new dispatcher",
       "category": "Brand awareness",
-      "hook": "Why build ProfitLane? To help dispatchers.",
-      "format": "Behind-the-scenes founder conversation",
-      "message": "Angel introduces his dispatcher-first vision and an authentic explanation of what he would review; approve his approximately eight-year background wording before filming.",
-      "caption": "A conversation with Angel about the purpose behind ProfitLane. Proposed assistance, with the dispatcher in control.",
+      "hook": "What should a new dispatcher ask first?",
+      "format": "Client-to-client founder Q&A at the desk",
+      "message": "Ask Angel what he’d have a newer dispatcher confirm before committing a truck. Invite him to describe his trucking background in his own words and connect his answer to ProfitLane’s purpose.",
+      "caption": "Angel talks through what he wants newer dispatchers to have in front of them when they review a load.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Ask Angel one question you would want answered before exploring the product."
+      "cta": "What would you ask Angel if you were booking your first load?"
     },
     {
       "day": 9,
       "date": "2026-11-17",
       "activity": "Prepare & engage",
-      "title": "Prepare a rate conversation",
+      "title": "Know your floor before you dial",
       "category": "Industry tips",
-      "hook": "Before asking for more, organize the reason.",
-      "format": "Role-play rehearsal",
-      "message": "Use accurate route, timing and cost facts; no guaranteed negotiation outcome.",
-      "caption": "Facts make a clearer conversation than a random counteroffer.",
+      "hook": "What’s the lowest rate you’re authorized to discuss?",
+      "format": "Notebook checklist before a broker call",
+      "message": "Review total miles, expenses and time, then confirm the carrier’s minimum and your negotiating authority. Keep the dollar field blank.",
+      "caption": "Have your reason and your floor ready before the call.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Write down your three key facts."
+      "cta": "Save the prep list for your next rate conversation."
     },
     {
       "day": 10,
@@ -124,11 +124,11 @@ window.PROFITLANE_CONTENT = {
       "title": "Fuel math you can check",
       "category": "Education",
       "hook": "How many gallons is this?",
-      "format": "Miniature route and fuel-token demonstration",
-      "message": "Total miles divided by assumed MPG, multiplied by fuel price, estimates fuel cost.",
-      "caption": "Ten tokens, 100 hypothetical gallons. A fuel estimate is easier to check when the units stay visible.",
+      "format": "Desk-side route and fuel-token demonstration",
+      "message": "Estimate gallons with total miles divided by expected MPG, then multiply by the assumed diesel price. Show how changing the price changes the estimate.",
+      "caption": "Illustrative fuel inputs. Keep miles, MPG and price per gallon visible as you work.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Save the method; which assumption would you check first?"
+      "cta": "Save the formula and check the assumptions against your truck and route."
     },
     {
       "day": 11,
@@ -136,51 +136,51 @@ window.PROFITLANE_CONTENT = {
       "activity": "Prepare & engage",
       "title": "What changes your fuel estimate?",
       "category": "Engagement",
-      "hook": "Would you use the same MPG for every trip?",
-      "format": "Question + input cards",
-      "message": "Vehicle and route assumptions need review.",
-      "caption": "One estimate cannot describe every truck or route.",
+      "hook": "Which MPG would you use for this truck?",
+      "format": "Input-card quick cuts",
+      "message": "Ask how viewers adjust their estimate for load weight, terrain and idling. Encourage them to start with the truck’s own fuel history and use route-relevant diesel prices.",
+      "caption": "A fuel estimate starts with the truck doing the work.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Tell us which assumption you revisit."
+      "cta": "Which condition changes your estimate the most?"
     },
     {
       "day": 12,
       "date": "2026-11-20",
       "activity": "Publish",
-      "title": "A score is a starting point",
+      "title": "What would go into a load score?",
       "category": "Product concept",
-      "hook": "Seventy-six. Would you take it?",
-      "format": "Angel-led “Would you accept?” challenge",
-      "message": "Proposed 1–100 recommendation tool: weight relative to distance, pre-trip deadhead, diesel prices in relevant areas, pallet count and load payment; unvalidated, with no guaranteed outcome.",
-      "caption": "Would you take it—or ask for the missing details? 76 is an arbitrary illustration, not a computed or validated recommendation.",
+      "hook": "What would you want a load score to consider?",
+      "format": "Angel-led input-card ranking",
+      "message": "Explain Angel’s proposed 1–100 recommendation tool for newer dispatchers. Invite viewers to rank load payment, pre-pickup deadhead, area diesel prices, pallet count and weight relative to distance. Show the range and inputs without assigning a score.",
+      "caption": "In development. Angel shares the inputs he wants the proposed recommendation score to consider.",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Tell Angel which missing input you would ask for first."
+      "cta": "Which input would you want to see next to the score?"
     },
     {
       "day": 13,
       "date": "2026-11-21",
       "activity": "Review & respond",
-      "title": "Design the explanation",
+      "title": "When you need a human answer",
       "category": "Product concept",
-      "hook": "What does Angel mean by AI system tracking?",
-      "format": "Casual founder Q&A with labeled concept cards",
-      "message": "Explain the intended identification of logistics companies using AI in broker–dispatcher communication so dispatchers can choose whom to work with. Method, accuracy and availability remain unverified.",
-      "caption": "AI system tracking: Angel’s proposed concept, not a working detection demonstration. Questions help shape a clearer explanation.",
+      "hook": "What broker question needs a clear human reply?",
+      "format": "Casual founder Q&A with a question card",
+      "message": "Use appointment changes or exceptions to unload instructions as discussion prompts. Explain that Angel’s proposed AI system tracking is intended to help dispatchers identify logistics companies using AI in broker communications and decide whom to work with. Its method, accuracy and availability remain unverified.",
+      "caption": "In development. Angel wants to discuss where automated broker communication makes the job harder.",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Which part of this proposed concept would you want Angel to explain?"
+      "cta": "What question would you want a person to answer directly?"
     },
     {
       "day": 14,
       "date": "2026-11-22",
       "activity": "Review & respond",
-      "title": "Your three-question review",
+      "title": "Which check comes first?",
       "category": "Engagement",
-      "hook": "Which of these three checks comes first for you?",
-      "format": "Comment-response plan",
-      "message": "Invite audience priorities without presenting an acceptance rule.",
-      "caption": "Miles, time or costs—where do you start?",
+      "hook": "Truck fit, pickup time or rate. Which check do you make first?",
+      "format": "Swipe-style poll with three cards",
+      "message": "Invite dispatchers to share the order they use and how it changes when a truck’s ready time or equipment limits the options.",
+      "caption": "What’s your first filter when the truck comes empty?",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Comment with your order and why."
+      "cta": "Comment with your first check and why."
     },
     {
       "day": 15,
@@ -188,207 +188,207 @@ window.PROFITLANE_CONTENT = {
       "activity": "Publish",
       "title": "Ask before you counter",
       "category": "Industry tips",
-      "hook": "Need an answer. Three questions first.",
-      "format": "Fictional dispatcher–broker negotiation role-play",
-      "message": "Clarify appointment times, accessorial terms and load details before negotiating.",
-      "caption": "Fictional call and hypothetical amounts, not market-rate advice. Three questions, then a conditional counter. What would you add?",
+      "hook": "Before you counter, ask this.",
+      "format": "Direct-to-camera talk track with margin notes",
+      "message": "Give broker-call wording for confirming appointment windows, freight requirements and written accessorial terms. Show how to tie a counter to route or timing constraints and the carrier’s approved floor.",
+      "caption": "Start the counter with the miles and time you need the rate to cover.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Save the questions or comment with another detail you would clarify."
+      "cta": "Save the questions or add one you use on broker calls."
     },
     {
       "day": 16,
       "date": "2026-11-24",
       "activity": "Prepare & engage",
-      "title": "Time belongs in the review",
+      "title": "An appointment is part of the load",
       "category": "Education",
-      "hook": "Two loads. Same miles. Different time commitments.",
-      "format": "Side-by-side cards",
-      "message": "Pickup windows, waiting and delivery timing affect the review.",
-      "caption": "Mileage does not tell the whole schedule. Fictional comparison.",
+      "hook": "Can the driver make that delivery window?",
+      "format": "Side-by-side timeline cards",
+      "message": "Work backward from delivery. Confirm time zones, loading time, travel time and the driver’s available hours before committing. Leave the clock times blank.",
+      "caption": "Work back from delivery before you promise a pickup.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "What timing detail do you always confirm?"
+      "cta": "What appointment detail do you always confirm?"
     },
     {
       "day": 17,
       "date": "2026-11-25",
       "activity": "Publish",
-      "title": "The same rate, different trip",
+      "title": "Same pay, different deadhead",
       "category": "Education",
       "hook": "A or B? Same payment.",
-      "format": "Split-screen A/B load challenge",
-      "message": "Compare revenue across total miles while reviewing costs and time.",
-      "caption": "A or B? Same fictional payment, different total miles—and still more questions before booking.",
+      "format": "Split-screen route reveal with a viewer vote",
+      "message": "Use two labeled illustrative calculations to isolate deadhead. Then reveal what’s still needed to decide, including trip costs, appointment feasibility and where the truck will end up.",
+      "caption": "Illustrative comparison. Same payment, different empty miles. What else would you check?",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Comment A, B, or need more information, and explain the question behind your choice."
+      "cta": "Vote for the better revenue per total mile, then name the detail that could change your booking decision."
     },
     {
       "day": 18,
       "date": "2026-11-26",
       "activity": "Prepare & engage",
-      "title": "Missing information matters",
-      "category": "Product concept",
-      "hook": "What should an assistant do when an input is missing?",
-      "format": "Mockup question",
-      "message": "Flag unknown inputs instead of presenting certainty.",
-      "caption": "Concept in development: unknown should stay unknown.",
-      "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Which missing input should trigger a follow-up?"
+      "title": "When detention starts",
+      "category": "Industry tips",
+      "hook": "The truck is waiting. What should you document?",
+      "format": "Pause-and-save checklist",
+      "message": "Ask when detention starts under the written terms, when the broker needs notice, and what proof they require. Show where to note arrival and release times.",
+      "caption": "Waiting at the dock? Know when to notify the broker and what timestamps to keep.",
+      "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
+      "cta": "Save the checklist for the next long wait."
     },
     {
       "day": 19,
       "date": "2026-11-27",
       "activity": "Publish",
-      "title": "Walk through the proposed assistant",
+      "title": "Two questions behind ProfitLane",
       "category": "Product concept",
-      "hook": "Paper prototype. Two different ideas.",
-      "format": "Stop-motion paper prototype walkthrough",
-      "message": "Walk through the proposed load recommendation inputs and explain AI system tracking separately; concept-only visuals, no live detection, scoring or booking demonstration.",
-      "caption": "Paper, not a product screen: two proposed ProfitLane concepts and the questions still open.",
+      "hook": "Where would you want a second look?",
+      "format": "Overhead paper concept walkthrough",
+      "message": "Connect the proposed load score to offer review and the proposed AI system tracking to broker communication. Explain what Angel wants each idea to address using labeled paper cards with no outputs or company flags.",
+      "caption": "In development. Two ProfitLane concepts for the work that happens before a dispatcher makes the call.",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Follow for confirmed product updates; real product-exploration and demo details will be shared only when approved and available."
+      "cta": "Follow for development notes and tell us which idea you’d like Angel to explain next."
     },
     {
       "day": 20,
       "date": "2026-11-28",
       "activity": "Review & respond",
-      "title": "Make labels readable",
+      "title": "When the rate confirmation changes",
       "category": "Industry tips",
-      "hook": "Can you read the important part in two seconds?",
-      "format": "Overlay rehearsal",
-      "message": "Keep concept labels visible and explain assumptions in captions.",
-      "caption": "Clear wording helps people understand what is real and what is proposed.",
+      "hook": "Would you catch the extra stop?",
+      "format": "Spot-the-difference using generic field cards",
+      "message": "Compare an agreed checklist with the written rate confirmation. Check pay, stops, appointments, equipment and extra-charge terms. Ask for corrections in writing before dispatching.",
+      "caption": "Read the rate confirmation line by line before sending the truck.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Which part would you simplify?"
+      "cta": "Which field do you check first?"
     },
     {
       "day": 21,
       "date": "2026-11-29",
       "activity": "Review & respond",
-      "title": "Listen before the next batch",
+      "title": "Delivery is only half the plan",
       "category": "Engagement",
-      "hook": "What should we explain next: fuel, time or deadhead?",
-      "format": "Poll-style question",
-      "message": "Let qualified questions shape future education.",
-      "caption": "Choose a topic for the next recording session.",
+      "hook": "Where will the truck go after delivery?",
+      "format": "Map-free route sketch with a blank return leg",
+      "message": "Ask viewers how outbound freight availability, the next pickup or getting the driver home affects their read on the inbound offer.",
+      "caption": "The delivery city sets up your next move.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Comment fuel, time or deadhead."
+      "cta": "What makes you hesitate on a destination?"
     },
     {
       "day": 22,
       "date": "2026-11-30",
       "activity": "Publish",
-      "title": "The dispatcher stays in control",
+      "title": "What Angel confirms before saying yes",
       "category": "Brand awareness",
-      "hook": "Quick answer? Pause the clock.",
-      "format": "Angel’s pause-button desk scenario",
-      "message": "Angel explains how dispatcher experience and relationships guide decisions; AI system tracking and the score remain proposed assistance concepts.",
-      "caption": "Fictional desk challenge: quick answer, or better questions? Angel pauses the clock.",
+      "hook": "What would make you pause before booking?",
+      "format": "Angel desk Q&A with an unanswered-field reveal",
+      "message": "Ask Angel how an unconfirmed appointment, additional cost or driver constraint changes the questions he’d ask. Connect his approach to his goal of supporting dispatcher judgment.",
+      "caption": "Angel’s question for the dispatch desk. What still needs an answer before you commit the truck?",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "What information would make you pause before deciding?"
+      "cta": "What detail would make you pause?"
     },
     {
       "day": 23,
       "date": "2026-12-01",
       "activity": "Prepare & engage",
-      "title": "Build a useful reply video",
-      "category": "Engagement",
-      "hook": "A good question deserves more than a quick reply.",
-      "format": "Reply-video storyboard",
-      "message": "Answer a real question accurately; do not invent a customer comment.",
-      "caption": "We are collecting questions for the next explanation.",
-      "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Ask one specific load-review question."
+      "title": "Give the driver a useful handoff",
+      "category": "Industry tips",
+      "hook": "Could your driver check in with the details you sent?",
+      "format": "Screenshot-friendly checklist",
+      "message": "Show a blank handoff with pickup address, reference number, appointment and time zone, check-in instructions and who to contact for a problem.",
+      "caption": "A clear driver handoff starts before the truck gets to the gate.",
+      "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
+      "cta": "Save it or add the detail you always send."
     },
     {
       "day": 24,
       "date": "2026-12-02",
       "activity": "Publish",
-      "title": "Three inputs to double-check",
+      "title": "When the truck is running late",
       "category": "Industry tips",
-      "hook": "Before trusting any summary, check the inputs.",
-      "format": "Three-card checklist",
-      "message": "Verify total miles, fuel assumptions and schedule; this is not a complete operating checklist.",
-      "caption": "Better inputs help you ask better questions.",
+      "hook": "The ETA slips. Who gets the first update?",
+      "format": "Jump-cut desk checklist with a sample message template",
+      "message": "Get a realistic ETA from the driver when safe, flag the affected appointment, let the broker know early and confirm any revised window in writing.",
+      "caption": "A useful delay update says what changed, when the truck can arrive and what needs confirming.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Save these checks and add your own."
+      "cta": "Save the update template for your next schedule change."
     },
     {
       "day": 25,
       "date": "2026-12-03",
       "activity": "Prepare & engage",
-      "title": "What a demo request should explain",
+      "title": "What would make the score worth a look?",
       "category": "Product concept",
-      "hook": "Before you request a demo, you should know what is available.",
-      "format": "Founder update draft",
-      "message": "Plan a product-exploration and demo CTA only after Angel confirms the actual feature, demo and request route. No business contact details or availability are supplied.",
-      "caption": "Product updates should tell you what you can really try.",
+      "hook": "What would you want explained next to a recommendation?",
+      "format": "Quick founder poll with three cards",
+      "message": "Ask whether viewers would want to see mileage assumptions, the diesel price used or missing details first. Frame it as feedback on Angel’s proposed concept.",
+      "caption": "In development. What information would you need to judge a recommendation for yourself?",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Now: follow for development updates. Later, after approval and verification: explore the features and request a demo through the real profile link."
+      "cta": "Tell Angel what you’d need to see before you’d consider using it."
     },
     {
       "day": 26,
       "date": "2026-12-04",
       "activity": "Publish",
-      "title": "Answer a real dispatcher question",
+      "title": "Who pays if the load cancels?",
       "category": "Engagement",
-      "hook": "Let us work through one question from the dispatch desk.",
-      "format": "Comment reply; use a genuine approved question",
-      "message": "Use a real question with consent or label it as a team prompt.",
-      "caption": "A practical explanation starts with a specific question.",
+      "hook": "The truck is dispatched and the load cancels. Now what?",
+      "format": "Reply video or team FAQ with a checklist",
+      "message": "Use an actual audience question with permission if available. Otherwise introduce this as a team FAQ. Explain truck ordered not used (TONU) and what to check in the written terms, including eligibility, documentation and notice.",
+      "caption": "When a load cancels, check TONU terms and keep the dispatch and cancellation records together.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "What would you like us to work through next?"
+      "cta": "What would you like us to cover next about accessorials?"
     },
     {
       "day": 27,
       "date": "2026-12-05",
       "activity": "Review & respond",
-      "title": "Review useful responses",
-      "category": "Engagement",
-      "hook": "Which explanation helped you ask a better question?",
-      "format": "Weekly recap preparation",
-      "message": "Measure useful audience feedback without fabricating testimonials.",
-      "caption": "Your feedback helps shape the next month of education.",
-      "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Name a topic we should revisit."
+      "title": "Close the load without chasing paperwork",
+      "category": "Industry tips",
+      "hook": "Can you find the signed proof of delivery?",
+      "format": "Desk reset with a three-tab folder",
+      "message": "Show a simple way to keep the signed proof of delivery, any exception notes, and applicable receipts or written approvals together for billing follow-up.",
+      "caption": "Save the delivery paperwork while the details are fresh.",
+      "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
+      "cta": "What’s on your closeout checklist?"
     },
     {
       "day": 28,
       "date": "2026-12-06",
       "activity": "Review & respond",
-      "title": "Plan next month thoughtfully",
-      "category": "Industry tips",
-      "hook": "Do more views always mean a more useful video?",
-      "format": "Analytics worksheet",
-      "message": "Compare equal observation windows and qualified responses.",
-      "caption": "Look beyond reach when reviewing what helped.",
-      "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Choose one question to test next month."
+      "title": "What counts as a stop?",
+      "category": "Education",
+      "hook": "Is that extra stop reflected in the offer?",
+      "format": "Paper route with removable stop cards",
+      "message": "Show how to verify the full stop sequence, windows, extra miles and any separately agreed stop pay before committing.",
+      "caption": "Each stop affects the schedule. Confirm the full sequence before sending the truck.",
+      "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
+      "cta": "Which stop detail do you ask the broker to put in writing?"
     },
     {
       "day": 29,
       "date": "2026-12-07",
       "activity": "Publish",
-      "title": "What we want to learn next",
+      "title": "Help shape ProfitLane’s next update",
       "category": "Brand awareness",
-      "hook": "What would make AI assistance worth trying for you?",
-      "format": "Founder recap",
-      "message": "Recap dispatcher-first education and both proposed concepts; invite qualified product questions to support awareness and potential-customer interest.",
-      "caption": "ProfitLane is in development. Your judgment stays at the center.",
+      "hook": "Where does load review slow you down?",
+      "format": "Founder recap with a viewer choice",
+      "message": "Have Angel connect his two proposed concepts to the work they’re meant to support: evaluating offers and navigating broker communication. Ask where dispatchers want help first.",
+      "caption": "ProfitLane is in development. Angel wants to hear which part of the dispatch day needs the most support.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for product updates. When a verified page and demo-request route exist, invite viewers to explore ProfitLane and request a demo."
+      "cta": "Follow @profitlane.dispatch for confirmed updates and tell us what you’d want to explore in a future demo."
     },
     {
       "day": 30,
       "date": "2026-12-08",
       "activity": "Prepare & engage",
-      "title": "A month of learning",
+      "title": "What would you put on a new dispatcher’s desk?",
       "category": "Engagement",
-      "hook": "What should stay on the calendar next month?",
-      "format": "Month-end planning card",
-      "message": "Review actual results and choose useful next experiments.",
-      "caption": "A thoughtful next month starts with what we learned.",
+      "hook": "One checklist for a new dispatcher. What goes on it?",
+      "format": "Pinboard vote with removable topic cards",
+      "message": "Offer three options: a pre-booking checklist, a broker-call prep sheet or a cost worksheet. Use real responses to plan the next batch.",
+      "caption": "Pick the checklist you’d want a new dispatcher to have on day one.",
       "hashtags": "#ProfitLane #TruckDispatch #DispatcherLife",
-      "cta": "Suggest one topic for the next calendar."
+      "cta": "Vote for one and tell us which line belongs at the top."
     }
   ],
   "scripts": [
@@ -396,61 +396,53 @@ window.PROFITLANE_CONTENT = {
       "number": 1,
       "day": 1,
       "date": "2026-11-09",
-      "title": "AI beside the dispatcher",
-      "hook": "Replace the dispatcher? No. Assist them.",
-      "speaker": "Angel speaks to the viewer; a helper asks questions from behind the phone.",
-      "cast": "Angel speaks to the viewer; a helper asks questions from behind the phone.",
-      "concept": "The replacement question lands on Angel’s desk.",
-      "purpose": "Introduce Angel and the dispatcher-assistance mission through a real question.",
-      "props": "Phone on a mug/tripod, desk, blank notebook, two reversible cards: REPLACE? / ASSIST; approved logo asset.",
-      "setup": "Record Angel at a three-quarter desk angle, then a closer phone position for reaction shots. Use a helper’s hand to bring cards into frame.",
-      "format": "Desk-side conversation with Angel",
+      "title": "What’s missing from the offer?",
+      "hook": "What would you ask before you book?",
+      "speaker": "Angel speaks across the desk to the viewer.",
+      "cast": "Angel speaks across the desk to the viewer.",
+      "concept": "Angel flips the offer checklist to reveal the questions behind ProfitLane.",
+      "purpose": "Introduce the project through the work independent dispatchers do before booking.",
+      "props": "Blank checklist, paper route arrow, notebook and approved logo.",
+      "setup": "Use a desk-height master shot with overhead inserts on the checklist.",
+      "format": "Desk-side conversation with Angel and an overhead checklist reveal",
       "length": "About 73 seconds",
       "duration": 73,
-      "word_count": 152,
-      "script": "Helper: Replace the dispatcher?\nAngel: No. Assist them.\n\nHelper: So what do you want this to help with?\nAngel: The review before someone books. A load has more to it than the payment on the offer.\n\nAngel: Independent dispatchers are my focus. If you are an independent operator starting your own dispatching, I want this to be friendly to you too.\n\nHelper: What are you developing?\nAngel: A proposed load recommendation score and an AI system tracking concept. They have different purposes. We will show the ideas and explain the limits.\n\nHelper: And it makes the booking decision?\nAngel: That stays with the dispatcher. The method and implementation still need confirmation. These are concepts, not a working-product demonstration.\n\nAngel: I would rather talk through a practical question with you than give you a sales speech. What would you want help reviewing at your desk?\n\nAngel: Follow ProfitLane at profitlane dot dispatch. We will share practical conversations and honest updates as the ideas develop.",
-      "scenes": "0–3s: Helper slides the REPLACE? card onto Angel’s notebook; he turns it over to ASSIST. Camera: Tight overhead insert on the card, then a quick tilt to Angel. Edit: Match the card flip to a cut to Angel; no title intro before the hook.\n3–15s: Angel pulls a fictional load sheet toward the helper and points to its unanswered questions. Camera: Desk-height two-shot with the helper’s shoulder at the frame edge. Edit: Cut on the page movement; reveal a small question mark beside miles and time.\n15–28s: He places a primary-audience card at the center, secondary audience beneath it; look back to the viewer. Camera: Medium close-up; a brief overhead insert shows the audience cards. Edit: Use the existing amber to underline the primary audience; no busy pop-up effects.\n28–41s: He opens two paper tabs with the concept names, without showing a computer screen. Camera: Overhead on the two tabs, then a reaction close-up. Edit: Two short reveals timed to the two names; keep the concept label throughout.\n41–53s: Angel slides a YOUR DECISION card back to the helper, then looks at the viewer. Camera: Eye-level close-up, with the card entering the foreground. Edit: A simple slide transition follows the card, not a fake approve/decline animation.\n53–63s: He closes the concept tabs and turns the notebook to an empty question line. Camera: Slightly wider desk shot; body language relaxed rather than presenting to a podium. Edit: Hold the empty line for two seconds after the question.\n63–73s: Hold Angel’s face with the approved logo/handle in a small lower corner; no full-screen ad outro. Camera: Same desk shot, no forced pose. Edit: Fade the handle in; cut cleanly back to the notebook to create a gentle loop.",
-      "text": "0–3s: Assist the dispatcher\n3–15s: What needs reviewing?\n15–28s: Independent dispatchers first\n28–41s: Proposed concepts • In development\n41–53s: Your judgment stays central\n53–63s: What would you ask?\n63–73s: @profitlane.dispatch",
+      "word_count": 147,
+      "script": "Angel: What would you ask before you book?\n\nAngel: I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.\n\nAngel: Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.\n\nAngel: That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.\n\nAngel: I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.\n\nAngel: Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.\n\nAngel: Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?",
+      "scenes": "0–3s: Angel flips over a blank load-review checklist. Camera: Tight insert on the flip, then Angel at the desk. Edit: Cut on the card movement.\n3–15s: Draw an empty leg leading into the pickup pin. Camera: Overhead checklist insert. Edit: Underline miles to pickup in amber.\n15–28s: Put an appointment card next to a truck availability card. Camera: Desk-height close-up. Edit: Cut as the cards meet.\n28–41s: Angel turns the checklist toward the viewer. Camera: Eye-level desk shot. Edit: Keep the checklist in the foreground.\n41–53s: Show two paper concept tabs next to the checklist. Camera: Quick overhead insert, then back to Angel. Edit: Keep the development label visible while tabs are on screen.\n53–63s: Angel taps the checklist header. Camera: Desk-height close-up. Edit: Reveal the words one at a time.\n63–73s: Angle the checklist toward the viewer with a blank top line. Camera: Return to the opening shot. Edit: Hold the blank line before looping to the flip.",
+      "text": "0–3s: Before you book\n3–15s: Where is the truck empty?\n15–28s: Can the driver make the window?\n28–41s: Independent dispatchers first\n41–53s: Proposed concepts • In development\n53–63s: Miles • time • expenses\n63–73s: @profitlane.dispatch",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "Replace the dispatcher?"
-            },
-            {
               "speaker": "Angel",
-              "line": "No. Assist them."
+              "line": "What would you ask before you book?"
             }
           ],
-          "spoken": "Helper: Replace the dispatcher?\nAngel: No. Assist them.",
-          "visual": "Helper slides the REPLACE? card onto Angel’s notebook; he turns it over to ASSIST.",
-          "text": "Assist the dispatcher",
-          "camera": "Tight overhead insert on the card, then a quick tilt to Angel.",
-          "edit": "Match the card flip to a cut to Angel; no title intro before the hook.",
-          "audio": "Paper tap and clean dialogue; no music over the reply."
+          "spoken": "Angel: What would you ask before you book?",
+          "visual": "Angel flips over a blank load-review checklist.",
+          "text": "Before you book",
+          "camera": "Tight insert on the flip, then Angel at the desk.",
+          "edit": "Cut on the card movement.",
+          "audio": "Open on Angel’s voice."
         },
         {
           "start": 3,
           "end": 15,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "So what do you want this to help with?"
-            },
-            {
               "speaker": "Angel",
-              "line": "The review before someone books. A load has more to it than the payment on the offer."
+              "line": "I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate."
             }
           ],
-          "spoken": "Helper: So what do you want this to help with?\nAngel: The review before someone books. A load has more to it than the payment on the offer.",
-          "visual": "Angel pulls a fictional load sheet toward the helper and points to its unanswered questions.",
-          "text": "What needs reviewing?",
-          "camera": "Desk-height two-shot with the helper’s shoulder at the frame edge.",
-          "edit": "Cut on the page movement; reveal a small question mark beside miles and time.",
-          "audio": "Keep a natural conversational pause as Angel looks at the sheet."
+          "spoken": "Angel: I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.",
+          "visual": "Draw an empty leg leading into the pickup pin.",
+          "text": "Where is the truck empty?",
+          "camera": "Overhead checklist insert.",
+          "edit": "Underline miles to pickup in amber.",
+          "audio": "Leave a beat for the route to read."
         },
         {
           "start": 15,
@@ -458,55 +450,47 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Independent dispatchers are my focus. If you are an independent operator starting your own dispatching, I want this to be friendly to you too."
+              "line": "Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it."
             }
           ],
-          "spoken": "Angel: Independent dispatchers are my focus. If you are an independent operator starting your own dispatching, I want this to be friendly to you too.",
-          "visual": "He places a primary-audience card at the center, secondary audience beneath it; look back to the viewer.",
-          "text": "Independent dispatchers first",
-          "camera": "Medium close-up; a brief overhead insert shows the audience cards.",
-          "edit": "Use the existing amber to underline the primary audience; no busy pop-up effects.",
-          "audio": "Clear live voice, with room tone under the insert."
+          "spoken": "Angel: Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.",
+          "visual": "Put an appointment card next to a truck availability card.",
+          "text": "Can the driver make the window?",
+          "camera": "Desk-height close-up.",
+          "edit": "Cut as the cards meet.",
+          "audio": "Keep the tone conversational."
         },
         {
           "start": 28,
           "end": 41,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "What are you developing?"
-            },
-            {
               "speaker": "Angel",
-              "line": "A proposed load recommendation score and an AI system tracking concept. They have different purposes. We will show the ideas and explain the limits."
+              "line": "That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too."
             }
           ],
-          "spoken": "Helper: What are you developing?\nAngel: A proposed load recommendation score and an AI system tracking concept. They have different purposes. We will show the ideas and explain the limits.",
-          "visual": "He opens two paper tabs with the concept names, without showing a computer screen.",
-          "text": "Proposed concepts • In development",
-          "camera": "Overhead on the two tabs, then a reaction close-up.",
-          "edit": "Two short reveals timed to the two names; keep the concept label throughout.",
-          "audio": "Two soft paper sounds; avoid fake software notification noises."
+          "spoken": "Angel: That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.",
+          "visual": "Angel turns the checklist toward the viewer.",
+          "text": "Independent dispatchers first",
+          "camera": "Eye-level desk shot.",
+          "edit": "Keep the checklist in the foreground.",
+          "audio": "Speak as if answering one person at the desk."
         },
         {
           "start": 41,
           "end": 53,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "And it makes the booking decision?"
-            },
-            {
               "speaker": "Angel",
-              "line": "That stays with the dispatcher. The method and implementation still need confirmation. These are concepts, not a working-product demonstration."
+              "line": "I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call."
             }
           ],
-          "spoken": "Helper: And it makes the booking decision?\nAngel: That stays with the dispatcher. The method and implementation still need confirmation. These are concepts, not a working-product demonstration.",
-          "visual": "Angel slides a YOUR DECISION card back to the helper, then looks at the viewer.",
-          "text": "Your judgment stays central",
-          "camera": "Eye-level close-up, with the card entering the foreground.",
-          "edit": "A simple slide transition follows the card, not a fake approve/decline animation.",
-          "audio": "Let the short answer land before continuing."
+          "spoken": "Angel: I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.",
+          "visual": "Show two paper concept tabs next to the checklist.",
+          "text": "Proposed concepts • In development",
+          "camera": "Quick overhead insert, then back to Angel.",
+          "edit": "Keep the development label visible while tabs are on screen.",
+          "audio": "Read the ideas without a sales cadence."
         },
         {
           "start": 53,
@@ -514,15 +498,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "I would rather talk through a practical question with you than give you a sales speech. What would you want help reviewing at your desk?"
+              "line": "Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them."
             }
           ],
-          "spoken": "Angel: I would rather talk through a practical question with you than give you a sales speech. What would you want help reviewing at your desk?",
-          "visual": "He closes the concept tabs and turns the notebook to an empty question line.",
-          "text": "What would you ask?",
-          "camera": "Slightly wider desk shot; body language relaxed rather than presenting to a podium.",
-          "edit": "Hold the empty line for two seconds after the question.",
-          "audio": "Leave the final beat quiet enough to invite a response."
+          "spoken": "Angel: Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.",
+          "visual": "Angel taps the checklist header.",
+          "text": "Miles • time • expenses",
+          "camera": "Desk-height close-up.",
+          "edit": "Reveal the words one at a time.",
+          "audio": "Keep the paper taps below the voice."
         },
         {
           "start": 63,
@@ -530,189 +514,177 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Follow ProfitLane at profitlane dot dispatch. We will share practical conversations and honest updates as the ideas develop."
+              "line": "Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?"
             }
           ],
-          "spoken": "Angel: Follow ProfitLane at profitlane dot dispatch. We will share practical conversations and honest updates as the ideas develop.",
-          "visual": "Hold Angel’s face with the approved logo/handle in a small lower corner; no full-screen ad outro.",
+          "spoken": "Angel: Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?",
+          "visual": "Angle the checklist toward the viewer with a blank top line.",
           "text": "@profitlane.dispatch",
-          "camera": "Same desk shot, no forced pose.",
-          "edit": "Fade the handle in; cut cleanly back to the notebook to create a gentle loop.",
-          "audio": "Dialogue stays foreground; optional quiet licensed instrumental only under the outro."
+          "camera": "Return to the opening shot.",
+          "edit": "Hold the blank line before looping to the flip.",
+          "audio": "End on room tone."
         }
       ],
-      "caption": "Who makes the call at your dispatch desk? Angel’s answer is the starting point for ProfitLane. In development.",
+      "caption": "Meet Angel and the dispatch questions behind ProfitLane. In development.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for practical conversations and honest product updates."
+      "cta": "Follow @profitlane.dispatch for load-review tips and development updates."
     },
     {
       "number": 2,
       "day": 3,
       "date": "2026-11-11",
       "title": "The miles before the load",
-      "hook": "Five hundred miles. From where?",
-      "speaker": "Two helpers play Dispatcher and Broker; one person can play both using separate phone positions and labeled jump cuts. Angel does not appear.",
-      "cast": "Two helpers play Dispatcher and Broker; one person can play both using separate phone positions and labeled jump cuts. Angel does not appear.",
-      "concept": "A tempting loaded-mile figure gets interrupted by the road to pickup.",
-      "purpose": "Make total-mile arithmetic part of a believable load-review conversation.",
-      "props": "Two phone/headset setups, fictional offer sheet, toy truck or paper arrow, hand-drawn route, calculator.",
-      "setup": "Give Dispatcher the left side of the frame and Broker the right. Keep role labels and FICTIONAL ROLE-PLAY visible. Route is a schematic, not a real geographic trip.",
-      "format": "Fictional dispatcher–broker phone role-play",
+      "hook": "Did you count the miles to pickup?",
+      "speaker": "One host narrates a tabletop walkthrough.",
+      "cast": "One host narrates a tabletop walkthrough.",
+      "concept": "The empty leg slides into frame and changes the calculation.",
+      "purpose": "Include pre-pickup deadhead when comparing revenue per mile through delivery.",
+      "props": "Two route strips, pickup pin, marker and calculator.",
+      "setup": "Film overhead. Keep the illustrative calculation label visible whenever figures appear.",
+      "format": "Overhead route strip and calculator reveal",
       "length": "About 78 seconds",
       "duration": 78,
-      "word_count": 147,
-      "script": "Broker: Five hundred miles.\nDispatcher: From where?\n\nBroker: The offer is twelve hundred dollars for five hundred loaded miles.\nDispatcher: Let me check the miles to pickup before I compare that rate.\n\nDispatcher: In this example, the truck is one hundred empty miles from pickup. Watch what happens if I leave that drive out of the comparison.\n\nDispatcher: Twelve hundred divided by five hundred is two forty per loaded mile. But one hundred empty plus five hundred loaded makes six hundred total miles.\n\nDispatcher: Now twelve hundred divided by six hundred is two dollars per total mile. Same offer, different comparison. Neither number is profit or an automatic yes.\n\nDispatcher: Back to the call. I also need the schedule, requirements and costs before deciding.\nBroker: Which detail do you want to confirm first?\n\nDispatcher: Your turn. What would you ask next? Start with a question, not just a yes or no. This is a fictional teaching example.",
-      "scenes": "0–3s: Fictional offer sheet lands on Dispatcher’s desk; they lift one eyebrow and reach for the phone. Camera: Fast close-up of the sheet, then Dispatcher’s face. Edit: Hard cut with a phone-pickup movement; role labels appear immediately.\n3–15s: Split-screen Broker right and Dispatcher left. Dispatcher circles loaded on the paper sheet. Camera: Alternating over-shoulder phone angles; insert on the circled word. Edit: Freeze the call for a fraction of a second when loaded is circled.\n15–28s: Move a toy truck along the empty leg before it reaches the pickup pin. Camera: Overhead route strip; only the helper’s hand and toy are visible. Edit: Use an amber moving dashed line for the empty leg; a counter runs 0 to 100.\n28–41s: Calculator shows the first division; then empty and loaded strips join end to end. Camera: Macro calculator insert, then overhead on the route join. Edit: Match cut on the plus sign to the joined route; hold 100 + 500 = 600.\n41–54s: Two division results sit side by side, labeled loaded and total; no acceptance stamp. Camera: Top-down with results large enough for a phone screen. Edit: Reveal the total-mile result from under a flap; underline revenue, not profit.\n54–67s: Return to the split-screen; Dispatcher points to blank schedule and requirement fields. Camera: Same opposing phone angles, with a tight insert on the blanks. Edit: Use a quick rewind of the toy to signal returning to the conversation, not a second trip.\n67–78s: Dispatcher looks away from the phone to the viewer; the route remains visible beside them. Camera: Medium close-up with the route at the lower edge. Edit: Hold the question for two seconds; end on the original pickup pin for a visual loop.",
-      "text": "0–3s: Fictional role-play\n3–15s: Fictional offer: $1,200 / 500 loaded miles\n15–28s: 100 deadhead miles before pickup\n28–41s: $2.40/loaded mile → 600 total miles\n41–54s: $1,200 ÷ 600 = $2.00/total mile\n54–67s: What is still missing?\n67–78s: Comment your next question",
+      "word_count": 149,
+      "script": "Host: Did you count the miles to pickup?\n\nHost: Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.\n\nHost: Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.\n\nHost: Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.\n\nHost: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.\n\nHost: On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.\n\nHost: Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?",
+      "scenes": "0–3s: Slide the empty route strip up to the pickup pin. Camera: Close overhead. Edit: Cut on the two strips meeting.\n3–15s: Place the payment above the loaded strip and write the division. Camera: Locked overhead. Edit: Hold the units beside the result.\n15–28s: Unfold the strip before pickup and mark its start as truck empty. Camera: Wider overhead shot. Edit: Reveal the extra strip before showing the sum.\n28–41s: Join the strips and write the total underneath. Camera: Top down with both ends visible. Edit: Hold the equation in the same frame as the route.\n41–54s: Place the two results side by side. Camera: Close-up on both units. Edit: Underline total miles on the second result.\n54–67s: Point to the route start and pickup pin. Camera: Overhead with a quick eye-level insert. Edit: Trace the route with a pencil.\n67–78s: Leave both route strips and the pickup pin visible. Camera: Return to the opening crop. Edit: Reset the empty strip for the loop.",
+      "text": "0–3s: Illustrative calculation\n3–15s: $1,200 ÷ 500 loaded mi = $2.40/loaded mi\n15–28s: 100 deadhead miles to pickup\n28–41s: 100 + 500 = 600 total miles\n41–54s: $1,200 ÷ 600 mi = $2.00/total mi\n54–67s: Confirm empty location and pickup\n67–78s: Where is the truck empty?",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "Five hundred miles."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "From where?"
+              "speaker": "Host",
+              "line": "Did you count the miles to pickup?"
             }
           ],
-          "spoken": "Broker: Five hundred miles.\nDispatcher: From where?",
-          "visual": "Fictional offer sheet lands on Dispatcher’s desk; they lift one eyebrow and reach for the phone.",
-          "text": "Fictional role-play",
-          "camera": "Fast close-up of the sheet, then Dispatcher’s face.",
-          "edit": "Hard cut with a phone-pickup movement; role labels appear immediately.",
-          "audio": "Soft phone pickup sound, not a copied real call."
+          "spoken": "Host: Did you count the miles to pickup?",
+          "visual": "Slide the empty route strip up to the pickup pin.",
+          "text": "Illustrative calculation",
+          "camera": "Close overhead.",
+          "edit": "Cut on the two strips meeting.",
+          "audio": "Use one paper tap."
         },
         {
           "start": 3,
           "end": 15,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "The offer is twelve hundred dollars for five hundred loaded miles."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "Let me check the miles to pickup before I compare that rate."
+              "speaker": "Host",
+              "line": "Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile."
             }
           ],
-          "spoken": "Broker: The offer is twelve hundred dollars for five hundred loaded miles.\nDispatcher: Let me check the miles to pickup before I compare that rate.",
-          "visual": "Split-screen Broker right and Dispatcher left. Dispatcher circles loaded on the paper sheet.",
-          "text": "Fictional offer: $1,200 / 500 loaded miles",
-          "camera": "Alternating over-shoulder phone angles; insert on the circled word.",
-          "edit": "Freeze the call for a fraction of a second when loaded is circled.",
-          "audio": "Record each side cleanly; do not use radio-style distortion that hides words."
+          "spoken": "Host: Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.",
+          "visual": "Place the payment above the loaded strip and write the division.",
+          "text": "$1,200 ÷ 500 loaded mi = $2.40/loaded mi",
+          "camera": "Locked overhead.",
+          "edit": "Hold the units beside the result.",
+          "audio": "Read the units out loud."
         },
         {
           "start": 15,
           "end": 28,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "In this example, the truck is one hundred empty miles from pickup. Watch what happens if I leave that drive out of the comparison."
+              "speaker": "Host",
+              "line": "Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away."
             }
           ],
-          "spoken": "Dispatcher: In this example, the truck is one hundred empty miles from pickup. Watch what happens if I leave that drive out of the comparison.",
-          "visual": "Move a toy truck along the empty leg before it reaches the pickup pin.",
-          "text": "100 deadhead miles before pickup",
-          "camera": "Overhead route strip; only the helper’s hand and toy are visible.",
-          "edit": "Use an amber moving dashed line for the empty leg; a counter runs 0 to 100.",
-          "audio": "Short wheel-slide sound; narration replaces the phone-call audio."
+          "spoken": "Host: Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.",
+          "visual": "Unfold the strip before pickup and mark its start as truck empty.",
+          "text": "100 deadhead miles to pickup",
+          "camera": "Wider overhead shot.",
+          "edit": "Reveal the extra strip before showing the sum.",
+          "audio": "Pause between the question and the mileage."
         },
         {
           "start": 28,
           "end": 41,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "Twelve hundred divided by five hundred is two forty per loaded mile. But one hundred empty plus five hundred loaded makes six hundred total miles."
+              "speaker": "Host",
+              "line": "Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery."
             }
           ],
-          "spoken": "Dispatcher: Twelve hundred divided by five hundred is two forty per loaded mile. But one hundred empty plus five hundred loaded makes six hundred total miles.",
-          "visual": "Calculator shows the first division; then empty and loaded strips join end to end.",
-          "text": "$2.40/loaded mile → 600 total miles",
-          "camera": "Macro calculator insert, then overhead on the route join.",
-          "edit": "Match cut on the plus sign to the joined route; hold 100 + 500 = 600.",
-          "audio": "A single calculator click is enough; leave two seconds for the equation."
+          "spoken": "Host: Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.",
+          "visual": "Join the strips and write the total underneath.",
+          "text": "100 + 500 = 600 total miles",
+          "camera": "Top down with both ends visible.",
+          "edit": "Hold the equation in the same frame as the route.",
+          "audio": "Use one marker sound."
         },
         {
           "start": 41,
           "end": 54,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "Now twelve hundred divided by six hundred is two dollars per total mile. Same offer, different comparison. Neither number is profit or an automatic yes."
+              "speaker": "Host",
+              "line": "Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs."
             }
           ],
-          "spoken": "Dispatcher: Now twelve hundred divided by six hundred is two dollars per total mile. Same offer, different comparison. Neither number is profit or an automatic yes.",
-          "visual": "Two division results sit side by side, labeled loaded and total; no acceptance stamp.",
-          "text": "$1,200 ÷ 600 = $2.00/total mile",
-          "camera": "Top-down with results large enough for a phone screen.",
-          "edit": "Reveal the total-mile result from under a flap; underline revenue, not profit.",
-          "audio": "Keep speech steady and let the reveal hold."
+          "spoken": "Host: Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.",
+          "visual": "Place the two results side by side.",
+          "text": "$1,200 ÷ 600 mi = $2.00/total mi",
+          "camera": "Close-up on both units.",
+          "edit": "Underline total miles on the second result.",
+          "audio": "Leave a short reading pause."
         },
         {
           "start": 54,
           "end": 67,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "Back to the call. I also need the schedule, requirements and costs before deciding."
-            },
-            {
-              "speaker": "Broker",
-              "line": "Which detail do you want to confirm first?"
+              "speaker": "Host",
+              "line": "On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison."
             }
           ],
-          "spoken": "Dispatcher: Back to the call. I also need the schedule, requirements and costs before deciding.\nBroker: Which detail do you want to confirm first?",
-          "visual": "Return to the split-screen; Dispatcher points to blank schedule and requirement fields.",
-          "text": "What is still missing?",
-          "camera": "Same opposing phone angles, with a tight insert on the blanks.",
-          "edit": "Use a quick rewind of the toy to signal returning to the conversation, not a second trip.",
-          "audio": "Resume the original room tone and phone-side dialogue."
+          "spoken": "Host: On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.",
+          "visual": "Point to the route start and pickup pin.",
+          "text": "Confirm empty location and pickup",
+          "camera": "Overhead with a quick eye-level insert.",
+          "edit": "Trace the route with a pencil.",
+          "audio": "Deliver as a tip someone could use at the desk."
         },
         {
           "start": 67,
           "end": 78,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "Your turn. What would you ask next? Start with a question, not just a yes or no. This is a fictional teaching example."
+              "speaker": "Host",
+              "line": "Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?"
             }
           ],
-          "spoken": "Dispatcher: Your turn. What would you ask next? Start with a question, not just a yes or no. This is a fictional teaching example.",
-          "visual": "Dispatcher looks away from the phone to the viewer; the route remains visible beside them.",
-          "text": "Comment your next question",
-          "camera": "Medium close-up with the route at the lower edge.",
-          "edit": "Hold the question for two seconds; end on the original pickup pin for a visual loop.",
-          "audio": "No celebratory sound or claimed booking outcome."
+          "spoken": "Host: Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?",
+          "visual": "Leave both route strips and the pickup pin visible.",
+          "text": "Where is the truck empty?",
+          "camera": "Return to the opening crop.",
+          "edit": "Reset the empty strip for the loop.",
+          "audio": "Finish on the question."
         }
       ],
-      "caption": "Fictional offer: $1,200, 500 loaded miles… plus the miles before pickup. What would you ask next?",
+      "caption": "Illustrative calculation. The empty drive changes what the offer pays per mile driven.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Comment with the first detail you would confirm before discussing the rate."
+      "cta": "Save the total-miles check for your next load review."
     },
     {
       "number": 3,
       "day": 5,
       "date": "2026-11-13",
-      "title": "Revenue is not take-home pay",
+      "title": "Where the load payment goes",
       "hook": "Twelve hundred. How much stays?",
       "speaker": "Helper’s hands and a conversational helper voiceover. Angel does not appear.",
       "cast": "Helper’s hands and a conversational helper voiceover. Angel does not appear.",
       "concept": "The viewer guesses what remains as expense cards slide into the payment.",
       "purpose": "Distinguish payment, a partial remainder and actual take-home pay.",
       "props": "Paper $1,200 payment card, removable $400 fuel / $50 toll / $300 allocated-cost cards, folded question flap, calculator.",
-      "setup": "Film overhead on off-white paper. Build each calculation in camera; use a phone editor only for counters and a two-second countdown.",
-      "format": "Hands-only money-and-cost reveal challenge",
+      "setup": "Film overhead on off-white paper. Build each calculation in camera; use a phone editor only for counters and a two-second countdown. Keep the illustrative label visible whenever calculation figures appear.",
+      "format": "Hands-only expense-card reveal",
       "length": "About 82 seconds",
       "duration": 82,
-      "word_count": 155,
-      "script": "Host: Twelve hundred. How much stays?\n\nHost: Before you guess, these are made-up teaching numbers. They are not typical industry costs or a ProfitLane calculation. Keep your answer in mind.\n\nHost: First, suppose fuel is four hundred dollars. Then tolls are fifty. Slide those out of the payment. What is left at this step?\n\nHost: Seven hundred and fifty. Now suppose we allocate three hundred in other operating costs. Here comes the next reveal: four hundred and fifty remains in this example.\n\nHost: Did you call that profit? Wait. It is a remainder after only the costs we listed. It is not automatically a wage or final take-home pay.\n\nHost: Labor, maintenance, insurance, financing, applicable fees and taxes may still need review. Check what applies to your business and avoid counting the same expense twice.\n\nHost: What cost would you check next? Put one in the comments. A useful review starts with what the payment needs to cover, not the headline alone.",
-      "scenes": "0–3s: Hands cover a folded remainder flap under a $1,200 payment card. Camera: Overhead close-up; no presenter introduction. Edit: Quick push-in made by moving the phone slightly closer in a second take.\n3–15s: Set four face-down expense cards around the payment; leave the answer flap closed. Camera: Locked top-down, with all numbers inside the central safe area. Edit: A two-second 3–2–1 graphic invites a guess; do not claim a live poll.\n15–28s: Flip fuel and toll cards and slide each under the payment while a handwritten counter drops. Camera: Close-up on each flip, then return to the overhead master shot. Edit: Reveal $750 only after the question; use charcoal numbers on off-white.\n28–42s: Move the $300 card, then lift the remainder flap to reveal $450. Camera: Side close-up of the lifting flap, then full worksheet overhead. Edit: One clean answer reveal; no green profit badge or cash-rain animation.\n42–56s: A WAIT tab slides over the word profit on a separate question card, leaving the calculation visible. Camera: Overhead, then a tight insert on costs listed versus costs not listed. Edit: Widen the frame to reveal space below the worksheet for more questions.\n56–70s: Fan out possible-cost cards, keeping them unpriced; do not pretend the list is complete. Camera: Low desk-level fan reveal, then return to the full overhead shot. Edit: Bring in three cards at a time to avoid a wall of text.\n70–82s: Leave the empty next-cost slot in frame and place a pencil beside it. Camera: Locked top-down; optional hand points to the blank slot. Edit: Hold the question two seconds, then fold the answer flap shut to loop.",
-      "text": "0–3s: Fictional expense challenge\n3–15s: Hypothetical inputs • Not a product result\n15–28s: $1,200 − $400 − $50 = ?\n28–42s: $750 − $300 = $450 remaining\n42–56s: A partial remainder is not final take-home pay\n56–70s: Which applicable costs are still missing?\n70–82s: What would you check next?",
+      "word_count": 151,
+      "script": "Host: Twelve hundred. How much stays?\n\nHost: These are illustrative amounts. Guess what remains after these expenses, then think of one more cost you’d check before calling it profit.\n\nHost: First, suppose fuel is four hundred dollars. Then tolls are fifty. Slide those out of the payment. What is left at this step?\n\nHost: Seven hundred and fifty. Now suppose we allocate three hundred in other operating costs. Here comes the next reveal: four hundred and fifty remains in this example.\n\nHost: That’s the partial remainder after the expenses you’ve counted so far. Before you estimate take-home pay, check what’s still missing from the worksheet.\n\nHost: Labor, maintenance, insurance, financing, applicable fees and taxes may still need review. Check what applies to your business and avoid counting the same expense twice.\n\nHost: What cost would you check next? Put one in the comments. A useful review starts with what the payment needs to cover, not the headline alone.",
+      "scenes": "0–3s: Hands cover a folded remainder flap under a $1,200 payment card. Camera: Overhead close-up; no presenter introduction. Edit: Quick push-in made by moving the phone slightly closer in a second take.\n3–15s: Set three face-down expense cards around the payment; leave the answer flap closed. Camera: Locked top-down, with all numbers inside the central safe area. Edit: A two-second 3–2–1 graphic invites a guess; do not claim a live poll.\n15–28s: Flip fuel and toll cards and slide each under the payment while a handwritten counter drops. Camera: Close-up on each flip, then return to the overhead master shot. Edit: Reveal $750 only after the question; use charcoal numbers on off-white.\n28–42s: Move the $300 card, then lift the remainder flap to reveal $450. Camera: Side close-up of the lifting flap, then full worksheet overhead. Edit: One clean answer reveal; no green profit badge or cash-rain animation.\n42–56s: Place a partial remainder tab beside the calculation and point to the blank expense line. Camera: Overhead, then a tight insert on costs listed versus costs not listed. Edit: Widen the frame to reveal space below the worksheet for more questions.\n56–70s: Fan out possible-cost cards, keeping them unpriced; do not pretend the list is complete. Camera: Low desk-level fan reveal, then return to the full overhead shot. Edit: Bring in three cards at a time to avoid a wall of text.\n70–82s: Leave the empty next-cost slot in frame and place a pencil beside it. Camera: Locked top-down; optional hand points to the blank slot. Edit: Hold the question two seconds, then fold the answer flap shut to loop.",
+      "text": "0–3s: Illustrative expense calculation\n3–15s: Illustrative expenses\n15–28s: $1,200 − $400 − $50 = ?\n28–42s: $750 − $300 = $450 remaining\n42–56s: Partial remainder • Check remaining expenses\n56–70s: Which applicable costs are still missing?\n70–82s: What would you check next?",
       "beats": [
         {
           "start": 0,
@@ -725,7 +697,7 @@ window.PROFITLANE_CONTENT = {
           ],
           "spoken": "Host: Twelve hundred. How much stays?",
           "visual": "Hands cover a folded remainder flap under a $1,200 payment card.",
-          "text": "Fictional expense challenge",
+          "text": "Illustrative expense calculation",
           "camera": "Overhead close-up; no presenter introduction.",
           "edit": "Quick push-in made by moving the phone slightly closer in a second take.",
           "audio": "Paper tap marks the hook."
@@ -736,12 +708,12 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Before you guess, these are made-up teaching numbers. They are not typical industry costs or a ProfitLane calculation. Keep your answer in mind."
+              "line": "These are illustrative amounts. Guess what remains after these expenses, then think of one more cost you’d check before calling it profit."
             }
           ],
-          "spoken": "Host: Before you guess, these are made-up teaching numbers. They are not typical industry costs or a ProfitLane calculation. Keep your answer in mind.",
-          "visual": "Set four face-down expense cards around the payment; leave the answer flap closed.",
-          "text": "Hypothetical inputs • Not a product result",
+          "spoken": "Host: These are illustrative amounts. Guess what remains after these expenses, then think of one more cost you’d check before calling it profit.",
+          "visual": "Set three face-down expense cards around the payment; leave the answer flap closed.",
+          "text": "Illustrative expenses",
           "camera": "Locked top-down, with all numbers inside the central safe area.",
           "edit": "A two-second 3–2–1 graphic invites a guess; do not claim a live poll.",
           "audio": "Brief ticking under the visual hold only."
@@ -784,15 +756,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Did you call that profit? Wait. It is a remainder after only the costs we listed. It is not automatically a wage or final take-home pay."
+              "line": "That’s the partial remainder after the expenses you’ve counted so far. Before you estimate take-home pay, check what’s still missing from the worksheet."
             }
           ],
-          "spoken": "Host: Did you call that profit? Wait. It is a remainder after only the costs we listed. It is not automatically a wage or final take-home pay.",
-          "visual": "A WAIT tab slides over the word profit on a separate question card, leaving the calculation visible.",
-          "text": "A partial remainder is not final take-home pay",
+          "spoken": "Host: That’s the partial remainder after the expenses you’ve counted so far. Before you estimate take-home pay, check what’s still missing from the worksheet.",
+          "visual": "Place a partial remainder tab beside the calculation and point to the blank expense line.",
+          "text": "Partial remainder • Check remaining expenses",
           "camera": "Overhead, then a tight insert on costs listed versus costs not listed.",
           "edit": "Widen the frame to reveal space below the worksheet for more questions.",
-          "audio": "Give wait a short pause; keep the delivery friendly, not a gotcha."
+          "audio": "Pause after partial remainder."
         },
         {
           "start": 56,
@@ -827,69 +799,61 @@ window.PROFITLANE_CONTENT = {
           "audio": "End on the paper fold with no sales outro."
         }
       ],
-      "caption": "The payment card says $1,200. What has it still got to cover? All numbers are fictional teaching inputs.",
+      "caption": "Illustrative amounts. Give each expense its own line before estimating what’s left.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Name one cost you would check before calling a remainder take-home pay."
+      "cta": "Which expense would you add to the worksheet?"
     },
     {
       "number": 4,
       "day": 8,
       "date": "2026-11-16",
-      "title": "Angel and the mission",
-      "hook": "Why build ProfitLane? To help dispatchers.",
-      "speaker": "Angel speaks directly to the viewer; helper asks short off-camera questions.",
-      "cast": "Angel speaks directly to the viewer; helper asks short off-camera questions.",
-      "concept": "A helper asks Angel why the project exists while he sorts a draft storyboard.",
-      "purpose": "Let Angel state his genuine mission using only the reasons already supplied.",
-      "props": "Draft storyboard pages labeled CONCEPT, notebook, phone/tripod, existing logo asset.",
-      "setup": "Film in an ordinary quiet work area. Get desk-level hands footage and two angles of Angel in the same seat. The setup is a filming session, not a claimed product-development milestone.",
-      "format": "Behind-the-scenes founder conversation",
+      "title": "Angel’s first questions for a new dispatcher",
+      "hook": "What should a new dispatcher ask first?",
+      "speaker": "Angel answers across the desk. Let him describe his approximately eight years in trucking in his own words once he confirms the wording.",
+      "cast": "Angel answers across the desk. Let him describe his approximately eight years in trucking in his own words once he confirms the wording.",
+      "concept": "A client-to-client conversation about what Angel would tell a newer dispatcher.",
+      "purpose": "Connect Angel’s trucking background and his priorities for newer dispatchers to the project.",
+      "props": "Notebook, blank review cards and phone stand.",
+      "setup": "Film at eye level. Treat the lines as interview prompts and use Angel’s approved wording for his background and answers.",
+      "format": "Client-to-client founder Q&A at the desk",
       "length": "About 75 seconds",
       "duration": 75,
-      "word_count": 174,
-      "script": "Helper: Why build ProfitLane?\nAngel: To help dispatchers.\n\nHelper: What do you want people to understand first?\nAngel: Dispatchers are the focus. I want this platform to be for dispatching, with their judgment still in the picture.\n\nAngel: Independent operators who want to start their own dispatching are welcome too. I want to explain the product in a way that makes sense to someone at the desk.\n\nHelper: What is the reason behind the recommendation score?\nAngel: I want it to give newer dispatchers a little help reviewing a load before booking. It is a recommendation concept, not a guaranteed result.\n\nHelper: And what should stay with the person?\nAngel: The questions, the context and the final decision. The ideas are still in development. We need to be clear about what is proposed and what works.\n\nAngel: I am more comfortable with a client-to-client conversation. So ask me a practical question. That is how I would like to talk about ProfitLane here.\n\nAngel: What would you want to know before exploring it? Leave a question, and we can use it to shape a clear explanation.",
-      "scenes": "0–3s: Helper places two storyboard pages in front of Angel as the camera is already rolling. Camera: Candid-feeling desk two-shot; staged for filming, not secret footage. Edit: Start mid-action rather than with a logo animation.\n3–15s: Angel moves the DISPATCHERS page to the center; the helper stays partly off camera. Camera: Eye-level close-up with a brief hands insert. Edit: Cut on Angel’s hand movement to keep the explanation active.\n15–28s: He turns a page from audience to a simple draft explanation; no real product UI is visible. Camera: Three-quarter desk angle, then over-shoulder on the draft. Edit: Use a page-turn match cut; show only the key phrase, not paragraphs.\n28–41s: Angel points to a paper list headed REVIEW FIRST; the score number is deliberately absent. Camera: Hands close-up, then Angel’s answer in medium shot. Edit: Reveal one review-question tab as he says before booking.\n41–54s: He places a YOUR DECISION tab at the end of the storyboard and looks at the viewer. Camera: Eye-level close-up; use a gentle crop change for emphasis. Edit: Hold the decision tab next to his answer; do not simulate a software confirmation.\n54–65s: Angel slides the helper’s notebook back with a blank question line. Camera: Slightly wider two-shot showing a real conversation setup. Edit: Return to the opening composition for continuity.\n65–75s: Finish with Angel and the notebook; show the approved handle unobtrusively. Camera: Medium close-up; no posed “founder hero” shot required. Edit: Hold two seconds, then cut to the next storyboard page as a loop.",
-      "text": "0–3s: Behind the idea • Angel\n3–15s: Independent dispatchers first\n15–28s: Also for operators starting their own dispatching\n28–41s: Proposed recommendation • Human review\n41–54s: AI assists. The dispatcher decides.\n54–65s: Ask Angel a practical question\n65–75s: @profitlane.dispatch",
+      "word_count": 167,
+      "script": "Angel: What should a new dispatcher ask first?\n\nAngel: Before getting into the rate, I’d ask where and when the truck is ready. That tells you how much time and driving you have before pickup.\n\nAngel: Then I’d confirm the freight fits the equipment and check the appointment with the driver. If something’s missing, I’d turn that into my next question for the broker.\n\nAngel: That’s the kind of support I want ProfitLane to provide. A newer dispatcher should have the relevant details in front of them when it’s time to review an offer.\n\nAngel: One idea I’m exploring is a recommendation score. It’s in development. The dispatcher still has to weigh the schedule, the costs and what they know about the truck.\n\nAngel: My focus is independent dispatchers. If you’re an operator starting to handle your own dispatching, I want these conversations to speak to you too.\n\nAngel: What would you ask if you were reviewing your first load? Leave the question and I’ll use it to guide what we talk through next.",
+      "scenes": "0–3s: Angel sets a blank checklist between himself and the viewer. Camera: Unhurried eye-level shot. Edit: Open on the question.\n3–15s: Write empty location and ready time. Camera: Overhead insert with the desk still visible. Edit: Cut as the pen hits the page.\n15–28s: Angel adds equipment and pickup window to the page. Camera: Cut from Angel to the card. Edit: Reveal one field at a time.\n28–41s: Angel brings the questions together on one page. Camera: Eye-level medium close-up. Edit: Keep the hands and page in frame.\n41–54s: Place a small concept tab alongside the notebook. Camera: Three-quarter desk angle. Edit: Keep the concept label visible for the whole explanation.\n54–65s: Angel turns the page toward the viewer. Camera: Return to eye level. Edit: Hold on Angel as he finishes.\n65–75s: Leave an empty question line in the notebook. Camera: Opening desk angle. Edit: Hold the page before looping.",
+      "text": "0–3s: Ask Angel\n3–15s: Where and when is the truck ready?\n15–28s: Equipment fit • Appointment\n28–41s: What do you need to review?\n41–54s: Proposed recommendation • In development\n54–65s: Independent dispatchers first\n65–75s: What would you ask Angel?",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "Why build ProfitLane?"
-            },
-            {
               "speaker": "Angel",
-              "line": "To help dispatchers."
+              "line": "What should a new dispatcher ask first?"
             }
           ],
-          "spoken": "Helper: Why build ProfitLane?\nAngel: To help dispatchers.",
-          "visual": "Helper places two storyboard pages in front of Angel as the camera is already rolling.",
-          "text": "Behind the idea • Angel",
-          "camera": "Candid-feeling desk two-shot; staged for filming, not secret footage.",
-          "edit": "Start mid-action rather than with a logo animation.",
-          "audio": "Clean live voices and a light page sound."
+          "spoken": "Angel: What should a new dispatcher ask first?",
+          "visual": "Angel sets a blank checklist between himself and the viewer.",
+          "text": "Ask Angel",
+          "camera": "Unhurried eye-level shot.",
+          "edit": "Open on the question.",
+          "audio": "Record clean desk audio."
         },
         {
           "start": 3,
           "end": 15,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "What do you want people to understand first?"
-            },
-            {
               "speaker": "Angel",
-              "line": "Dispatchers are the focus. I want this platform to be for dispatching, with their judgment still in the picture."
+              "line": "Before getting into the rate, I’d ask where and when the truck is ready. That tells you how much time and driving you have before pickup."
             }
           ],
-          "spoken": "Helper: What do you want people to understand first?\nAngel: Dispatchers are the focus. I want this platform to be for dispatching, with their judgment still in the picture.",
-          "visual": "Angel moves the DISPATCHERS page to the center; the helper stays partly off camera.",
-          "text": "Independent dispatchers first",
-          "camera": "Eye-level close-up with a brief hands insert.",
-          "edit": "Cut on Angel’s hand movement to keep the explanation active.",
-          "audio": "Keep a natural pause between question and answer."
+          "spoken": "Angel: Before getting into the rate, I’d ask where and when the truck is ready. That tells you how much time and driving you have before pickup.",
+          "visual": "Write empty location and ready time.",
+          "text": "Where and when is the truck ready?",
+          "camera": "Overhead insert with the desk still visible.",
+          "edit": "Cut as the pen hits the page.",
+          "audio": "Leave space after the first question."
         },
         {
           "start": 15,
@@ -897,55 +861,47 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Independent operators who want to start their own dispatching are welcome too. I want to explain the product in a way that makes sense to someone at the desk."
+              "line": "Then I’d confirm the freight fits the equipment and check the appointment with the driver. If something’s missing, I’d turn that into my next question for the broker."
             }
           ],
-          "spoken": "Angel: Independent operators who want to start their own dispatching are welcome too. I want to explain the product in a way that makes sense to someone at the desk.",
-          "visual": "He turns a page from audience to a simple draft explanation; no real product UI is visible.",
-          "text": "Also for operators starting their own dispatching",
-          "camera": "Three-quarter desk angle, then over-shoulder on the draft.",
-          "edit": "Use a page-turn match cut; show only the key phrase, not paragraphs.",
-          "audio": "Quiet room tone; avoid corporate promo music."
+          "spoken": "Angel: Then I’d confirm the freight fits the equipment and check the appointment with the driver. If something’s missing, I’d turn that into my next question for the broker.",
+          "visual": "Angel adds equipment and pickup window to the page.",
+          "text": "Equipment fit • Appointment",
+          "camera": "Cut from Angel to the card.",
+          "edit": "Reveal one field at a time.",
+          "audio": "Keep it at conversation pace."
         },
         {
           "start": 28,
           "end": 41,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "What is the reason behind the recommendation score?"
-            },
-            {
               "speaker": "Angel",
-              "line": "I want it to give newer dispatchers a little help reviewing a load before booking. It is a recommendation concept, not a guaranteed result."
+              "line": "That’s the kind of support I want ProfitLane to provide. A newer dispatcher should have the relevant details in front of them when it’s time to review an offer."
             }
           ],
-          "spoken": "Helper: What is the reason behind the recommendation score?\nAngel: I want it to give newer dispatchers a little help reviewing a load before booking. It is a recommendation concept, not a guaranteed result.",
-          "visual": "Angel points to a paper list headed REVIEW FIRST; the score number is deliberately absent.",
-          "text": "Proposed recommendation • Human review",
-          "camera": "Hands close-up, then Angel’s answer in medium shot.",
-          "edit": "Reveal one review-question tab as he says before booking.",
-          "audio": "No success sting or claim that a bad load was prevented."
+          "spoken": "Angel: That’s the kind of support I want ProfitLane to provide. A newer dispatcher should have the relevant details in front of them when it’s time to review an offer.",
+          "visual": "Angel brings the questions together on one page.",
+          "text": "What do you need to review?",
+          "camera": "Eye-level medium close-up.",
+          "edit": "Keep the hands and page in frame.",
+          "audio": "Use Angel’s natural wording."
         },
         {
           "start": 41,
           "end": 54,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "And what should stay with the person?"
-            },
-            {
               "speaker": "Angel",
-              "line": "The questions, the context and the final decision. The ideas are still in development. We need to be clear about what is proposed and what works."
+              "line": "One idea I’m exploring is a recommendation score. It’s in development. The dispatcher still has to weigh the schedule, the costs and what they know about the truck."
             }
           ],
-          "spoken": "Helper: And what should stay with the person?\nAngel: The questions, the context and the final decision. The ideas are still in development. We need to be clear about what is proposed and what works.",
-          "visual": "He places a YOUR DECISION tab at the end of the storyboard and looks at the viewer.",
-          "text": "AI assists. The dispatcher decides.",
-          "camera": "Eye-level close-up; use a gentle crop change for emphasis.",
-          "edit": "Hold the decision tab next to his answer; do not simulate a software confirmation.",
-          "audio": "Leave the final decision phrase unhurried."
+          "spoken": "Angel: One idea I’m exploring is a recommendation score. It’s in development. The dispatcher still has to weigh the schedule, the costs and what they know about the truck.",
+          "visual": "Place a small concept tab alongside the notebook.",
+          "text": "Proposed recommendation • In development",
+          "camera": "Three-quarter desk angle.",
+          "edit": "Keep the concept label visible for the whole explanation.",
+          "audio": "Pause before the last sentence."
         },
         {
           "start": 54,
@@ -953,15 +909,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "I am more comfortable with a client-to-client conversation. So ask me a practical question. That is how I would like to talk about ProfitLane here."
+              "line": "My focus is independent dispatchers. If you’re an operator starting to handle your own dispatching, I want these conversations to speak to you too."
             }
           ],
-          "spoken": "Angel: I am more comfortable with a client-to-client conversation. So ask me a practical question. That is how I would like to talk about ProfitLane here.",
-          "visual": "Angel slides the helper’s notebook back with a blank question line.",
-          "text": "Ask Angel a practical question",
-          "camera": "Slightly wider two-shot showing a real conversation setup.",
-          "edit": "Return to the opening composition for continuity.",
-          "audio": "Let the helper react naturally without inventing an unscripted testimonial."
+          "spoken": "Angel: My focus is independent dispatchers. If you’re an operator starting to handle your own dispatching, I want these conversations to speak to you too.",
+          "visual": "Angel turns the page toward the viewer.",
+          "text": "Independent dispatchers first",
+          "camera": "Return to eye level.",
+          "edit": "Hold on Angel as he finishes.",
+          "audio": "Use a conversational delivery."
         },
         {
           "start": 65,
@@ -969,20 +925,20 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "What would you want to know before exploring it? Leave a question, and we can use it to shape a clear explanation."
+              "line": "What would you ask if you were reviewing your first load? Leave the question and I’ll use it to guide what we talk through next."
             }
           ],
-          "spoken": "Angel: What would you want to know before exploring it? Leave a question, and we can use it to shape a clear explanation.",
-          "visual": "Finish with Angel and the notebook; show the approved handle unobtrusively.",
-          "text": "@profitlane.dispatch",
-          "camera": "Medium close-up; no posed “founder hero” shot required.",
-          "edit": "Hold two seconds, then cut to the next storyboard page as a loop.",
-          "audio": "End with room tone rather than an advertising tagline read."
+          "spoken": "Angel: What would you ask if you were reviewing your first load? Leave the question and I’ll use it to guide what we talk through next.",
+          "visual": "Leave an empty question line in the notebook.",
+          "text": "What would you ask Angel?",
+          "camera": "Opening desk angle.",
+          "edit": "Hold the page before looping.",
+          "audio": "End on the open question."
         }
       ],
-      "caption": "A conversation with Angel about the purpose behind ProfitLane. Proposed assistance, with the dispatcher in control.",
+      "caption": "Angel talks through what he wants newer dispatchers to have in front of them when they review a load.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Ask Angel one question you would want answered before exploring the product."
+      "cta": "What would you ask Angel if you were booking your first load?"
     },
     {
       "number": 5,
@@ -995,14 +951,14 @@ window.PROFITLANE_CONTENT = {
       "concept": "A toy truck crosses a paper route while fuel counters fill a cup.",
       "purpose": "Show where estimated gallons and fuel cost come from, with units visible.",
       "props": "Toy truck or folded paper truck, 600-mile route strip, ten paper tokens marked 10 gallons each, empty clear cup, calculator, $4-per-gallon card.",
-      "setup": "Film overhead for movement and a side close-up for the cup. Tokens are symbols; use no liquids, fuel, driving footage or real route claim.",
-      "format": "Miniature route and fuel-token demonstration",
+      "setup": "Film overhead for movement and a side close-up for the cup. Tokens are symbols; use no liquids, fuel, driving footage or real route claim. Keep the illustrative label visible whenever calculation figures appear.",
+      "format": "Desk-side route and fuel-token demonstration",
       "length": "About 77 seconds",
       "duration": 77,
-      "word_count": 158,
-      "script": "Host: How many gallons is this?\n\nHost: This is a tabletop trip, not a real route. We are using six hundred total miles and an assumed six miles per gallon. Keep those units visible.\n\nHost: Six hundred divided by six gives one hundred gallons. Each paper token stands for ten gallons. Count ten tokens into the cup with me.\n\nHost: Now assume four dollars per gallon. One hundred gallons times four dollars gives a four-hundred-dollar fuel estimate. The tokens show quantity; the price card turns it into cost.\n\nHost: What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. That is a hypothetical change, not a live fuel-price update.\n\nHost: Change the miles, fuel economy or price and you need a fresh calculation. Fuel alone still does not cover every operating cost or decide whether to book.\n\nHost: Save the method. Which input would you double-check first: total miles, fuel economy or price? Tell us why, not just a number.",
+      "word_count": 154,
+      "script": "Host: How many gallons is this?\n\nHost: For this illustrative calculation, start with six hundred total miles and assume six miles per gallon. Keep those units visible.\n\nHost: Six hundred divided by six gives one hundred gallons. Each paper token stands for ten gallons. Count ten tokens into the cup with me.\n\nHost: Now assume four dollars per gallon. One hundred gallons times four dollars gives a four-hundred-dollar fuel estimate. The tokens show quantity; the price card turns it into cost.\n\nHost: What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. Use a route-relevant price estimate when you do this for your own truck.\n\nHost: Change the miles, fuel economy or price and you need a fresh calculation. Fuel alone still does not cover every operating cost or decide whether to book.\n\nHost: Save the method. Which input would you double-check first: total miles, fuel economy or price? Tell us why, not just a number.",
       "scenes": "0–3s: A toy truck stops beside a cup and ten hidden paper tokens. Camera: Low close-up of the toy, then a quick overhead cut. Edit: Use the truck moving into frame as the transition.\n3–15s: Move the truck over a paper 100-empty plus 500-loaded route; reveal the 6 MPG card. Camera: Locked overhead; hand moves the truck, not the camera. Edit: Mileage counter animates to 600; route is clearly marked schematic.\n15–28s: Drop ten paper tokens marked 10 GAL into an empty cup, grouped in pairs to keep the count quick. Camera: Side close-up of the cup; insert the division above it in editing. Edit: Use stop-motion jump cuts for pairs of tokens, followed by a two-second hold.\n28–41s: Place $4/GAL beside the cup; slide a $400 ESTIMATE card beneath it. Camera: Overhead with the unit cards in one readable line. Edit: Match cut from the final token to the cost card. Reveal dollars only after the gallons.\n41–54s: Flip the price card to $5 and replace $400 with $500; keep assumed/example labeling visible. Camera: Tight card-flip insert, then a wide shot of both calculations. Edit: Use a clean flip transition; never style this as a live market ticker.\n54–66s: Lift the three input cards out, leaving the cup and a broader review checklist. Camera: Top-down, with the old answer moved aside rather than automatically updating a product UI. Edit: Three small arrows connect the input cards; no complex animation required.\n66–77s: End with the three cards spaced for a clear choice; the toy rolls back to the starting point. Camera: Same low toy-truck shot as the hook for a loop. Edit: Hold the question for two seconds before resetting the toy.",
-      "text": "0–3s: Fictional fuel lab\n3–15s: 600 total miles • Assumed 6 MPG\n15–28s: 10 tokens × 10 gallons = 100 gallons\n28–41s: 100 gallons × $4 = $400 estimate\n41–54s: Hypothetical: 100 × $5 = $500\n54–66s: Inputs change → estimate changes\n66–77s: Miles, MPG or price?",
+      "text": "0–3s: Illustrative fuel calculation\n3–15s: 600 total miles • Assumed 6 MPG\n15–28s: 10 tokens × 10 gallons = 100 gallons\n28–41s: 100 gallons × $4 = $400 estimate\n41–54s: Illustrative: 100 gal × $5/gal = $500\n54–66s: Inputs change → estimate changes\n66–77s: Miles, MPG or price?",
       "beats": [
         {
           "start": 0,
@@ -1015,7 +971,7 @@ window.PROFITLANE_CONTENT = {
           ],
           "spoken": "Host: How many gallons is this?",
           "visual": "A toy truck stops beside a cup and ten hidden paper tokens.",
-          "text": "Fictional fuel lab",
+          "text": "Illustrative fuel calculation",
           "camera": "Low close-up of the toy, then a quick overhead cut.",
           "edit": "Use the truck moving into frame as the transition.",
           "audio": "A light slide sound; no real engine audio needed."
@@ -1026,10 +982,10 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "This is a tabletop trip, not a real route. We are using six hundred total miles and an assumed six miles per gallon. Keep those units visible."
+              "line": "For this illustrative calculation, start with six hundred total miles and assume six miles per gallon. Keep those units visible."
             }
           ],
-          "spoken": "Host: This is a tabletop trip, not a real route. We are using six hundred total miles and an assumed six miles per gallon. Keep those units visible.",
+          "spoken": "Host: For this illustrative calculation, start with six hundred total miles and assume six miles per gallon. Keep those units visible.",
           "visual": "Move the truck over a paper 100-empty plus 500-loaded route; reveal the 6 MPG card.",
           "text": "600 total miles • Assumed 6 MPG",
           "camera": "Locked overhead; hand moves the truck, not the camera.",
@@ -1074,12 +1030,12 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. That is a hypothetical change, not a live fuel-price update."
+              "line": "What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. Use a route-relevant price estimate when you do this for your own truck."
             }
           ],
-          "spoken": "Host: What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. That is a hypothetical change, not a live fuel-price update.",
+          "spoken": "Host: What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. Use a route-relevant price estimate when you do this for your own truck.",
           "visual": "Flip the price card to $5 and replace $400 with $500; keep assumed/example labeling visible.",
-          "text": "Hypothetical: 100 × $5 = $500",
+          "text": "Illustrative: 100 gal × $5/gal = $500",
           "camera": "Tight card-flip insert, then a wide shot of both calculations.",
           "edit": "Use a clean flip transition; never style this as a live market ticker.",
           "audio": "One paper-flip sound and a brief hold."
@@ -1117,29 +1073,29 @@ window.PROFITLANE_CONTENT = {
           "audio": "Paper slide closes the loop."
         }
       ],
-      "caption": "Ten tokens, 100 hypothetical gallons. A fuel estimate is easier to check when the units stay visible.",
+      "caption": "Illustrative fuel inputs. Keep miles, MPG and price per gallon visible as you work.",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Save the method; which assumption would you check first?"
+      "cta": "Save the formula and check the assumptions against your truck and route."
     },
     {
       "number": 6,
       "day": 12,
       "date": "2026-11-20",
-      "title": "A score is a starting point",
-      "hook": "Seventy-six. Would you take it?",
-      "speaker": "Angel speaks directly to viewers; helper reveals the fictional load and covers/uncover inputs.",
-      "cast": "Angel speaks directly to viewers; helper reveals the fictional load and covers/uncover inputs.",
-      "concept": "An arbitrary score is tempting; Angel lifts the paper to reveal unknown inputs.",
-      "purpose": "Engage viewers in questioning a proposed recommendation rather than obeying it.",
-      "props": "Paper 76/100 flap labeled ARBITRARY, fictional $1,200 / 500 loaded / 100 deadhead sheet, separate question cards for weight, diesel assumption, pallet count and schedule.",
-      "setup": "Overhead hook followed by Angel’s eye-level reaction. Keep CONCEPT / IN DEVELOPMENT and arbitrary-score label legible at every point the score appears.",
-      "format": "Angel-led “Would you accept?” challenge",
+      "title": "What would go into a load score?",
+      "hook": "What would you want a load score to consider?",
+      "speaker": "Angel speaks to viewers and moves the input cards.",
+      "cast": "Angel speaks to viewers and moves the input cards.",
+      "concept": "Angel lays out the inputs he’d want someone to see alongside a recommendation.",
+      "purpose": "Gather feedback on the proposed score without staging a result or decision.",
+      "props": "Five input cards and a blank space marked PROPOSED 1–100 SCALE.",
+      "setup": "Keep IN DEVELOPMENT on screen throughout. Show the range without a sample score, progress bar or software screen.",
+      "format": "Angel-led input-card ranking",
       "length": "About 90 seconds",
       "duration": 90,
-      "word_count": 168,
-      "script": "Angel: Seventy-six. Would you take it?\n\nAngel: Before you answer, this number is made up. It is not a calculated recommendation. The fictional sheet shows twelve hundred dollars, five hundred loaded miles and one hundred deadhead miles.\n\nAngel: What do you still need? Pick one question before I lift the page. Weight? Fuel assumptions? Pallet count? What does the schedule look like?\n\nAngel: That is the point of asking. My proposed one-to-one-hundred score is a recommendation tool, especially for newer dispatchers. The inputs include weight relative to distance and deadhead before the trip.\n\nAngel: Diesel prices in relevant areas, pallet count and load payment are also part of the concept. I emphasize the payment. No numerical weighting formula is established here.\n\nAngel: The scoring method has not been validated. There is no acceptance threshold or profitability guarantee. You still need assumptions, costs, timing and your own judgment before deciding.\n\nAngel: So would you accept, decline, or ask for more information? Tell me the first missing input you would want. The question behind your answer matters.",
-      "scenes": "0–3s: Angel holds a paper score flap above a mostly hidden fictional load sheet. Camera: Close overhead hook; cut to Angel looking directly at the viewer. Edit: Snap focus from the number to Angel’s question; no digital score-generation effect.\n3–17s: Helper lifts only the payment and mileage tabs; keep the arbitrary-score label visible. Camera: Over-shoulder on the sheet with Angel’s hand guiding the reveal. Edit: Reveal each input as it is named; keep weight, diesel and pallets hidden as question marks.\n17–31s: He points to the question tabs, then waits while a small 3–2–1 countdown appears. Camera: Eye-level invitation, then overhead countdown; give viewers two silent seconds. Edit: Countdown leads to a page lift, not a yes/no acceptance result.\n31–47s: Lift the entire score flap away. Under it is a plain proposed-input list, not a software screen. Camera: Overhead reveal, then a close-up of Angel explaining. Edit: The number disappears for the rest of the explanation; underline the two factors as spoken.\n47–62s: Add three physical tabs to the list; emphasize payment using an amber underline, not a percentage. Camera: Tight insert on the added tabs; return to a steady face shot. Edit: One-at-a-time reveal avoids a dense list; keep the concept label present.\n62–77s: Place the arbitrary score off to the side; show a pencil circling the unanswered schedule field. Camera: Desk-level close-up of the pencil, then Angel’s reaction. Edit: Hold on the unanswered field, not an acceptance button.\n77–90s: Angel turns the sheet toward the viewer; only questions are visible, with no suggested winning answer. Camera: Medium close-up with the sheet in foreground. Edit: Hold the comment prompt for two seconds and loop to the opening score flap.",
-      "text": "0–3s: 76/100 • ARBITRARY • CONCEPT\n3–17s: Fictional inputs • No score calculated\n17–31s: What information is missing?\n31–47s: Proposed recommendation • In development\n47–62s: Area diesel prices • Pallets • Payment\n62–77s: Unvalidated • Human review required\n77–90s: Accept / decline / need more information?",
+      "word_count": 155,
+      "script": "Angel: What would you want a load score to consider?\n\nAngel: I want the recommendation to give newer dispatchers a starting point for reviewing a load. Here are the details I’m proposing it consider.\n\nAngel: I’d put the pay in view and ask how far the truck has to go empty before it can pick up. That drive takes fuel and time too.\n\nAngel: I’d also look at diesel prices where the truck will fuel, the number of pallets and the weight in relation to the distance.\n\nAngel: Which of those would you want to see first? Think about what you’d need to ask if the offer leaves that detail blank.\n\nAngel: The scoring method has not been validated. I want the dispatcher to be able to review the details and make the call with the information they have.\n\nAngel: Tell me the input you’d want next to a recommendation. I’d like to know what would make it useful at your desk.",
+      "scenes": "0–3s: Angel fans the proposed input cards onto the desk. Camera: Eye-level opening followed by overhead. Edit: Cut on the card fan.\n3–17s: Angle the row of cards toward camera. Camera: Three-quarter desk close-up. Edit: Use a physical card reveal.\n17–31s: Turn over payment and deadhead. Camera: Overhead close-up. Edit: Underline each as it’s mentioned.\n31–47s: Turn over the remaining three cards. Camera: Wider overhead. Edit: Reveal the cards in sequence.\n47–62s: Move one blank question card into the center. Camera: Eye-level question and overhead hold. Edit: Give viewers two seconds to choose.\n62–77s: Place the question card beside the proposed range. Camera: Desk-level close-up. Edit: Keep all visuals on paper.\n77–90s: Hold the cards in a row for the comments prompt. Camera: Return to the opening angle. Edit: End on the cards for a loop.",
+      "text": "0–3s: Proposed 1–100 score • In development\n3–17s: Proposed recommendation\n17–31s: Load payment • Pre-pickup deadhead\n31–47s: Area diesel prices • Pallets • Weight and distance\n47–62s: What would you check first?\n62–77s: In development • Dispatcher decides\n77–90s: Which input would you want to see?",
       "beats": [
         {
           "start": 0,
@@ -1147,15 +1103,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Seventy-six. Would you take it?"
+              "line": "What would you want a load score to consider?"
             }
           ],
-          "spoken": "Angel: Seventy-six. Would you take it?",
-          "visual": "Angel holds a paper score flap above a mostly hidden fictional load sheet.",
-          "text": "76/100 • ARBITRARY • CONCEPT",
-          "camera": "Close overhead hook; cut to Angel looking directly at the viewer.",
-          "edit": "Snap focus from the number to Angel’s question; no digital score-generation effect.",
-          "audio": "A paper tap, then a short pause."
+          "spoken": "Angel: What would you want a load score to consider?",
+          "visual": "Angel fans the proposed input cards onto the desk.",
+          "text": "Proposed 1–100 score • In development",
+          "camera": "Eye-level opening followed by overhead.",
+          "edit": "Cut on the card fan.",
+          "audio": "Open on the question."
         },
         {
           "start": 3,
@@ -1163,15 +1119,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Before you answer, this number is made up. It is not a calculated recommendation. The fictional sheet shows twelve hundred dollars, five hundred loaded miles and one hundred deadhead miles."
+              "line": "I want the recommendation to give newer dispatchers a starting point for reviewing a load. Here are the details I’m proposing it consider."
             }
           ],
-          "spoken": "Angel: Before you answer, this number is made up. It is not a calculated recommendation. The fictional sheet shows twelve hundred dollars, five hundred loaded miles and one hundred deadhead miles.",
-          "visual": "Helper lifts only the payment and mileage tabs; keep the arbitrary-score label visible.",
-          "text": "Fictional inputs • No score calculated",
-          "camera": "Over-shoulder on the sheet with Angel’s hand guiding the reveal.",
-          "edit": "Reveal each input as it is named; keep weight, diesel and pallets hidden as question marks.",
-          "audio": "Dialogue foreground; no timer until after the explanation."
+          "spoken": "Angel: I want the recommendation to give newer dispatchers a starting point for reviewing a load. Here are the details I’m proposing it consider.",
+          "visual": "Angle the row of cards toward camera.",
+          "text": "Proposed recommendation",
+          "camera": "Three-quarter desk close-up.",
+          "edit": "Use a physical card reveal.",
+          "audio": "Pause before flipping the first card."
         },
         {
           "start": 17,
@@ -1179,15 +1135,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "What do you still need? Pick one question before I lift the page. Weight? Fuel assumptions? Pallet count? What does the schedule look like?"
+              "line": "I’d put the pay in view and ask how far the truck has to go empty before it can pick up. That drive takes fuel and time too."
             }
           ],
-          "spoken": "Angel: What do you still need? Pick one question before I lift the page. Weight? Fuel assumptions? Pallet count? What does the schedule look like?",
-          "visual": "He points to the question tabs, then waits while a small 3–2–1 countdown appears.",
-          "text": "What information is missing?",
-          "camera": "Eye-level invitation, then overhead countdown; give viewers two silent seconds.",
-          "edit": "Countdown leads to a page lift, not a yes/no acceptance result.",
-          "audio": "Three soft ticks only during the pause."
+          "spoken": "Angel: I’d put the pay in view and ask how far the truck has to go empty before it can pick up. That drive takes fuel and time too.",
+          "visual": "Turn over payment and deadhead.",
+          "text": "Load payment • Pre-pickup deadhead",
+          "camera": "Overhead close-up.",
+          "edit": "Underline each as it’s mentioned.",
+          "audio": "Keep both captions readable."
         },
         {
           "start": 31,
@@ -1195,15 +1151,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "That is the point of asking. My proposed one-to-one-hundred score is a recommendation tool, especially for newer dispatchers. The inputs include weight relative to distance and deadhead before the trip."
+              "line": "I’d also look at diesel prices where the truck will fuel, the number of pallets and the weight in relation to the distance."
             }
           ],
-          "spoken": "Angel: That is the point of asking. My proposed one-to-one-hundred score is a recommendation tool, especially for newer dispatchers. The inputs include weight relative to distance and deadhead before the trip.",
-          "visual": "Lift the entire score flap away. Under it is a plain proposed-input list, not a software screen.",
-          "text": "Proposed recommendation • In development",
-          "camera": "Overhead reveal, then a close-up of Angel explaining.",
-          "edit": "The number disappears for the rest of the explanation; underline the two factors as spoken.",
-          "audio": "Let the page lift be the sound transition."
+          "spoken": "Angel: I’d also look at diesel prices where the truck will fuel, the number of pallets and the weight in relation to the distance.",
+          "visual": "Turn over the remaining three cards.",
+          "text": "Area diesel prices • Pallets • Weight and distance",
+          "camera": "Wider overhead.",
+          "edit": "Reveal the cards in sequence.",
+          "audio": "Leave a short hold after the last card."
         },
         {
           "start": 47,
@@ -1211,15 +1167,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "Diesel prices in relevant areas, pallet count and load payment are also part of the concept. I emphasize the payment. No numerical weighting formula is established here."
+              "line": "Which of those would you want to see first? Think about what you’d need to ask if the offer leaves that detail blank."
             }
           ],
-          "spoken": "Angel: Diesel prices in relevant areas, pallet count and load payment are also part of the concept. I emphasize the payment. No numerical weighting formula is established here.",
-          "visual": "Add three physical tabs to the list; emphasize payment using an amber underline, not a percentage.",
-          "text": "Area diesel prices • Pallets • Payment",
-          "camera": "Tight insert on the added tabs; return to a steady face shot.",
-          "edit": "One-at-a-time reveal avoids a dense list; keep the concept label present.",
-          "audio": "Quiet paper movement under the dialogue."
+          "spoken": "Angel: Which of those would you want to see first? Think about what you’d need to ask if the offer leaves that detail blank.",
+          "visual": "Move one blank question card into the center.",
+          "text": "What would you check first?",
+          "camera": "Eye-level question and overhead hold.",
+          "edit": "Give viewers two seconds to choose.",
+          "audio": "Leave the pause quiet."
         },
         {
           "start": 62,
@@ -1227,15 +1183,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "The scoring method has not been validated. There is no acceptance threshold or profitability guarantee. You still need assumptions, costs, timing and your own judgment before deciding."
+              "line": "The scoring method has not been validated. I want the dispatcher to be able to review the details and make the call with the information they have."
             }
           ],
-          "spoken": "Angel: The scoring method has not been validated. There is no acceptance threshold or profitability guarantee. You still need assumptions, costs, timing and your own judgment before deciding.",
-          "visual": "Place the arbitrary score off to the side; show a pencil circling the unanswered schedule field.",
-          "text": "Unvalidated • Human review required",
-          "camera": "Desk-level close-up of the pencil, then Angel’s reaction.",
-          "edit": "Hold on the unanswered field, not an acceptance button.",
-          "audio": "No success sound; pause after judgment."
+          "spoken": "Angel: The scoring method has not been validated. I want the dispatcher to be able to review the details and make the call with the information they have.",
+          "visual": "Place the question card beside the proposed range.",
+          "text": "In development • Dispatcher decides",
+          "camera": "Desk-level close-up.",
+          "edit": "Keep all visuals on paper.",
+          "audio": "Use a straightforward delivery."
         },
         {
           "start": 77,
@@ -1243,201 +1199,177 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "So would you accept, decline, or ask for more information? Tell me the first missing input you would want. The question behind your answer matters."
+              "line": "Tell me the input you’d want next to a recommendation. I’d like to know what would make it useful at your desk."
             }
           ],
-          "spoken": "Angel: So would you accept, decline, or ask for more information? Tell me the first missing input you would want. The question behind your answer matters.",
-          "visual": "Angel turns the sheet toward the viewer; only questions are visible, with no suggested winning answer.",
-          "text": "Accept / decline / need more information?",
-          "camera": "Medium close-up with the sheet in foreground.",
-          "edit": "Hold the comment prompt for two seconds and loop to the opening score flap.",
-          "audio": "End on a natural question, without a product sales pitch."
+          "spoken": "Angel: Tell me the input you’d want next to a recommendation. I’d like to know what would make it useful at your desk.",
+          "visual": "Hold the cards in a row for the comments prompt.",
+          "text": "Which input would you want to see?",
+          "camera": "Return to the opening angle.",
+          "edit": "End on the cards for a loop.",
+          "audio": "Leave a short hold after Angel’s question."
         }
       ],
-      "caption": "Would you take it—or ask for the missing details? 76 is an arbitrary illustration, not a computed or validated recommendation.",
+      "caption": "In development. Angel shares the inputs he wants the proposed recommendation score to consider.",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Tell Angel which missing input you would ask for first."
+      "cta": "Which input would you want to see next to the score?"
     },
     {
       "number": 7,
       "day": 15,
       "date": "2026-11-23",
       "title": "Ask before you counter",
-      "hook": "Need an answer. Three questions first.",
-      "speaker": "Two helpers play Dispatcher and Broker. One helper can film both roles. Angel does not appear.",
-      "cast": "Two helpers play Dispatcher and Broker. One helper can film both roles. Angel does not appear.",
-      "concept": "A fast “need an answer” call meets a calm three-question pause.",
-      "purpose": "Show communication and clarification without fabricating a winning negotiated rate.",
-      "props": "Headset or phone, blank appointment card, three checkboxes, fictional offer sheet, notebook.",
-      "setup": "Use opposing eyelines, different desk positions and persistent role labels. Never use a real broker name or a real rate confirmation.",
-      "format": "Fictional dispatcher–broker negotiation role-play",
+      "hook": "Before you counter, ask this.",
+      "speaker": "One host teaches the talk track directly to the viewer.",
+      "cast": "One host teaches the talk track directly to the viewer.",
+      "concept": "A host gives viewers words they can use on the next broker call.",
+      "purpose": "Show how to clarify a load and make a grounded counteroffer.",
+      "props": "Blank notebook and three tabs for timing, freight and extra charges.",
+      "setup": "Shoot a desk-height master and overhead inserts. Keep the rate field blank.",
+      "format": "Direct-to-camera talk track with margin notes",
       "length": "About 82 seconds",
       "duration": 82,
-      "word_count": 160,
-      "script": "Broker: Need an answer.\nDispatcher: Three questions first.\n\nBroker: Can you take this offer?\nDispatcher: I am reviewing it. Can you confirm pickup and delivery dates, appointment times and time zones before we discuss the rate?\n\nBroker: The timing needs confirmation.\nDispatcher: Okay. I will keep that open. What accessorial terms apply, and how would any additional service or waiting time be documented?\n\nBroker: Those terms need checking too.\nDispatcher: Then I will not assume they are paid. Are there extra stops, handling requirements or other delivery details I should review?\n\nDispatcher: These are fictional replies, not a real broker agreement. Notice I have not written a counteroffer yet. There are still facts to confirm.\n\nDispatcher: If the details check out, would you consider thirteen hundred for this fictional offer?\nBroker: I would need to check.\nDispatcher: Then it stays open. No rate or booking is agreed.\n\nDispatcher: What would you add before making a counteroffer? Save these questions or leave your own. Keep real customer and broker details out of the comments.",
-      "scenes": "0–3s: Dispatcher pauses over a blank counteroffer box rather than immediately writing a number. Camera: Phone close-up; cut between opposing eyelines. Edit: Fast two-cut opening with persistent Broker / Dispatcher labels.\n3–16s: Dispatcher lays down question card one beside a hypothetical $1,200 offer and leaves the appointment field blank. Camera: Broker medium shot, Dispatcher over-shoulder, then the appointment insert. Edit: Cut to the blank field exactly when confirm is spoken.\n16–29s: The first checkbox becomes a question mark, not a tick. Reveal question card two. Camera: Tight insert on the question mark, then Dispatcher’s face. Edit: Slide transition follows the second card into frame.\n29–43s: Dispatcher reveals card three and a schematic route with an extra stop covered by a flap. Camera: Overhead route insert, then a reverse phone angle. Edit: Lift the extra-stop flap without assigning an invented stop charge.\n43–57s: Dispatcher looks briefly to the viewer, then points at the still-empty counteroffer box. Camera: Medium shot breaks the role-play for a friendly explanation. Edit: Freeze the Broker side of the split-screen during the aside, labeled fictional.\n57–70s: Reveal a paper $1,300 CONDITIONAL COUNTER card beside the hypothetical $1,200 offer. Leave the appointments/terms questions open; show no agreement or winning outcome. Camera: Return to opposing phone close-ups, then a quick overhead insert of the two hypothetical amounts. Edit: Reveal the counter card only when spoken. Keep FICTIONAL ROLE-PLAY visible; these amounts are arbitrary, not rate guidance.\n70–82s: The actor places the phone down and looks to the viewer; cards remain available to screenshot. Camera: Eye-level closing shot, then two-second checklist hold. Edit: Return to the blank rate box at the end to loop to the first frame.",
-      "text": "0–3s: Fictional role-play\n3–16s: Fictional $1,200 offer • Confirm appointments\n16–29s: Unconfirmed stays unconfirmed\n29–43s: 2. Clarify terms • 3. Verify requirements\n43–57s: Facts first • No outcome claimed\n57–70s: Hypothetical counter • No agreed rate or booking\n70–82s: What would you ask next?",
+      "word_count": 153,
+      "script": "Host: Before you counter, ask this.\n\nHost: First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there.\n\nHost: Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip.\n\nHost: For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need.\n\nHost: Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”\n\nHost: Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation.\n\nHost: Save these questions for the next call. What would you want the broker to confirm before you give a number?",
+      "scenes": "0–3s: Open a notebook to three blank tabs. Camera: Tight notebook insert then eye level. Edit: Cut on the notebook opening.\n3–16s: Flip the timing tab and underline time zone. Camera: Overhead insert. Edit: Keep the question on screen long enough to save.\n16–29s: Flip the freight tab. Camera: Eye-level with a notebook cutaway. Edit: Write the fields as they are named.\n29–43s: Flip the extra-charge tab. Camera: Close overhead. Edit: Underline notice and proof.\n43–57s: Point to the blank rate line and the two facts next to it. Camera: Eye-level delivery. Edit: Show the sentence in short caption chunks.\n57–70s: Underline carrier floor and written confirmation. Camera: Three-quarter desk angle. Edit: Hold the two reminders side by side.\n70–82s: Hold the checklist for a screenshot. Camera: Return to the overhead opening shot. Edit: Leave the full checklist in frame for two seconds.",
+      "text": "0–3s: Before you counter\n3–16s: Confirm both appointment windows\n16–29s: Confirm freight and equipment\n29–43s: Get the accessorial terms in writing\n43–57s: Tie the counter to the trip\n57–70s: Know your floor • Confirm in writing\n70–82s: What would you ask the broker?",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "Need an answer."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "Three questions first."
+              "speaker": "Host",
+              "line": "Before you counter, ask this."
             }
           ],
-          "spoken": "Broker: Need an answer.\nDispatcher: Three questions first.",
-          "visual": "Dispatcher pauses over a blank counteroffer box rather than immediately writing a number.",
-          "text": "Fictional role-play",
-          "camera": "Phone close-up; cut between opposing eyelines.",
-          "edit": "Fast two-cut opening with persistent Broker / Dispatcher labels.",
-          "audio": "One soft phone buzz; no actual call recording."
+          "spoken": "Host: Before you counter, ask this.",
+          "visual": "Open a notebook to three blank tabs.",
+          "text": "Before you counter",
+          "camera": "Tight notebook insert then eye level.",
+          "edit": "Cut on the notebook opening.",
+          "audio": "One paper tap."
         },
         {
           "start": 3,
           "end": 16,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "Can you take this offer?"
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "I am reviewing it. Can you confirm pickup and delivery dates, appointment times and time zones before we discuss the rate?"
+              "speaker": "Host",
+              "line": "First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there."
             }
           ],
-          "spoken": "Broker: Can you take this offer?\nDispatcher: I am reviewing it. Can you confirm pickup and delivery dates, appointment times and time zones before we discuss the rate?",
-          "visual": "Dispatcher lays down question card one beside a hypothetical $1,200 offer and leaves the appointment field blank.",
-          "text": "Fictional $1,200 offer • Confirm appointments",
-          "camera": "Broker medium shot, Dispatcher over-shoulder, then the appointment insert.",
-          "edit": "Cut to the blank field exactly when confirm is spoken.",
-          "audio": "Keep both voices clear and distinguishable."
+          "spoken": "Host: First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there.",
+          "visual": "Flip the timing tab and underline time zone.",
+          "text": "Confirm both appointment windows",
+          "camera": "Overhead insert.",
+          "edit": "Keep the question on screen long enough to save.",
+          "audio": "Give the quote its own breath."
         },
         {
           "start": 16,
           "end": 29,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "The timing needs confirmation."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "Okay. I will keep that open. What accessorial terms apply, and how would any additional service or waiting time be documented?"
+              "speaker": "Host",
+              "line": "Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip."
             }
           ],
-          "spoken": "Broker: The timing needs confirmation.\nDispatcher: Okay. I will keep that open. What accessorial terms apply, and how would any additional service or waiting time be documented?",
-          "visual": "The first checkbox becomes a question mark, not a tick. Reveal question card two.",
-          "text": "Unconfirmed stays unconfirmed",
-          "camera": "Tight insert on the question mark, then Dispatcher’s face.",
-          "edit": "Slide transition follows the second card into frame.",
-          "audio": "Pencil sound under a brief pause; no agreement chime."
+          "spoken": "Host: Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip.",
+          "visual": "Flip the freight tab.",
+          "text": "Confirm freight and equipment",
+          "camera": "Eye-level with a notebook cutaway.",
+          "edit": "Write the fields as they are named.",
+          "audio": "Keep delivery direct."
         },
         {
           "start": 29,
           "end": 43,
           "dialogue": [
             {
-              "speaker": "Broker",
-              "line": "Those terms need checking too."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "Then I will not assume they are paid. Are there extra stops, handling requirements or other delivery details I should review?"
+              "speaker": "Host",
+              "line": "For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need."
             }
           ],
-          "spoken": "Broker: Those terms need checking too.\nDispatcher: Then I will not assume they are paid. Are there extra stops, handling requirements or other delivery details I should review?",
-          "visual": "Dispatcher reveals card three and a schematic route with an extra stop covered by a flap.",
-          "text": "2. Clarify terms • 3. Verify requirements",
-          "camera": "Overhead route insert, then a reverse phone angle.",
-          "edit": "Lift the extra-stop flap without assigning an invented stop charge.",
-          "audio": "Use room tone across the cut; avoid dramatic confrontation music."
+          "spoken": "Host: For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need.",
+          "visual": "Flip the extra-charge tab.",
+          "text": "Get the accessorial terms in writing",
+          "camera": "Close overhead.",
+          "edit": "Underline notice and proof.",
+          "audio": "Hold the wording for a beat."
         },
         {
           "start": 43,
           "end": 57,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "These are fictional replies, not a real broker agreement. Notice I have not written a counteroffer yet. There are still facts to confirm."
+              "speaker": "Host",
+              "line": "Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”"
             }
           ],
-          "spoken": "Dispatcher: These are fictional replies, not a real broker agreement. Notice I have not written a counteroffer yet. There are still facts to confirm.",
-          "visual": "Dispatcher looks briefly to the viewer, then points at the still-empty counteroffer box.",
-          "text": "Facts first • No outcome claimed",
-          "camera": "Medium shot breaks the role-play for a friendly explanation.",
-          "edit": "Freeze the Broker side of the split-screen during the aside, labeled fictional.",
-          "audio": "Dialogue becomes a natural aside, not a lecture voice."
+          "spoken": "Host: Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”",
+          "visual": "Point to the blank rate line and the two facts next to it.",
+          "text": "Tie the counter to the trip",
+          "camera": "Eye-level delivery.",
+          "edit": "Show the sentence in short caption chunks.",
+          "audio": "Read it as a real question."
         },
         {
           "start": 57,
           "end": 70,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "If the details check out, would you consider thirteen hundred for this fictional offer?"
-            },
-            {
-              "speaker": "Broker",
-              "line": "I would need to check."
-            },
-            {
-              "speaker": "Dispatcher",
-              "line": "Then it stays open. No rate or booking is agreed."
+              "speaker": "Host",
+              "line": "Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation."
             }
           ],
-          "spoken": "Dispatcher: If the details check out, would you consider thirteen hundred for this fictional offer?\nBroker: I would need to check.\nDispatcher: Then it stays open. No rate or booking is agreed.",
-          "visual": "Reveal a paper $1,300 CONDITIONAL COUNTER card beside the hypothetical $1,200 offer. Leave the appointments/terms questions open; show no agreement or winning outcome.",
-          "text": "Hypothetical counter • No agreed rate or booking",
-          "camera": "Return to opposing phone close-ups, then a quick overhead insert of the two hypothetical amounts.",
-          "edit": "Reveal the counter card only when spoken. Keep FICTIONAL ROLE-PLAY visible; these amounts are arbitrary, not rate guidance.",
-          "audio": "Leave the reply unresolved; no victory music or success chime."
+          "spoken": "Host: Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation.",
+          "visual": "Underline carrier floor and written confirmation.",
+          "text": "Know your floor • Confirm in writing",
+          "camera": "Three-quarter desk angle.",
+          "edit": "Hold the two reminders side by side.",
+          "audio": "Pause briefly between reminders."
         },
         {
           "start": 70,
           "end": 82,
           "dialogue": [
             {
-              "speaker": "Dispatcher",
-              "line": "What would you add before making a counteroffer? Save these questions or leave your own. Keep real customer and broker details out of the comments."
+              "speaker": "Host",
+              "line": "Save these questions for the next call. What would you want the broker to confirm before you give a number?"
             }
           ],
-          "spoken": "Dispatcher: What would you add before making a counteroffer? Save these questions or leave your own. Keep real customer and broker details out of the comments.",
-          "visual": "The actor places the phone down and looks to the viewer; cards remain available to screenshot.",
-          "text": "What would you ask next?",
-          "camera": "Eye-level closing shot, then two-second checklist hold.",
-          "edit": "Return to the blank rate box at the end to loop to the first frame.",
-          "audio": "Phone-down sound closes the scene."
+          "spoken": "Host: Save these questions for the next call. What would you want the broker to confirm before you give a number?",
+          "visual": "Hold the checklist for a screenshot.",
+          "text": "What would you ask the broker?",
+          "camera": "Return to the overhead opening shot.",
+          "edit": "Leave the full checklist in frame for two seconds.",
+          "audio": "End on room tone."
         }
       ],
-      "caption": "Fictional call and hypothetical amounts, not market-rate advice. Three questions, then a conditional counter. What would you add?",
+      "caption": "Start the counter with the miles and time you need the rate to cover.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Save the questions or comment with another detail you would clarify."
+      "cta": "Save the questions or add one you use on broker calls."
     },
     {
       "number": 8,
       "day": 17,
       "date": "2026-11-25",
-      "title": "The same rate, different trip",
+      "title": "Same pay, different deadhead",
       "hook": "A or B? Same payment.",
       "speaker": "Helper host/voiceover with hands moving two paper trucks; no Angel appearance.",
       "cast": "Helper host/voiceover with hands moving two paper trucks; no Angel appearance.",
       "concept": "Viewers choose between matching payment cards before deadhead and timing are revealed.",
       "purpose": "Compare total miles, then challenge an incomplete acceptance decision.",
       "props": "A/B route lanes on paper, two $1,200 cards, 500 loaded-mile labels, removable 100/200 deadhead strips, unknown-schedule flap.",
-      "setup": "Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too.",
-      "format": "Split-screen A/B load challenge",
+      "setup": "Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too. Keep the illustrative label visible whenever calculation figures appear.",
+      "format": "Split-screen route reveal with a viewer vote",
       "length": "About 81 seconds",
       "duration": 81,
-      "word_count": 159,
-      "script": "Host: A or B? Same payment.\n\nHost: Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal.\n\nHost: Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B.\n\nHost: Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.\n\nHost: Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown.\n\nHost: This example isolates deadhead. It is not a market benchmark or an acceptance rule. A dispatcher needs the rest of the information before making the call.\n\nHost: Your final answer: A, B, or need more information? Comment with the reason. The question you ask next is more useful than guessing the winning card.",
-      "scenes": "0–3s: Two $1,200 fictional payment cards enter from opposite sides. Camera: Overhead split-screen or two paper lanes in a single frame. Edit: Cards meet in the center on a match cut.\n3–16s: Toy trucks wait behind two folded deadhead strips; loaded sections look identical. Camera: Top-down symmetrical lanes; no moving handheld camera. Edit: Two-second 3–2–1 countdown, followed by the first flap lift.\n16–29s: Unfold the route strips; B visibly extends farther before pickup. Move both trucks to the pickup line. Camera: Wider overhead so the different empty legs are visible. Edit: Animate two mileage counters in step with the toy trucks, or reveal handwritten totals in camera.\n29–43s: Place calculator/result cards at the end of each route; retain units and fictional labels. Camera: Alternate close-ups of the two calculations, then return to the full comparison. Edit: Reveal A and B results in the order spoken; hold both for two seconds.\n43–56s: Lift a shared schedule/other-costs flap to reveal question marks under both loads. Camera: Side angle for the surprise lift, then overhead. Edit: Widen the frame to show the unanswered fields; do not fabricate a twist outcome.\n56–69s: Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile. Camera: Overhead with both options equally visible. Edit: Draw a bracket around the two total-mile results to show the limited comparison.\n69–81s: Leave all three answer options in a row beneath the routes, then close the deadhead flaps to reset. Camera: Same symmetrical shot as the hook. Edit: Hold for two seconds, then match cut to the two payment cards for a loop.",
-      "text": "0–3s: Fictional load challenge • A / B\n3–16s: 500 loaded miles each • What is hidden?\n16–29s: A: 600 total • B: 700 total\n29–43s: A: $2.00/total mile • B: about $1.71\n43–56s: Still missing: costs • schedule • next move\n56–69s: One comparison ≠ complete decision\n69–81s: A / B / Need more information?",
+      "word_count": 150,
+      "script": "Host: A or B? Same payment.\n\nHost: Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal.\n\nHost: Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B.\n\nHost: Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.\n\nHost: Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown.\n\nHost: Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.\n\nHost: Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.",
+      "scenes": "0–3s: Two $1,200 illustrative payment cards enter from opposite sides. Camera: Overhead split-screen or two paper lanes in a single frame. Edit: Cards meet in the center on a match cut.\n3–16s: Toy trucks wait behind two folded deadhead strips; loaded sections look identical. Camera: Top-down symmetrical lanes; no moving handheld camera. Edit: Two-second 3–2–1 countdown, followed by the first flap lift.\n16–29s: Unfold the route strips; B visibly extends farther before pickup. Move both trucks to the pickup line. Camera: Wider overhead so the different empty legs are visible. Edit: Animate two mileage counters in step with the toy trucks, or reveal handwritten totals in camera.\n29–43s: Place calculator/result cards at the end of each route; retain units and illustrative labels. Camera: Alternate close-ups of the two calculations, then return to the full comparison. Edit: Reveal A and B results in the order spoken; hold both for two seconds.\n43–56s: Lift a shared schedule/other-costs flap to reveal question marks under both loads. Camera: Side angle for the surprise lift, then overhead. Edit: Widen the frame to show the unanswered fields; do not fabricate a twist outcome.\n56–69s: Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile. Camera: Overhead with both options equally visible. Edit: Draw a bracket around the two total-mile results to show the limited comparison.\n69–81s: Hold both results beside the unanswered fields, then close the deadhead flaps to reset. Camera: Same symmetrical shot as the hook. Edit: Hold for two seconds, then match cut to the two payment cards for a loop.",
+      "text": "0–3s: Illustrative comparison • A / B\n3–16s: 500 loaded miles each • What is hidden?\n16–29s: A: 600 total • B: 700 total\n29–43s: A: $2.00/total mile • B: about $1.71\n43–56s: Still missing: costs • schedule • next move\n56–69s: One comparison ≠ complete decision\n69–81s: Which has higher revenue per mile? What else would you check?",
       "beats": [
         {
           "start": 0,
@@ -1449,8 +1381,8 @@ window.PROFITLANE_CONTENT = {
             }
           ],
           "spoken": "Host: A or B? Same payment.",
-          "visual": "Two $1,200 fictional payment cards enter from opposite sides.",
-          "text": "Fictional load challenge • A / B",
+          "visual": "Two $1,200 illustrative payment cards enter from opposite sides.",
+          "text": "Illustrative comparison • A / B",
           "camera": "Overhead split-screen or two paper lanes in a single frame.",
           "edit": "Cards meet in the center on a match cut.",
           "audio": "Two paper taps, one for each option."
@@ -1497,7 +1429,7 @@ window.PROFITLANE_CONTENT = {
             }
           ],
           "spoken": "Host: Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.",
-          "visual": "Place calculator/result cards at the end of each route; retain units and fictional labels.",
+          "visual": "Place calculator/result cards at the end of each route; retain units and illustrative labels.",
           "text": "A: $2.00/total mile • B: about $1.71",
           "camera": "Alternate close-ups of the two calculations, then return to the full comparison.",
           "edit": "Reveal A and B results in the order spoken; hold both for two seconds.",
@@ -1525,10 +1457,10 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "This example isolates deadhead. It is not a market benchmark or an acceptance rule. A dispatcher needs the rest of the information before making the call."
+              "line": "Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move."
             }
           ],
-          "spoken": "Host: This example isolates deadhead. It is not a market benchmark or an acceptance rule. A dispatcher needs the rest of the information before making the call.",
+          "spoken": "Host: Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.",
           "visual": "Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile.",
           "text": "One comparison ≠ complete decision",
           "camera": "Overhead with both options equally visible.",
@@ -1541,38 +1473,38 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Your final answer: A, B, or need more information? Comment with the reason. The question you ask next is more useful than guessing the winning card."
+              "line": "Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking."
             }
           ],
-          "spoken": "Host: Your final answer: A, B, or need more information? Comment with the reason. The question you ask next is more useful than guessing the winning card.",
-          "visual": "Leave all three answer options in a row beneath the routes, then close the deadhead flaps to reset.",
-          "text": "A / B / Need more information?",
+          "spoken": "Host: Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.",
+          "visual": "Hold both results beside the unanswered fields, then close the deadhead flaps to reset.",
+          "text": "Which has higher revenue per mile? What else would you check?",
           "camera": "Same symmetrical shot as the hook.",
           "edit": "Hold for two seconds, then match cut to the two payment cards for a loop.",
           "audio": "No advertising outro; finish on the question."
         }
       ],
-      "caption": "A or B? Same fictional payment, different total miles—and still more questions before booking.",
+      "caption": "Illustrative comparison. Same payment, different empty miles. What else would you check?",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Comment A, B, or need more information, and explain the question behind your choice."
+      "cta": "Vote for the better revenue per total mile, then name the detail that could change your booking decision."
     },
     {
       "number": 9,
       "day": 19,
       "date": "2026-11-27",
-      "title": "Walk through the proposed assistant",
-      "hook": "Paper prototype. Two different ideas.",
+      "title": "Two questions behind ProfitLane",
+      "hook": "Where would you want a second look?",
       "speaker": "Helper hands and conversational voiceover; no Angel appearance.",
       "cast": "Helper hands and conversational voiceover; no Angel appearance.",
       "concept": "Two separate paper folders unfold to explain two proposed ideas.",
       "purpose": "Make Angel’s concepts understandable without imitating working software.",
       "props": "Two folders marked LOAD RECOMMENDATION / AI SYSTEM TRACKING, six proposed-input tabs, method/data/accuracy question cards, human-review card.",
       "setup": "Top-down phone shot. Slide paper between frames to simulate a storyboard, not product behavior. Keep PAPER CONCEPT / IN DEVELOPMENT visible in every shot.",
-      "format": "Stop-motion paper prototype walkthrough",
+      "format": "Overhead paper concept walkthrough",
       "length": "About 90 seconds",
       "duration": 90,
-      "word_count": 180,
-      "script": "Guide: Paper prototype. Two different ideas.\n\nGuide: Folder one is the proposed load recommendation score. Angel wants it to support a dispatcher reviewing a load, especially someone new to dispatching. It would not make the booking decision.\n\nGuide: The proposed inputs include weight relative to distance, deadhead before the trip, diesel prices in relevant areas, pallet count and load payment. No working or validated score is shown here.\n\nGuide: Folder two is AI system tracking. Its intended purpose concerns identifying logistics companies using AI in broker–dispatcher negotiation or communication, so dispatchers can choose whom to work with.\n\nGuide: How would identification work? What information would it need? How reliable could it be? The method, data access, accuracy and availability still need confirmation. This is a storyboard, not detection software.\n\nGuide: Close the folders and the dispatcher still has the decision. These ideas are assistance concepts. The TikTok marketing tracker is separate; it is not the ProfitLane dispatch product.\n\nGuide: Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them.",
+      "word_count": 185,
+      "script": "Guide: Where would you want a second look?\n\nGuide: Folder one is the proposed load recommendation score. Angel wants it to support a dispatcher reviewing a load, especially someone new to dispatching. It would not make the booking decision.\n\nGuide: The proposed inputs include weight relative to distance, deadhead before the trip, diesel prices in relevant areas, pallet count and load payment. No working or validated score is shown here.\n\nGuide: Folder two is AI system tracking. Its intended purpose concerns identifying logistics companies using AI in broker–dispatcher negotiation or communication, so dispatchers can choose whom to work with.\n\nGuide: How would identification work? What information would it need? How reliable could it be? The method, data access, accuracy and availability still need confirmation. This is a storyboard, not detection software.\n\nGuide: One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck.\n\nGuide: Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them.",
       "scenes": "0–3s: Two folders pop open by hand; the camera sees the table edges so the physical medium is obvious. Camera: Locked overhead, no fake device frame. Edit: Stop-motion in two frames per folder opening, or a plain jump cut.\n3–18s: Open the score folder to a REVIEW INPUTS page, without a displayed recommendation value. Camera: Overhead close-up of the folder interior. Edit: Slide the input tabs into view; no loading bar or generated result.\n18–33s: Arrange the named input tabs in order, using two passes so the frame is not crowded. Camera: Close overhead with enough room for a clear persistent concept label. Edit: Underline each tab as named. Retain payment emphasis without inventing weights.\n33–48s: Move a question marker between generic broker and dispatcher paper figures. Do not identify any actual company as using AI. Camera: Wider overhead reveals the second folder separately from the first. Edit: A hand-drawn arrow explains the communication context, not a detection operation.\n48–63s: Pull out method, information, accuracy and availability question tabs; leave them unanswered. Camera: Macro inserts on question tabs, returning to the visibly physical paper setup. Edit: No scans, fake company flags, confidence meters or green checks. Questions reveal by hand.\n63–77s: A human-review card remains on the table after both folders close. Camera: Wider tabletop shot showing all props, with no product screen. Edit: Match cut on folder closures leaves the human-review card as the focal point.\n77–90s: The two closed folders sit beside the approved handle; add no fake URL or contact information. Camera: Static overhead end frame with minimal, readable text. Edit: Hold two seconds and reopen the folders to loop to the hook.",
       "text": "0–3s: PAPER CONCEPT • IN DEVELOPMENT\n3–18s: 1. Proposed recommendation score\n18–33s: Proposed inputs • No validated result\n33–48s: 2. AI system tracking • Proposed purpose\n48–63s: Method / data / accuracy / availability: unverified\n63–77s: AI assists. The dispatcher decides.\n77–90s: @profitlane.dispatch • Demo details when available",
       "beats": [
@@ -1582,10 +1514,10 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Guide",
-              "line": "Paper prototype. Two different ideas."
+              "line": "Where would you want a second look?"
             }
           ],
-          "spoken": "Guide: Paper prototype. Two different ideas.",
+          "spoken": "Guide: Where would you want a second look?",
           "visual": "Two folders pop open by hand; the camera sees the table edges so the physical medium is obvious.",
           "text": "PAPER CONCEPT • IN DEVELOPMENT",
           "camera": "Locked overhead, no fake device frame.",
@@ -1662,10 +1594,10 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Guide",
-              "line": "Close the folders and the dispatcher still has the decision. These ideas are assistance concepts. The TikTok marketing tracker is separate; it is not the ProfitLane dispatch product."
+              "line": "One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck."
             }
           ],
-          "spoken": "Guide: Close the folders and the dispatcher still has the decision. These ideas are assistance concepts. The TikTok marketing tracker is separate; it is not the ProfitLane dispatch product.",
+          "spoken": "Guide: One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck.",
           "visual": "A human-review card remains on the table after both folders close.",
           "text": "AI assists. The dispatcher decides.",
           "camera": "Wider tabletop shot showing all props, with no product screen.",
@@ -1689,89 +1621,77 @@ window.PROFITLANE_CONTENT = {
           "audio": "End with paper movement, not a corporate ad sting."
         }
       ],
-      "caption": "Paper, not a product screen: two proposed ProfitLane concepts and the questions still open.",
+      "caption": "In development. Two ProfitLane concepts for the work that happens before a dispatcher makes the call.",
       "hashtags": "#ProfitLane #DispatchTools #AIassistant #TruckDispatch",
-      "cta": "Follow for confirmed product updates; real product-exploration and demo details will be shared only when approved and available."
+      "cta": "Follow for development notes and tell us which idea you’d like Angel to explain next."
     },
     {
       "number": 10,
       "day": 22,
       "date": "2026-11-30",
-      "title": "The dispatcher stays in control",
-      "hook": "Quick answer? Pause the clock.",
-      "speaker": "Angel speaks directly to viewers; helper runs the timer and reads a fictional desk prompt. No broker role is depicted.",
-      "cast": "Angel speaks directly to viewers; helper runs the timer and reads a fictional desk prompt. No broker role is depicted.",
-      "concept": "A helper starts a stopwatch; Angel pauses the rush and reveals unanswered questions.",
-      "purpose": "Demonstrate judgment through a concrete decision moment rather than another brand introduction.",
-      "props": "Phone stopwatch, paper PAUSE card, fictional load-review sheet, folded unknown-appointment and other-cost tabs, pencil.",
-      "setup": "Use a close overhead timer insert and an eye-level Angel response. Keep FICTIONAL DESK SCENARIO visible; the countdown is an editing device, not a real deadline.",
-      "format": "Angel’s pause-button desk scenario",
+      "title": "What Angel confirms before saying yes",
+      "hook": "What would make you pause before booking?",
+      "speaker": "Angel talks directly to the viewer in a relaxed desk setup.",
+      "cast": "Angel talks directly to the viewer in a relaxed desk setup.",
+      "concept": "Angel turns a blank appointment field into the next question to ask.",
+      "purpose": "Show why dispatcher judgment matters when the offer leaves something open.",
+      "props": "Blank checklist, appointment card, pen and proposed concept tab.",
+      "setup": "Use a desk-height master and overhead inserts. Keep the paperwork generic and unpriced.",
+      "format": "Angel desk Q&A with an unanswered-field reveal",
       "length": "About 77 seconds",
       "duration": 77,
-      "word_count": 167,
-      "script": "Helper: Quick answer?\nAngel: Pause the clock.\n\nHelper: The payment and miles look fine. So yes?\nAngel: What do we know about the appointment? I would ask that before treating a quick summary as a decision.\n\nHelper: That detail is still missing.\nAngel: Then it stays a question. What other costs or requirements need review? A neat-looking summary does not fill in missing information.\n\nAngel: That is why I want the person involved. Your questions, relationships and context matter. I want ProfitLane to support dispatchers while the final judgment stays with them.\n\nHelper: What would the tool do?\nAngel: The score and AI system tracking are proposed assistance concepts. Their working behavior and results have not been demonstrated here. They are not a shortcut around your review.\n\nAngel: I would rather have the missing answers than rush a yes. That is the point of pausing this fictional clock. You still make the call.\n\nAngel: What would make you pause? Give me one question you would ask before deciding. Let us talk through the information, not just the number.",
-      "scenes": "0–3s: Helper starts a phone stopwatch; Angel places a paper PAUSE card beside it. Camera: Close-up of the stopwatch, then Angel’s hand entering frame. Edit: Freeze-frame the visible timer in editing; it represents no real booking deadline.\n3–16s: Angel opens the fictional load sheet; an appointment tab shows NOT CONFIRMED. Camera: Over-shoulder on the sheet, then Angel looks at the viewer. Edit: Lift the appointment tab on the question, not before it.\n16–29s: He circles the blank appointment field and moves unpriced other-cost tabs into a question area. Camera: Pencil close-up with a short reverse angle to show the helper listening. Edit: Cut on the circle; no computer-generated warning or implied working product alert.\n29–42s: Angel moves YOUR DECISION from beneath the summary to the top of the page and turns it toward the viewer. Camera: Eye-level medium close-up, then a low insert on the card. Edit: Use a slow physical card slide instead of a static lecture overlay.\n42–55s: Two small concept tabs remain off to the side while the real question area stays centered. Camera: Three-quarter desk shot; keep the concepts visually secondary. Edit: No score number, company detection or auto-booking animation; retain the fictional-scenario label.\n55–66s: He places the pencil on the next question and leaves the stopwatch paused; no acceptance decision is shown. Camera: Close-up of the paused timer beside the unanswered sheet. Edit: Hold the unmade decision for two seconds; do not reveal an invented winning outcome.\n66–77s: Angel looks to the viewer; helper returns a finger toward the timer to set up the opening loop. Camera: Same eye-level angle as the first answer, with stopwatch in the foreground. Edit: End just before the finger touches start, then loop to the opening action.",
-      "text": "0–3s: Fictional desk scenario\n3–16s: What is still unknown?\n16–29s: Unknown stays unknown\n29–42s: Your judgment stays central\n42–55s: Proposed concepts • No verified product results\n55–66s: Ask first. Then decide.\n66–77s: What would make you pause?",
+      "word_count": 165,
+      "script": "Angel: What would make you pause before booking?\n\nAngel: An unconfirmed time would do it for me. I’d ask the broker for the pickup and delivery windows and make sure I have the time zones right.\n\nAngel: Then I’d check with the driver. When can the truck get there, and does the timing actually work for the rest of the trip?\n\nAngel: I’d also ask if there are extra stops or unloading requirements. If the details change the drive or the time at a stop, they change what I’m reviewing.\n\nAngel: That’s what I want ProfitLane to support: give dispatchers help reviewing the details so they can ask the next question. The recommendation score is still a concept in development.\n\nAngel: If I’m waiting on the appointment, I want to know who can confirm it and when I should follow up. Then I can make the decision with the driver’s schedule in mind.\n\nAngel: What detail would make you pause? Tell me one question you’d want answered before you commit the truck.",
+      "scenes": "0–3s: Angel circles an empty appointment field. Camera: Tight pen insert then eye level. Edit: Start on the circle.\n3–16s: Write pickup and delivery on a blank card. Camera: Overhead insert. Edit: Show both windows in the same frame.\n16–29s: Put the truck availability card beside the appointment card. Camera: Desk-height close-up. Edit: Cut between the cards and Angel.\n29–42s: Slide a stops tab and an unloading tab into the checklist. Camera: Overhead. Edit: Reveal one tab as each is named.\n42–55s: Place the concept tab at the edge of the checklist. Camera: Eye-level medium close-up. Edit: Keep the focus on Angel and the checklist.\n55–66s: Write a follow-up line beside the appointment field. Camera: Close insert on the notebook. Edit: Hold the follow-up line quietly.\n66–77s: Angel turns the checklist toward the viewer. Camera: Return to the opening desk angle. Edit: End near the circled field for a loop.",
+      "text": "0–3s: What still needs an answer?\n3–16s: Confirm the appointment windows\n16–29s: Confirm with the driver\n29–42s: Extra stops • Unloading\n42–55s: Proposed load score • In development\n55–66s: Who can confirm it?\n66–77s: What would make you pause?",
       "beats": [
         {
           "start": 0,
           "end": 3,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "Quick answer?"
-            },
-            {
               "speaker": "Angel",
-              "line": "Pause the clock."
+              "line": "What would make you pause before booking?"
             }
           ],
-          "spoken": "Helper: Quick answer?\nAngel: Pause the clock.",
-          "visual": "Helper starts a phone stopwatch; Angel places a paper PAUSE card beside it.",
-          "text": "Fictional desk scenario",
-          "camera": "Close-up of the stopwatch, then Angel’s hand entering frame.",
-          "edit": "Freeze-frame the visible timer in editing; it represents no real booking deadline.",
-          "audio": "One tick, then a clean silence when paused."
+          "spoken": "Angel: What would make you pause before booking?",
+          "visual": "Angel circles an empty appointment field.",
+          "text": "What still needs an answer?",
+          "camera": "Tight pen insert then eye level.",
+          "edit": "Start on the circle.",
+          "audio": "Use one pencil sound."
         },
         {
           "start": 3,
           "end": 16,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "The payment and miles look fine. So yes?"
-            },
-            {
               "speaker": "Angel",
-              "line": "What do we know about the appointment? I would ask that before treating a quick summary as a decision."
+              "line": "An unconfirmed time would do it for me. I’d ask the broker for the pickup and delivery windows and make sure I have the time zones right."
             }
           ],
-          "spoken": "Helper: The payment and miles look fine. So yes?\nAngel: What do we know about the appointment? I would ask that before treating a quick summary as a decision.",
-          "visual": "Angel opens the fictional load sheet; an appointment tab shows NOT CONFIRMED.",
-          "text": "What is still unknown?",
-          "camera": "Over-shoulder on the sheet, then Angel looks at the viewer.",
-          "edit": "Lift the appointment tab on the question, not before it.",
-          "audio": "Room tone resumes under the dialogue."
+          "spoken": "Angel: An unconfirmed time would do it for me. I’d ask the broker for the pickup and delivery windows and make sure I have the time zones right.",
+          "visual": "Write pickup and delivery on a blank card.",
+          "text": "Confirm the appointment windows",
+          "camera": "Overhead insert.",
+          "edit": "Show both windows in the same frame.",
+          "audio": "Leave a beat for the two fields."
         },
         {
           "start": 16,
           "end": 29,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "That detail is still missing."
-            },
-            {
               "speaker": "Angel",
-              "line": "Then it stays a question. What other costs or requirements need review? A neat-looking summary does not fill in missing information."
+              "line": "Then I’d check with the driver. When can the truck get there, and does the timing actually work for the rest of the trip?"
             }
           ],
-          "spoken": "Helper: That detail is still missing.\nAngel: Then it stays a question. What other costs or requirements need review? A neat-looking summary does not fill in missing information.",
-          "visual": "He circles the blank appointment field and moves unpriced other-cost tabs into a question area.",
-          "text": "Unknown stays unknown",
-          "camera": "Pencil close-up with a short reverse angle to show the helper listening.",
-          "edit": "Cut on the circle; no computer-generated warning or implied working product alert.",
-          "audio": "Pencil scratch marks the visual change."
+          "spoken": "Angel: Then I’d check with the driver. When can the truck get there, and does the timing actually work for the rest of the trip?",
+          "visual": "Put the truck availability card beside the appointment card.",
+          "text": "Confirm with the driver",
+          "camera": "Desk-height close-up.",
+          "edit": "Cut between the cards and Angel.",
+          "audio": "Use a natural pause after the question."
         },
         {
           "start": 29,
@@ -1779,35 +1699,31 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "That is why I want the person involved. Your questions, relationships and context matter. I want ProfitLane to support dispatchers while the final judgment stays with them."
+              "line": "I’d also ask if there are extra stops or unloading requirements. If the details change the drive or the time at a stop, they change what I’m reviewing."
             }
           ],
-          "spoken": "Angel: That is why I want the person involved. Your questions, relationships and context matter. I want ProfitLane to support dispatchers while the final judgment stays with them.",
-          "visual": "Angel moves YOUR DECISION from beneath the summary to the top of the page and turns it toward the viewer.",
-          "text": "Your judgment stays central",
-          "camera": "Eye-level medium close-up, then a low insert on the card.",
-          "edit": "Use a slow physical card slide instead of a static lecture overlay.",
-          "audio": "Keep a small pause after involved."
+          "spoken": "Angel: I’d also ask if there are extra stops or unloading requirements. If the details change the drive or the time at a stop, they change what I’m reviewing.",
+          "visual": "Slide a stops tab and an unloading tab into the checklist.",
+          "text": "Extra stops • Unloading",
+          "camera": "Overhead.",
+          "edit": "Reveal one tab as each is named.",
+          "audio": "Keep the delivery matter of fact."
         },
         {
           "start": 42,
           "end": 55,
           "dialogue": [
             {
-              "speaker": "Helper",
-              "line": "What would the tool do?"
-            },
-            {
               "speaker": "Angel",
-              "line": "The score and AI system tracking are proposed assistance concepts. Their working behavior and results have not been demonstrated here. They are not a shortcut around your review."
+              "line": "That’s what I want ProfitLane to support: give dispatchers help reviewing the details so they can ask the next question. The recommendation score is still a concept in development."
             }
           ],
-          "spoken": "Helper: What would the tool do?\nAngel: The score and AI system tracking are proposed assistance concepts. Their working behavior and results have not been demonstrated here. They are not a shortcut around your review.",
-          "visual": "Two small concept tabs remain off to the side while the real question area stays centered.",
-          "text": "Proposed concepts • No verified product results",
-          "camera": "Three-quarter desk shot; keep the concepts visually secondary.",
-          "edit": "No score number, company detection or auto-booking animation; retain the fictional-scenario label.",
-          "audio": "Natural back-and-forth; avoid a sales-read change in tone."
+          "spoken": "Angel: That’s what I want ProfitLane to support: give dispatchers help reviewing the details so they can ask the next question. The recommendation score is still a concept in development.",
+          "visual": "Place the concept tab at the edge of the checklist.",
+          "text": "Proposed load score • In development",
+          "camera": "Eye-level medium close-up.",
+          "edit": "Keep the focus on Angel and the checklist.",
+          "audio": "Continue at the same pace."
         },
         {
           "start": 55,
@@ -1815,15 +1731,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "I would rather have the missing answers than rush a yes. That is the point of pausing this fictional clock. You still make the call."
+              "line": "If I’m waiting on the appointment, I want to know who can confirm it and when I should follow up. Then I can make the decision with the driver’s schedule in mind."
             }
           ],
-          "spoken": "Angel: I would rather have the missing answers than rush a yes. That is the point of pausing this fictional clock. You still make the call.",
-          "visual": "He places the pencil on the next question and leaves the stopwatch paused; no acceptance decision is shown.",
-          "text": "Ask first. Then decide.",
-          "camera": "Close-up of the paused timer beside the unanswered sheet.",
-          "edit": "Hold the unmade decision for two seconds; do not reveal an invented winning outcome.",
-          "audio": "Silence during the hold gives the pause meaning."
+          "spoken": "Angel: If I’m waiting on the appointment, I want to know who can confirm it and when I should follow up. Then I can make the decision with the driver’s schedule in mind.",
+          "visual": "Write a follow-up line beside the appointment field.",
+          "text": "Who can confirm it?",
+          "camera": "Close insert on the notebook.",
+          "edit": "Hold the follow-up line quietly.",
+          "audio": "Let the last phrase land."
         },
         {
           "start": 66,
@@ -1831,20 +1747,20 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Angel",
-              "line": "What would make you pause? Give me one question you would ask before deciding. Let us talk through the information, not just the number."
+              "line": "What detail would make you pause? Tell me one question you’d want answered before you commit the truck."
             }
           ],
-          "spoken": "Angel: What would make you pause? Give me one question you would ask before deciding. Let us talk through the information, not just the number.",
-          "visual": "Angel looks to the viewer; helper returns a finger toward the timer to set up the opening loop.",
+          "spoken": "Angel: What detail would make you pause? Tell me one question you’d want answered before you commit the truck.",
+          "visual": "Angel turns the checklist toward the viewer.",
           "text": "What would make you pause?",
-          "camera": "Same eye-level angle as the first answer, with stopwatch in the foreground.",
-          "edit": "End just before the finger touches start, then loop to the opening action.",
-          "audio": "One soft tap only at the loop point; no repeated brand introduction."
+          "camera": "Return to the opening desk angle.",
+          "edit": "End near the circled field for a loop.",
+          "audio": "Finish on Angel’s question."
         }
       ],
-      "caption": "Fictional desk challenge: quick answer, or better questions? Angel pauses the clock.",
+      "caption": "Angel’s question for the dispatch desk. What still needs an answer before you commit the truck?",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "What information would make you pause before deciding?"
+      "cta": "What detail would make you pause?"
     }
   ]
 };

@@ -2,176 +2,168 @@
 
 ## Start here
 
-These are complete draft scripts with role-labeled dialogue and timed storyboards. **SAY** contains the words to record; read only your role's lines. Camera, action, edit, sound and overlay instructions are not spoken. A helper can film and play multiple roles in separate takes. Timecodes are elapsed minutes:seconds and are planned edit timings, not measured footage. Rehearse at a natural pace and adjust boundaries without rushing; countdowns and reveals include short visual holds.
+These are complete draft scripts with role-labeled dialogue and timed storyboards. **SAY** contains the words to record; read only your role's lines. Camera, action, edit, sound and overlay instructions are not spoken. Timecodes are elapsed minutes:seconds and are planned edit timings, not measured footage. Rehearse at a natural pace and adjust boundaries without rushing; countdowns and reveals include short visual holds.
 
-Angel speaks in videos **1, 4, 6 and 10**, including a founder conversation in 4. These are draft lines for his approval, grounded in his stated vision, not verbatim historical quotes or invented personal experiences. He is a client-to-client speaker, not an influencer character. Videos **2 and 7** are fictional dispatcher–broker role-plays. Videos **3, 6 and 8** use viewer challenges or comparisons. Video **5** is a hands-on fuel demonstration. Video **9** is a clearly labeled paper concept walkthrough. Categories intentionally overlap; each has a different visual engine.
+Angel speaks in videos **1, 4, 6 and 10**. Use his lines as draft prompts and confirm his background wording with him before filming. Videos **2 and 7** walk viewers through miles and broker-call wording. Videos **3, 5 and 8** use labeled illustrations to explain expenses, fuel and deadhead. Video **9** uses paper cards to explain two proposed concepts.
 
 ## Small-business production kit
 
-A phone, inexpensive stand or stack of books, window light, quiet desk, paper, marker, calculator and a helper are enough. A toy truck can be a folded paper arrow. Draw schematic routes rather than sourcing map footage. Use a basic phone editor for split screens, freeze frames and simple counters; each storyboard also works with physical paper reveals and straight cuts. No premium animation, second camera or working product screen is required. Film one angle, move the phone, then record the insert. Get a clean take of each dialogue side before assembling the scene.
+A phone, inexpensive stand or stack of books, window light, quiet desk, paper, marker, calculator and a helper are enough. A toy truck can be a folded paper arrow. Draw schematic routes rather than sourcing map footage. Use a basic phone editor for split screens, freeze frames and simple counters; each storyboard also works with physical paper reveals and straight cuts. No premium animation, second camera or working product screen is required. Film one angle, move the phone, then record the insert. Record the talking-head take first, then capture the worksheet and route inserts.
 
 Use the existing brand assets unchanged: charcoal #2B2F33, amber #F5A623, off-white #F7F5F0 and approved white artwork. Use Barlow Condensed for headings and Barlow for body text, with brand fallbacks. Put charcoal text on off-white/amber; use off-white/amber on charcoal. Avoid small amber text on off-white. Keep logos proportionate and overlays inside TikTok's safe area. Subtitles follow the dialogue; overlays highlight the idea and should appear only at the named reveal.
 
 Shoot stationary in vertical 9:16. No filming while driving. Original footage of a stationary toy/desk is enough; any real trucking B-roll must be safe, original or properly licensed and contain no identifying customer data. Use clean voice audio and quiet licensed music only where it does not hide speech. No strobe effects or copied competitor footage.
 
-Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applicable video, and **CONCEPT / IN DEVELOPMENT** labels throughout concept demonstrations. Any score is an arbitrary illustration, never validated or a profitability guarantee. Do not create plausible-looking real product screens, AI scans, company flags, customer testimonials or successful booking outcomes. Independent dispatchers remain primary; independent operators starting their own dispatching are secondary. Product exploration/demo CTAs wait for an approved real route. The four research entries and exact stakeholder responses remain unchanged.
+Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and identify them in the caption. Keep **CONCEPT / IN DEVELOPMENT** visible when showing proposed features. Use generic props and blank fields for freight information. Product exploration and demo CTAs wait for an approved page, a real demo and a working request route.
 
 ## Video index and format balance
 
-1. **AI beside the dispatcher** — Desk-side conversation with Angel · About 73 seconds
-2. **The miles before the load** — Fictional dispatcher–broker phone role-play · About 78 seconds
-3. **Revenue is not take-home pay** — Hands-only money-and-cost reveal challenge · About 82 seconds
-4. **Angel and the mission** — Behind-the-scenes founder conversation · About 75 seconds
-5. **Fuel math you can check** — Miniature route and fuel-token demonstration · About 77 seconds
-6. **A score is a starting point** — Angel-led “Would you accept?” challenge · About 90 seconds
-7. **Ask before you counter** — Fictional dispatcher–broker negotiation role-play · About 82 seconds
-8. **The same rate, different trip** — Split-screen A/B load challenge · About 81 seconds
-9. **Walk through the proposed assistant** — Stop-motion paper prototype walkthrough · About 90 seconds
-10. **The dispatcher stays in control** — Angel’s pause-button desk scenario · About 77 seconds
+1. **What’s missing from the offer?** — Desk-side conversation with Angel and an overhead checklist reveal · About 73 seconds
+2. **The miles before the load** — Overhead route strip and calculator reveal · About 78 seconds
+3. **Where the load payment goes** — Hands-only expense-card reveal · About 82 seconds
+4. **Angel’s first questions for a new dispatcher** — Client-to-client founder Q&A at the desk · About 75 seconds
+5. **Fuel math you can check** — Desk-side route and fuel-token demonstration · About 77 seconds
+6. **What would go into a load score?** — Angel-led input-card ranking · About 90 seconds
+7. **Ask before you counter** — Direct-to-camera talk track with margin notes · About 82 seconds
+8. **Same pay, different deadhead** — Split-screen route reveal with a viewer vote · About 81 seconds
+9. **Two questions behind ProfitLane** — Overhead paper concept walkthrough · About 90 seconds
+10. **What Angel confirms before saying yes** — Angel desk Q&A with an unanswered-field reveal · About 77 seconds
 
-## 1. AI beside the dispatcher
+## 1. What’s missing from the offer?
 
 **Draft slot:** Day 1 · 2026-11-09
 
-**Target length:** About 73 seconds · 152 spoken words plus visual holds
+**Target length:** About 73 seconds · 147 spoken words plus visual holds
 
-**Creative concept:** The replacement question lands on Angel’s desk.
+**Creative concept:** Angel flips the offer checklist to reveal the questions behind ProfitLane.
 
-**Purpose:** Introduce Angel and the dispatcher-assistance mission through a real question.
+**Purpose:** Introduce the project through the work independent dispatchers do before booking.
 
-**Who appears / roles:** Angel speaks to the viewer; a helper asks questions from behind the phone.
+**Who appears / roles:** Angel speaks across the desk to the viewer.
 
-**Props / materials:** Phone on a mug/tripod, desk, blank notebook, two reversible cards: REPLACE? / ASSIST; approved logo asset.
+**Props / materials:** Blank checklist, paper route arrow, notebook and approved logo.
 
-**Low-budget setup:** Record Angel at a three-quarter desk angle, then a closer phone position for reaction shots. Use a helper’s hand to bring cards into frame.
+**Low-budget setup:** Use a desk-height master shot with overhead inserts on the checklist.
 
-**Opening hook:** Replace the dispatcher? No. Assist them.
+**Opening hook:** What would you ask before you book?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Helper:** Replace the dispatcher?
+> **Angel:** What would you ask before you book?
 
-> **Angel:** No. Assist them.
+**SHOW / ACTION:** Angel flips over a blank load-review checklist.
 
-**SHOW / ACTION:** Helper slides the REPLACE? card onto Angel’s notebook; he turns it over to ASSIST.
+**CAMERA / ANGLE:** Tight insert on the flip, then Angel at the desk.
 
-**CAMERA / ANGLE:** Tight overhead insert on the card, then a quick tilt to Angel.
+**TRANSITION / GRAPHICS:** Cut on the card movement.
 
-**TRANSITION / GRAPHICS:** Match the card flip to a cut to Angel; no title intro before the hook.
+**ON-SCREEN TEXT:** Before you book
 
-**ON-SCREEN TEXT:** Assist the dispatcher
-
-**SOUND / DELIVERY:** Paper tap and clean dialogue; no music over the reply.
+**SOUND / DELIVERY:** Open on Angel’s voice.
 
 ### 00:03–00:15
 
 **SAY**
 
-> **Helper:** So what do you want this to help with?
+> **Angel:** I’d start with where the truck is empty and how far it has to go to pick up. Those miles belong in the conversation about the rate.
 
-> **Angel:** The review before someone books. A load has more to it than the payment on the offer.
+**SHOW / ACTION:** Draw an empty leg leading into the pickup pin.
 
-**SHOW / ACTION:** Angel pulls a fictional load sheet toward the helper and points to its unanswered questions.
+**CAMERA / ANGLE:** Overhead checklist insert.
 
-**CAMERA / ANGLE:** Desk-height two-shot with the helper’s shoulder at the frame edge.
+**TRANSITION / GRAPHICS:** Underline miles to pickup in amber.
 
-**TRANSITION / GRAPHICS:** Cut on the page movement; reveal a small question mark beside miles and time.
+**ON-SCREEN TEXT:** Where is the truck empty?
 
-**ON-SCREEN TEXT:** What needs reviewing?
-
-**SOUND / DELIVERY:** Keep a natural conversational pause as Angel looks at the sheet.
+**SOUND / DELIVERY:** Leave a beat for the route to read.
 
 ### 00:15–00:28
 
 **SAY**
 
-> **Angel:** Independent dispatchers are my focus. If you are an independent operator starting your own dispatching, I want this to be friendly to you too.
+> **Angel:** Then I’d check the appointment window with the driver. A trip has to fit the truck’s schedule before I can commit to it.
 
-**SHOW / ACTION:** He places a primary-audience card at the center, secondary audience beneath it; look back to the viewer.
+**SHOW / ACTION:** Put an appointment card next to a truck availability card.
 
-**CAMERA / ANGLE:** Medium close-up; a brief overhead insert shows the audience cards.
+**CAMERA / ANGLE:** Desk-height close-up.
 
-**TRANSITION / GRAPHICS:** Use the existing amber to underline the primary audience; no busy pop-up effects.
+**TRANSITION / GRAPHICS:** Cut as the cards meet.
 
-**ON-SCREEN TEXT:** Independent dispatchers first
+**ON-SCREEN TEXT:** Can the driver make the window?
 
-**SOUND / DELIVERY:** Clear live voice, with room tone under the insert.
+**SOUND / DELIVERY:** Keep the tone conversational.
 
 ### 00:28–00:41
 
 **SAY**
 
-> **Helper:** What are you developing?
+> **Angel:** That’s the kind of review I want ProfitLane to support. My focus is independent dispatchers, and I want it to be approachable for operators starting their own dispatching too.
 
-> **Angel:** A proposed load recommendation score and an AI system tracking concept. They have different purposes. We will show the ideas and explain the limits.
+**SHOW / ACTION:** Angel turns the checklist toward the viewer.
 
-**SHOW / ACTION:** He opens two paper tabs with the concept names, without showing a computer screen.
+**CAMERA / ANGLE:** Eye-level desk shot.
 
-**CAMERA / ANGLE:** Overhead on the two tabs, then a reaction close-up.
+**TRANSITION / GRAPHICS:** Keep the checklist in the foreground.
 
-**TRANSITION / GRAPHICS:** Two short reveals timed to the two names; keep the concept label throughout.
+**ON-SCREEN TEXT:** Independent dispatchers first
 
-**ON-SCREEN TEXT:** Proposed concepts • In development
-
-**SOUND / DELIVERY:** Two soft paper sounds; avoid fake software notification noises.
+**SOUND / DELIVERY:** Speak as if answering one person at the desk.
 
 ### 00:41–00:53
 
 **SAY**
 
-> **Helper:** And it makes the booking decision?
+> **Angel:** I’m exploring a load recommendation score and a concept for AI use in broker communications. Both are in development, and the dispatcher makes the call.
 
-> **Angel:** That stays with the dispatcher. The method and implementation still need confirmation. These are concepts, not a working-product demonstration.
+**SHOW / ACTION:** Show two paper concept tabs next to the checklist.
 
-**SHOW / ACTION:** Angel slides a YOUR DECISION card back to the helper, then looks at the viewer.
+**CAMERA / ANGLE:** Quick overhead insert, then back to Angel.
 
-**CAMERA / ANGLE:** Eye-level close-up, with the card entering the foreground.
+**TRANSITION / GRAPHICS:** Keep the development label visible while tabs are on screen.
 
-**TRANSITION / GRAPHICS:** A simple slide transition follows the card, not a fake approve/decline animation.
+**ON-SCREEN TEXT:** Proposed concepts • In development
 
-**ON-SCREEN TEXT:** Your judgment stays central
-
-**SOUND / DELIVERY:** Let the short answer land before continuing.
+**SOUND / DELIVERY:** Read the ideas without a sales cadence.
 
 ### 00:53–01:03
 
 **SAY**
 
-> **Angel:** I would rather talk through a practical question with you than give you a sales speech. What would you want help reviewing at your desk?
+> **Angel:** Here we’ll talk through the decisions behind those questions: miles, appointments, costs and the conversations that go with them.
 
-**SHOW / ACTION:** He closes the concept tabs and turns the notebook to an empty question line.
+**SHOW / ACTION:** Angel taps the checklist header.
 
-**CAMERA / ANGLE:** Slightly wider desk shot; body language relaxed rather than presenting to a podium.
+**CAMERA / ANGLE:** Desk-height close-up.
 
-**TRANSITION / GRAPHICS:** Hold the empty line for two seconds after the question.
+**TRANSITION / GRAPHICS:** Reveal the words one at a time.
 
-**ON-SCREEN TEXT:** What would you ask?
+**ON-SCREEN TEXT:** Miles • time • expenses
 
-**SOUND / DELIVERY:** Leave the final beat quiet enough to invite a response.
+**SOUND / DELIVERY:** Keep the paper taps below the voice.
 
 ### 01:03–01:13
 
 **SAY**
 
-> **Angel:** Follow ProfitLane at profitlane dot dispatch. We will share practical conversations and honest updates as the ideas develop.
+> **Angel:** Follow ProfitLane at profitlane dot dispatch. What question would you put at the top of this list?
 
-**SHOW / ACTION:** Hold Angel’s face with the approved logo/handle in a small lower corner; no full-screen ad outro.
+**SHOW / ACTION:** Angle the checklist toward the viewer with a blank top line.
 
-**CAMERA / ANGLE:** Same desk shot, no forced pose.
+**CAMERA / ANGLE:** Return to the opening shot.
 
-**TRANSITION / GRAPHICS:** Fade the handle in; cut cleanly back to the notebook to create a gentle loop.
+**TRANSITION / GRAPHICS:** Hold the blank line before looping to the flip.
 
 **ON-SCREEN TEXT:** @profitlane.dispatch
 
-**SOUND / DELIVERY:** Dialogue stays foreground; optional quiet licensed instrumental only under the outro.
+**SOUND / DELIVERY:** End on room tone.
 
-**Caption:** Who makes the call at your dispatch desk? Angel’s answer is the starting point for ProfitLane. In development.
+**Caption:** Meet Angel and the dispatch questions behind ProfitLane. In development.
 
 **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
 
-**Natural CTA / production condition:** Follow @profitlane.dispatch for practical conversations and honest product updates.
+**Natural CTA / production condition:** Follow @profitlane.dispatch for load-review tips and development updates.
 
 ---
 
@@ -179,151 +171,145 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Draft slot:** Day 3 · 2026-11-11
 
-**Target length:** About 78 seconds · 147 spoken words plus visual holds
+**Target length:** About 78 seconds · 149 spoken words plus visual holds
 
-**Creative concept:** A tempting loaded-mile figure gets interrupted by the road to pickup.
+**Creative concept:** The empty leg slides into frame and changes the calculation.
 
-**Purpose:** Make total-mile arithmetic part of a believable load-review conversation.
+**Purpose:** Include pre-pickup deadhead when comparing revenue per mile through delivery.
 
-**Who appears / roles:** Two helpers play Dispatcher and Broker; one person can play both using separate phone positions and labeled jump cuts. Angel does not appear.
+**Who appears / roles:** One host narrates a tabletop walkthrough.
 
-**Props / materials:** Two phone/headset setups, fictional offer sheet, toy truck or paper arrow, hand-drawn route, calculator.
+**Props / materials:** Two route strips, pickup pin, marker and calculator.
 
-**Low-budget setup:** Give Dispatcher the left side of the frame and Broker the right. Keep role labels and FICTIONAL ROLE-PLAY visible. Route is a schematic, not a real geographic trip.
+**Low-budget setup:** Film overhead. Keep the illustrative calculation label visible whenever figures appear.
 
-**Opening hook:** Five hundred miles. From where?
+**Opening hook:** Did you count the miles to pickup?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Broker:** Five hundred miles.
+> **Host:** Did you count the miles to pickup?
 
-> **Dispatcher:** From where?
+**SHOW / ACTION:** Slide the empty route strip up to the pickup pin.
 
-**SHOW / ACTION:** Fictional offer sheet lands on Dispatcher’s desk; they lift one eyebrow and reach for the phone.
+**CAMERA / ANGLE:** Close overhead.
 
-**CAMERA / ANGLE:** Fast close-up of the sheet, then Dispatcher’s face.
+**TRANSITION / GRAPHICS:** Cut on the two strips meeting.
 
-**TRANSITION / GRAPHICS:** Hard cut with a phone-pickup movement; role labels appear immediately.
+**ON-SCREEN TEXT:** Illustrative calculation
 
-**ON-SCREEN TEXT:** Fictional role-play
-
-**SOUND / DELIVERY:** Soft phone pickup sound, not a copied real call.
+**SOUND / DELIVERY:** Use one paper tap.
 
 ### 00:03–00:15
 
 **SAY**
 
-> **Broker:** The offer is twelve hundred dollars for five hundred loaded miles.
+> **Host:** Here’s an illustrative calculation. Start with twelve hundred dollars and five hundred loaded miles. That’s two dollars and forty cents per loaded mile.
 
-> **Dispatcher:** Let me check the miles to pickup before I compare that rate.
+**SHOW / ACTION:** Place the payment above the loaded strip and write the division.
 
-**SHOW / ACTION:** Split-screen Broker right and Dispatcher left. Dispatcher circles loaded on the paper sheet.
+**CAMERA / ANGLE:** Locked overhead.
 
-**CAMERA / ANGLE:** Alternating over-shoulder phone angles; insert on the circled word.
+**TRANSITION / GRAPHICS:** Hold the units beside the result.
 
-**TRANSITION / GRAPHICS:** Freeze the call for a fraction of a second when loaded is circled.
+**ON-SCREEN TEXT:** $1,200 ÷ 500 loaded mi = $2.40/loaded mi
 
-**ON-SCREEN TEXT:** Fictional offer: $1,200 / 500 loaded miles
-
-**SOUND / DELIVERY:** Record each side cleanly; do not use radio-style distortion that hides words.
+**SOUND / DELIVERY:** Read the units out loud.
 
 ### 00:15–00:28
 
 **SAY**
 
-> **Dispatcher:** In this example, the truck is one hundred empty miles from pickup. Watch what happens if I leave that drive out of the comparison.
+> **Host:** Now check where the truck will actually be empty. For this calculation, the pickup is another hundred miles away.
 
-**SHOW / ACTION:** Move a toy truck along the empty leg before it reaches the pickup pin.
+**SHOW / ACTION:** Unfold the strip before pickup and mark its start as truck empty.
 
-**CAMERA / ANGLE:** Overhead route strip; only the helper’s hand and toy are visible.
+**CAMERA / ANGLE:** Wider overhead shot.
 
-**TRANSITION / GRAPHICS:** Use an amber moving dashed line for the empty leg; a counter runs 0 to 100.
+**TRANSITION / GRAPHICS:** Reveal the extra strip before showing the sum.
 
-**ON-SCREEN TEXT:** 100 deadhead miles before pickup
+**ON-SCREEN TEXT:** 100 deadhead miles to pickup
 
-**SOUND / DELIVERY:** Short wheel-slide sound; narration replaces the phone-call audio.
+**SOUND / DELIVERY:** Pause between the question and the mileage.
 
 ### 00:28–00:41
 
 **SAY**
 
-> **Dispatcher:** Twelve hundred divided by five hundred is two forty per loaded mile. But one hundred empty plus five hundred loaded makes six hundred total miles.
+> **Host:** Add the empty leg to the loaded leg. That’s six hundred miles from the truck’s empty location through delivery.
 
-**SHOW / ACTION:** Calculator shows the first division; then empty and loaded strips join end to end.
+**SHOW / ACTION:** Join the strips and write the total underneath.
 
-**CAMERA / ANGLE:** Macro calculator insert, then overhead on the route join.
+**CAMERA / ANGLE:** Top down with both ends visible.
 
-**TRANSITION / GRAPHICS:** Match cut on the plus sign to the joined route; hold 100 + 500 = 600.
+**TRANSITION / GRAPHICS:** Hold the equation in the same frame as the route.
 
-**ON-SCREEN TEXT:** $2.40/loaded mile → 600 total miles
+**ON-SCREEN TEXT:** 100 + 500 = 600 total miles
 
-**SOUND / DELIVERY:** A single calculator click is enough; leave two seconds for the equation.
+**SOUND / DELIVERY:** Use one marker sound.
 
 ### 00:41–00:54
 
 **SAY**
 
-> **Dispatcher:** Now twelve hundred divided by six hundred is two dollars per total mile. Same offer, different comparison. Neither number is profit or an automatic yes.
+> **Host:** Divide the same payment by six hundred and you get two dollars per total mile in revenue. That number still needs to cover fuel and the rest of the trip costs.
 
-**SHOW / ACTION:** Two division results sit side by side, labeled loaded and total; no acceptance stamp.
+**SHOW / ACTION:** Place the two results side by side.
 
-**CAMERA / ANGLE:** Top-down with results large enough for a phone screen.
+**CAMERA / ANGLE:** Close-up on both units.
 
-**TRANSITION / GRAPHICS:** Reveal the total-mile result from under a flap; underline revenue, not profit.
+**TRANSITION / GRAPHICS:** Underline total miles on the second result.
 
-**ON-SCREEN TEXT:** $1,200 ÷ 600 = $2.00/total mile
+**ON-SCREEN TEXT:** $1,200 ÷ 600 mi = $2.00/total mi
 
-**SOUND / DELIVERY:** Keep speech steady and let the reveal hold.
+**SOUND / DELIVERY:** Leave a short reading pause.
 
 ### 00:54–01:07
 
 **SAY**
 
-> **Dispatcher:** Back to the call. I also need the schedule, requirements and costs before deciding.
+> **Host:** On the next offer you review, confirm where and when the truck empties, then check the truck route to pickup. That’s the missing leg you need for this comparison.
 
-> **Broker:** Which detail do you want to confirm first?
+**SHOW / ACTION:** Point to the route start and pickup pin.
 
-**SHOW / ACTION:** Return to the split-screen; Dispatcher points to blank schedule and requirement fields.
+**CAMERA / ANGLE:** Overhead with a quick eye-level insert.
 
-**CAMERA / ANGLE:** Same opposing phone angles, with a tight insert on the blanks.
+**TRANSITION / GRAPHICS:** Trace the route with a pencil.
 
-**TRANSITION / GRAPHICS:** Use a quick rewind of the toy to signal returning to the conversation, not a second trip.
+**ON-SCREEN TEXT:** Confirm empty location and pickup
 
-**ON-SCREEN TEXT:** What is still missing?
-
-**SOUND / DELIVERY:** Resume the original room tone and phone-side dialogue.
+**SOUND / DELIVERY:** Deliver as a tip someone could use at the desk.
 
 ### 01:07–01:18
 
 **SAY**
 
-> **Dispatcher:** Your turn. What would you ask next? Start with a question, not just a yes or no. This is a fictional teaching example.
+> **Host:** Save this check for your next load review. Where do you confirm the truck’s empty location before you run the miles?
 
-**SHOW / ACTION:** Dispatcher looks away from the phone to the viewer; the route remains visible beside them.
+**SHOW / ACTION:** Leave both route strips and the pickup pin visible.
 
-**CAMERA / ANGLE:** Medium close-up with the route at the lower edge.
+**CAMERA / ANGLE:** Return to the opening crop.
 
-**TRANSITION / GRAPHICS:** Hold the question for two seconds; end on the original pickup pin for a visual loop.
+**TRANSITION / GRAPHICS:** Reset the empty strip for the loop.
 
-**ON-SCREEN TEXT:** Comment your next question
+**ON-SCREEN TEXT:** Where is the truck empty?
 
-**SOUND / DELIVERY:** No celebratory sound or claimed booking outcome.
+**SOUND / DELIVERY:** Finish on the question.
 
-**Caption:** Fictional offer: $1,200, 500 loaded miles… plus the miles before pickup. What would you ask next?
+**Caption:** Illustrative calculation. The empty drive changes what the offer pays per mile driven.
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Comment with the first detail you would confirm before discussing the rate.
+**Natural CTA / production condition:** Save the total-miles check for your next load review.
 
 ---
 
-## 3. Revenue is not take-home pay
+## 3. Where the load payment goes
 
 **Draft slot:** Day 5 · 2026-11-13
 
-**Target length:** About 82 seconds · 155 spoken words plus visual holds
+**Target length:** About 82 seconds · 151 spoken words plus visual holds
 
 **Creative concept:** The viewer guesses what remains as expense cards slide into the payment.
 
@@ -333,7 +319,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Props / materials:** Paper $1,200 payment card, removable $400 fuel / $50 toll / $300 allocated-cost cards, folded question flap, calculator.
 
-**Low-budget setup:** Film overhead on off-white paper. Build each calculation in camera; use a phone editor only for counters and a two-second countdown.
+**Low-budget setup:** Film overhead on off-white paper. Build each calculation in camera; use a phone editor only for counters and a two-second countdown. Keep the illustrative label visible whenever calculation figures appear.
 
 **Opening hook:** Twelve hundred. How much stays?
 
@@ -349,7 +335,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **TRANSITION / GRAPHICS:** Quick push-in made by moving the phone slightly closer in a second take.
 
-**ON-SCREEN TEXT:** Fictional expense challenge
+**ON-SCREEN TEXT:** Illustrative expense calculation
 
 **SOUND / DELIVERY:** Paper tap marks the hook.
 
@@ -357,15 +343,15 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** Before you guess, these are made-up teaching numbers. They are not typical industry costs or a ProfitLane calculation. Keep your answer in mind.
+> **Host:** These are illustrative amounts. Guess what remains after these expenses, then think of one more cost you’d check before calling it profit.
 
-**SHOW / ACTION:** Set four face-down expense cards around the payment; leave the answer flap closed.
+**SHOW / ACTION:** Set three face-down expense cards around the payment; leave the answer flap closed.
 
 **CAMERA / ANGLE:** Locked top-down, with all numbers inside the central safe area.
 
 **TRANSITION / GRAPHICS:** A two-second 3–2–1 graphic invites a guess; do not claim a live poll.
 
-**ON-SCREEN TEXT:** Hypothetical inputs • Not a product result
+**ON-SCREEN TEXT:** Illustrative expenses
 
 **SOUND / DELIVERY:** Brief ticking under the visual hold only.
 
@@ -405,17 +391,17 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** Did you call that profit? Wait. It is a remainder after only the costs we listed. It is not automatically a wage or final take-home pay.
+> **Host:** That’s the partial remainder after the expenses you’ve counted so far. Before you estimate take-home pay, check what’s still missing from the worksheet.
 
-**SHOW / ACTION:** A WAIT tab slides over the word profit on a separate question card, leaving the calculation visible.
+**SHOW / ACTION:** Place a partial remainder tab beside the calculation and point to the blank expense line.
 
 **CAMERA / ANGLE:** Overhead, then a tight insert on costs listed versus costs not listed.
 
 **TRANSITION / GRAPHICS:** Widen the frame to reveal space below the worksheet for more questions.
 
-**ON-SCREEN TEXT:** A partial remainder is not final take-home pay
+**ON-SCREEN TEXT:** Partial remainder • Check remaining expenses
 
-**SOUND / DELIVERY:** Give wait a short pause; keep the delivery friendly, not a gotcha.
+**SOUND / DELIVERY:** Pause after partial remainder.
 
 ### 00:56–01:10
 
@@ -449,157 +435,149 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SOUND / DELIVERY:** End on the paper fold with no sales outro.
 
-**Caption:** The payment card says $1,200. What has it still got to cover? All numbers are fictional teaching inputs.
+**Caption:** Illustrative amounts. Give each expense its own line before estimating what’s left.
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Name one cost you would check before calling a remainder take-home pay.
+**Natural CTA / production condition:** Which expense would you add to the worksheet?
 
 ---
 
-## 4. Angel and the mission
+## 4. Angel’s first questions for a new dispatcher
 
 **Draft slot:** Day 8 · 2026-11-16
 
-**Target length:** About 75 seconds · 174 spoken words plus visual holds
+**Target length:** About 75 seconds · 167 spoken words plus visual holds
 
-**Creative concept:** A helper asks Angel why the project exists while he sorts a draft storyboard.
+**Creative concept:** A client-to-client conversation about what Angel would tell a newer dispatcher.
 
-**Purpose:** Let Angel state his genuine mission using only the reasons already supplied.
+**Purpose:** Connect Angel’s trucking background and his priorities for newer dispatchers to the project.
 
-**Who appears / roles:** Angel speaks directly to the viewer; helper asks short off-camera questions.
+**Who appears / roles:** Angel answers across the desk. Let him describe his approximately eight years in trucking in his own words once he confirms the wording.
 
-**Props / materials:** Draft storyboard pages labeled CONCEPT, notebook, phone/tripod, existing logo asset.
+**Props / materials:** Notebook, blank review cards and phone stand.
 
-**Low-budget setup:** Film in an ordinary quiet work area. Get desk-level hands footage and two angles of Angel in the same seat. The setup is a filming session, not a claimed product-development milestone.
+**Low-budget setup:** Film at eye level. Treat the lines as interview prompts and use Angel’s approved wording for his background and answers.
 
-**Opening hook:** Why build ProfitLane? To help dispatchers.
+**Opening hook:** What should a new dispatcher ask first?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Helper:** Why build ProfitLane?
+> **Angel:** What should a new dispatcher ask first?
 
-> **Angel:** To help dispatchers.
+**SHOW / ACTION:** Angel sets a blank checklist between himself and the viewer.
 
-**SHOW / ACTION:** Helper places two storyboard pages in front of Angel as the camera is already rolling.
+**CAMERA / ANGLE:** Unhurried eye-level shot.
 
-**CAMERA / ANGLE:** Candid-feeling desk two-shot; staged for filming, not secret footage.
+**TRANSITION / GRAPHICS:** Open on the question.
 
-**TRANSITION / GRAPHICS:** Start mid-action rather than with a logo animation.
+**ON-SCREEN TEXT:** Ask Angel
 
-**ON-SCREEN TEXT:** Behind the idea • Angel
-
-**SOUND / DELIVERY:** Clean live voices and a light page sound.
+**SOUND / DELIVERY:** Record clean desk audio.
 
 ### 00:03–00:15
 
 **SAY**
 
-> **Helper:** What do you want people to understand first?
+> **Angel:** Before getting into the rate, I’d ask where and when the truck is ready. That tells you how much time and driving you have before pickup.
 
-> **Angel:** Dispatchers are the focus. I want this platform to be for dispatching, with their judgment still in the picture.
+**SHOW / ACTION:** Write empty location and ready time.
 
-**SHOW / ACTION:** Angel moves the DISPATCHERS page to the center; the helper stays partly off camera.
+**CAMERA / ANGLE:** Overhead insert with the desk still visible.
 
-**CAMERA / ANGLE:** Eye-level close-up with a brief hands insert.
+**TRANSITION / GRAPHICS:** Cut as the pen hits the page.
 
-**TRANSITION / GRAPHICS:** Cut on Angel’s hand movement to keep the explanation active.
+**ON-SCREEN TEXT:** Where and when is the truck ready?
 
-**ON-SCREEN TEXT:** Independent dispatchers first
-
-**SOUND / DELIVERY:** Keep a natural pause between question and answer.
+**SOUND / DELIVERY:** Leave space after the first question.
 
 ### 00:15–00:28
 
 **SAY**
 
-> **Angel:** Independent operators who want to start their own dispatching are welcome too. I want to explain the product in a way that makes sense to someone at the desk.
+> **Angel:** Then I’d confirm the freight fits the equipment and check the appointment with the driver. If something’s missing, I’d turn that into my next question for the broker.
 
-**SHOW / ACTION:** He turns a page from audience to a simple draft explanation; no real product UI is visible.
+**SHOW / ACTION:** Angel adds equipment and pickup window to the page.
 
-**CAMERA / ANGLE:** Three-quarter desk angle, then over-shoulder on the draft.
+**CAMERA / ANGLE:** Cut from Angel to the card.
 
-**TRANSITION / GRAPHICS:** Use a page-turn match cut; show only the key phrase, not paragraphs.
+**TRANSITION / GRAPHICS:** Reveal one field at a time.
 
-**ON-SCREEN TEXT:** Also for operators starting their own dispatching
+**ON-SCREEN TEXT:** Equipment fit • Appointment
 
-**SOUND / DELIVERY:** Quiet room tone; avoid corporate promo music.
+**SOUND / DELIVERY:** Keep it at conversation pace.
 
 ### 00:28–00:41
 
 **SAY**
 
-> **Helper:** What is the reason behind the recommendation score?
+> **Angel:** That’s the kind of support I want ProfitLane to provide. A newer dispatcher should have the relevant details in front of them when it’s time to review an offer.
 
-> **Angel:** I want it to give newer dispatchers a little help reviewing a load before booking. It is a recommendation concept, not a guaranteed result.
+**SHOW / ACTION:** Angel brings the questions together on one page.
 
-**SHOW / ACTION:** Angel points to a paper list headed REVIEW FIRST; the score number is deliberately absent.
+**CAMERA / ANGLE:** Eye-level medium close-up.
 
-**CAMERA / ANGLE:** Hands close-up, then Angel’s answer in medium shot.
+**TRANSITION / GRAPHICS:** Keep the hands and page in frame.
 
-**TRANSITION / GRAPHICS:** Reveal one review-question tab as he says before booking.
+**ON-SCREEN TEXT:** What do you need to review?
 
-**ON-SCREEN TEXT:** Proposed recommendation • Human review
-
-**SOUND / DELIVERY:** No success sting or claim that a bad load was prevented.
+**SOUND / DELIVERY:** Use Angel’s natural wording.
 
 ### 00:41–00:54
 
 **SAY**
 
-> **Helper:** And what should stay with the person?
+> **Angel:** One idea I’m exploring is a recommendation score. It’s in development. The dispatcher still has to weigh the schedule, the costs and what they know about the truck.
 
-> **Angel:** The questions, the context and the final decision. The ideas are still in development. We need to be clear about what is proposed and what works.
+**SHOW / ACTION:** Place a small concept tab alongside the notebook.
 
-**SHOW / ACTION:** He places a YOUR DECISION tab at the end of the storyboard and looks at the viewer.
+**CAMERA / ANGLE:** Three-quarter desk angle.
 
-**CAMERA / ANGLE:** Eye-level close-up; use a gentle crop change for emphasis.
+**TRANSITION / GRAPHICS:** Keep the concept label visible for the whole explanation.
 
-**TRANSITION / GRAPHICS:** Hold the decision tab next to his answer; do not simulate a software confirmation.
+**ON-SCREEN TEXT:** Proposed recommendation • In development
 
-**ON-SCREEN TEXT:** AI assists. The dispatcher decides.
-
-**SOUND / DELIVERY:** Leave the final decision phrase unhurried.
+**SOUND / DELIVERY:** Pause before the last sentence.
 
 ### 00:54–01:05
 
 **SAY**
 
-> **Angel:** I am more comfortable with a client-to-client conversation. So ask me a practical question. That is how I would like to talk about ProfitLane here.
+> **Angel:** My focus is independent dispatchers. If you’re an operator starting to handle your own dispatching, I want these conversations to speak to you too.
 
-**SHOW / ACTION:** Angel slides the helper’s notebook back with a blank question line.
+**SHOW / ACTION:** Angel turns the page toward the viewer.
 
-**CAMERA / ANGLE:** Slightly wider two-shot showing a real conversation setup.
+**CAMERA / ANGLE:** Return to eye level.
 
-**TRANSITION / GRAPHICS:** Return to the opening composition for continuity.
+**TRANSITION / GRAPHICS:** Hold on Angel as he finishes.
 
-**ON-SCREEN TEXT:** Ask Angel a practical question
+**ON-SCREEN TEXT:** Independent dispatchers first
 
-**SOUND / DELIVERY:** Let the helper react naturally without inventing an unscripted testimonial.
+**SOUND / DELIVERY:** Use a conversational delivery.
 
 ### 01:05–01:15
 
 **SAY**
 
-> **Angel:** What would you want to know before exploring it? Leave a question, and we can use it to shape a clear explanation.
+> **Angel:** What would you ask if you were reviewing your first load? Leave the question and I’ll use it to guide what we talk through next.
 
-**SHOW / ACTION:** Finish with Angel and the notebook; show the approved handle unobtrusively.
+**SHOW / ACTION:** Leave an empty question line in the notebook.
 
-**CAMERA / ANGLE:** Medium close-up; no posed “founder hero” shot required.
+**CAMERA / ANGLE:** Opening desk angle.
 
-**TRANSITION / GRAPHICS:** Hold two seconds, then cut to the next storyboard page as a loop.
+**TRANSITION / GRAPHICS:** Hold the page before looping.
 
-**ON-SCREEN TEXT:** @profitlane.dispatch
+**ON-SCREEN TEXT:** What would you ask Angel?
 
-**SOUND / DELIVERY:** End with room tone rather than an advertising tagline read.
+**SOUND / DELIVERY:** End on the open question.
 
-**Caption:** A conversation with Angel about the purpose behind ProfitLane. Proposed assistance, with the dispatcher in control.
+**Caption:** Angel talks through what he wants newer dispatchers to have in front of them when they review a load.
 
 **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
 
-**Natural CTA / production condition:** Ask Angel one question you would want answered before exploring the product.
+**Natural CTA / production condition:** What would you ask Angel if you were booking your first load?
 
 ---
 
@@ -607,7 +585,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Draft slot:** Day 10 · 2026-11-18
 
-**Target length:** About 77 seconds · 158 spoken words plus visual holds
+**Target length:** About 77 seconds · 154 spoken words plus visual holds
 
 **Creative concept:** A toy truck crosses a paper route while fuel counters fill a cup.
 
@@ -617,7 +595,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Props / materials:** Toy truck or folded paper truck, 600-mile route strip, ten paper tokens marked 10 gallons each, empty clear cup, calculator, $4-per-gallon card.
 
-**Low-budget setup:** Film overhead for movement and a side close-up for the cup. Tokens are symbols; use no liquids, fuel, driving footage or real route claim.
+**Low-budget setup:** Film overhead for movement and a side close-up for the cup. Tokens are symbols; use no liquids, fuel, driving footage or real route claim. Keep the illustrative label visible whenever calculation figures appear.
 
 **Opening hook:** How many gallons is this?
 
@@ -633,7 +611,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **TRANSITION / GRAPHICS:** Use the truck moving into frame as the transition.
 
-**ON-SCREEN TEXT:** Fictional fuel lab
+**ON-SCREEN TEXT:** Illustrative fuel calculation
 
 **SOUND / DELIVERY:** A light slide sound; no real engine audio needed.
 
@@ -641,7 +619,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** This is a tabletop trip, not a real route. We are using six hundred total miles and an assumed six miles per gallon. Keep those units visible.
+> **Host:** For this illustrative calculation, start with six hundred total miles and assume six miles per gallon. Keep those units visible.
 
 **SHOW / ACTION:** Move the truck over a paper 100-empty plus 500-loaded route; reveal the 6 MPG card.
 
@@ -689,7 +667,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. That is a hypothetical change, not a live fuel-price update.
+> **Host:** What if the assumed price becomes five dollars? Same gallons, different estimate: five hundred dollars. Use a route-relevant price estimate when you do this for your own truck.
 
 **SHOW / ACTION:** Flip the price card to $5 and replace $400 with $500; keep assumed/example labeling visible.
 
@@ -697,7 +675,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **TRANSITION / GRAPHICS:** Use a clean flip transition; never style this as a live market ticker.
 
-**ON-SCREEN TEXT:** Hypothetical: 100 × $5 = $500
+**ON-SCREEN TEXT:** Illustrative: 100 gal × $5/gal = $500
 
 **SOUND / DELIVERY:** One paper-flip sound and a brief hold.
 
@@ -733,149 +711,149 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SOUND / DELIVERY:** Paper slide closes the loop.
 
-**Caption:** Ten tokens, 100 hypothetical gallons. A fuel estimate is easier to check when the units stay visible.
+**Caption:** Illustrative fuel inputs. Keep miles, MPG and price per gallon visible as you work.
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Save the method; which assumption would you check first?
+**Natural CTA / production condition:** Save the formula and check the assumptions against your truck and route.
 
 ---
 
-## 6. A score is a starting point
+## 6. What would go into a load score?
 
 **Draft slot:** Day 12 · 2026-11-20
 
-**Target length:** About 90 seconds · 168 spoken words plus visual holds
+**Target length:** About 90 seconds · 155 spoken words plus visual holds
 
-**Creative concept:** An arbitrary score is tempting; Angel lifts the paper to reveal unknown inputs.
+**Creative concept:** Angel lays out the inputs he’d want someone to see alongside a recommendation.
 
-**Purpose:** Engage viewers in questioning a proposed recommendation rather than obeying it.
+**Purpose:** Gather feedback on the proposed score without staging a result or decision.
 
-**Who appears / roles:** Angel speaks directly to viewers; helper reveals the fictional load and covers/uncover inputs.
+**Who appears / roles:** Angel speaks to viewers and moves the input cards.
 
-**Props / materials:** Paper 76/100 flap labeled ARBITRARY, fictional $1,200 / 500 loaded / 100 deadhead sheet, separate question cards for weight, diesel assumption, pallet count and schedule.
+**Props / materials:** Five input cards and a blank space marked PROPOSED 1–100 SCALE.
 
-**Low-budget setup:** Overhead hook followed by Angel’s eye-level reaction. Keep CONCEPT / IN DEVELOPMENT and arbitrary-score label legible at every point the score appears.
+**Low-budget setup:** Keep IN DEVELOPMENT on screen throughout. Show the range without a sample score, progress bar or software screen.
 
-**Opening hook:** Seventy-six. Would you take it?
+**Opening hook:** What would you want a load score to consider?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Angel:** Seventy-six. Would you take it?
+> **Angel:** What would you want a load score to consider?
 
-**SHOW / ACTION:** Angel holds a paper score flap above a mostly hidden fictional load sheet.
+**SHOW / ACTION:** Angel fans the proposed input cards onto the desk.
 
-**CAMERA / ANGLE:** Close overhead hook; cut to Angel looking directly at the viewer.
+**CAMERA / ANGLE:** Eye-level opening followed by overhead.
 
-**TRANSITION / GRAPHICS:** Snap focus from the number to Angel’s question; no digital score-generation effect.
+**TRANSITION / GRAPHICS:** Cut on the card fan.
 
-**ON-SCREEN TEXT:** 76/100 • ARBITRARY • CONCEPT
+**ON-SCREEN TEXT:** Proposed 1–100 score • In development
 
-**SOUND / DELIVERY:** A paper tap, then a short pause.
+**SOUND / DELIVERY:** Open on the question.
 
 ### 00:03–00:17
 
 **SAY**
 
-> **Angel:** Before you answer, this number is made up. It is not a calculated recommendation. The fictional sheet shows twelve hundred dollars, five hundred loaded miles and one hundred deadhead miles.
+> **Angel:** I want the recommendation to give newer dispatchers a starting point for reviewing a load. Here are the details I’m proposing it consider.
 
-**SHOW / ACTION:** Helper lifts only the payment and mileage tabs; keep the arbitrary-score label visible.
+**SHOW / ACTION:** Angle the row of cards toward camera.
 
-**CAMERA / ANGLE:** Over-shoulder on the sheet with Angel’s hand guiding the reveal.
+**CAMERA / ANGLE:** Three-quarter desk close-up.
 
-**TRANSITION / GRAPHICS:** Reveal each input as it is named; keep weight, diesel and pallets hidden as question marks.
+**TRANSITION / GRAPHICS:** Use a physical card reveal.
 
-**ON-SCREEN TEXT:** Fictional inputs • No score calculated
+**ON-SCREEN TEXT:** Proposed recommendation
 
-**SOUND / DELIVERY:** Dialogue foreground; no timer until after the explanation.
+**SOUND / DELIVERY:** Pause before flipping the first card.
 
 ### 00:17–00:31
 
 **SAY**
 
-> **Angel:** What do you still need? Pick one question before I lift the page. Weight? Fuel assumptions? Pallet count? What does the schedule look like?
+> **Angel:** I’d put the pay in view and ask how far the truck has to go empty before it can pick up. That drive takes fuel and time too.
 
-**SHOW / ACTION:** He points to the question tabs, then waits while a small 3–2–1 countdown appears.
+**SHOW / ACTION:** Turn over payment and deadhead.
 
-**CAMERA / ANGLE:** Eye-level invitation, then overhead countdown; give viewers two silent seconds.
+**CAMERA / ANGLE:** Overhead close-up.
 
-**TRANSITION / GRAPHICS:** Countdown leads to a page lift, not a yes/no acceptance result.
+**TRANSITION / GRAPHICS:** Underline each as it’s mentioned.
 
-**ON-SCREEN TEXT:** What information is missing?
+**ON-SCREEN TEXT:** Load payment • Pre-pickup deadhead
 
-**SOUND / DELIVERY:** Three soft ticks only during the pause.
+**SOUND / DELIVERY:** Keep both captions readable.
 
 ### 00:31–00:47
 
 **SAY**
 
-> **Angel:** That is the point of asking. My proposed one-to-one-hundred score is a recommendation tool, especially for newer dispatchers. The inputs include weight relative to distance and deadhead before the trip.
+> **Angel:** I’d also look at diesel prices where the truck will fuel, the number of pallets and the weight in relation to the distance.
 
-**SHOW / ACTION:** Lift the entire score flap away. Under it is a plain proposed-input list, not a software screen.
+**SHOW / ACTION:** Turn over the remaining three cards.
 
-**CAMERA / ANGLE:** Overhead reveal, then a close-up of Angel explaining.
+**CAMERA / ANGLE:** Wider overhead.
 
-**TRANSITION / GRAPHICS:** The number disappears for the rest of the explanation; underline the two factors as spoken.
+**TRANSITION / GRAPHICS:** Reveal the cards in sequence.
 
-**ON-SCREEN TEXT:** Proposed recommendation • In development
+**ON-SCREEN TEXT:** Area diesel prices • Pallets • Weight and distance
 
-**SOUND / DELIVERY:** Let the page lift be the sound transition.
+**SOUND / DELIVERY:** Leave a short hold after the last card.
 
 ### 00:47–01:02
 
 **SAY**
 
-> **Angel:** Diesel prices in relevant areas, pallet count and load payment are also part of the concept. I emphasize the payment. No numerical weighting formula is established here.
+> **Angel:** Which of those would you want to see first? Think about what you’d need to ask if the offer leaves that detail blank.
 
-**SHOW / ACTION:** Add three physical tabs to the list; emphasize payment using an amber underline, not a percentage.
+**SHOW / ACTION:** Move one blank question card into the center.
 
-**CAMERA / ANGLE:** Tight insert on the added tabs; return to a steady face shot.
+**CAMERA / ANGLE:** Eye-level question and overhead hold.
 
-**TRANSITION / GRAPHICS:** One-at-a-time reveal avoids a dense list; keep the concept label present.
+**TRANSITION / GRAPHICS:** Give viewers two seconds to choose.
 
-**ON-SCREEN TEXT:** Area diesel prices • Pallets • Payment
+**ON-SCREEN TEXT:** What would you check first?
 
-**SOUND / DELIVERY:** Quiet paper movement under the dialogue.
+**SOUND / DELIVERY:** Leave the pause quiet.
 
 ### 01:02–01:17
 
 **SAY**
 
-> **Angel:** The scoring method has not been validated. There is no acceptance threshold or profitability guarantee. You still need assumptions, costs, timing and your own judgment before deciding.
+> **Angel:** The scoring method has not been validated. I want the dispatcher to be able to review the details and make the call with the information they have.
 
-**SHOW / ACTION:** Place the arbitrary score off to the side; show a pencil circling the unanswered schedule field.
+**SHOW / ACTION:** Place the question card beside the proposed range.
 
-**CAMERA / ANGLE:** Desk-level close-up of the pencil, then Angel’s reaction.
+**CAMERA / ANGLE:** Desk-level close-up.
 
-**TRANSITION / GRAPHICS:** Hold on the unanswered field, not an acceptance button.
+**TRANSITION / GRAPHICS:** Keep all visuals on paper.
 
-**ON-SCREEN TEXT:** Unvalidated • Human review required
+**ON-SCREEN TEXT:** In development • Dispatcher decides
 
-**SOUND / DELIVERY:** No success sound; pause after judgment.
+**SOUND / DELIVERY:** Use a straightforward delivery.
 
 ### 01:17–01:30
 
 **SAY**
 
-> **Angel:** So would you accept, decline, or ask for more information? Tell me the first missing input you would want. The question behind your answer matters.
+> **Angel:** Tell me the input you’d want next to a recommendation. I’d like to know what would make it useful at your desk.
 
-**SHOW / ACTION:** Angel turns the sheet toward the viewer; only questions are visible, with no suggested winning answer.
+**SHOW / ACTION:** Hold the cards in a row for the comments prompt.
 
-**CAMERA / ANGLE:** Medium close-up with the sheet in foreground.
+**CAMERA / ANGLE:** Return to the opening angle.
 
-**TRANSITION / GRAPHICS:** Hold the comment prompt for two seconds and loop to the opening score flap.
+**TRANSITION / GRAPHICS:** End on the cards for a loop.
 
-**ON-SCREEN TEXT:** Accept / decline / need more information?
+**ON-SCREEN TEXT:** Which input would you want to see?
 
-**SOUND / DELIVERY:** End on a natural question, without a product sales pitch.
+**SOUND / DELIVERY:** Leave a short hold after Angel’s question.
 
-**Caption:** Would you take it—or ask for the missing details? 76 is an arbitrary illustration, not a computed or validated recommendation.
+**Caption:** In development. Angel shares the inputs he wants the proposed recommendation score to consider.
 
 **Hashtags:** #ProfitLane #DispatchTools #AIassistant #TruckDispatch
 
-**Natural CTA / production condition:** Tell Angel which missing input you would ask for first.
+**Natural CTA / production condition:** Which input would you want to see next to the score?
 
 ---
 
@@ -883,157 +861,145 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Draft slot:** Day 15 · 2026-11-23
 
-**Target length:** About 82 seconds · 160 spoken words plus visual holds
+**Target length:** About 82 seconds · 153 spoken words plus visual holds
 
-**Creative concept:** A fast “need an answer” call meets a calm three-question pause.
+**Creative concept:** A host gives viewers words they can use on the next broker call.
 
-**Purpose:** Show communication and clarification without fabricating a winning negotiated rate.
+**Purpose:** Show how to clarify a load and make a grounded counteroffer.
 
-**Who appears / roles:** Two helpers play Dispatcher and Broker. One helper can film both roles. Angel does not appear.
+**Who appears / roles:** One host teaches the talk track directly to the viewer.
 
-**Props / materials:** Headset or phone, blank appointment card, three checkboxes, fictional offer sheet, notebook.
+**Props / materials:** Blank notebook and three tabs for timing, freight and extra charges.
 
-**Low-budget setup:** Use opposing eyelines, different desk positions and persistent role labels. Never use a real broker name or a real rate confirmation.
+**Low-budget setup:** Shoot a desk-height master and overhead inserts. Keep the rate field blank.
 
-**Opening hook:** Need an answer. Three questions first.
+**Opening hook:** Before you counter, ask this.
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Broker:** Need an answer.
+> **Host:** Before you counter, ask this.
 
-> **Dispatcher:** Three questions first.
+**SHOW / ACTION:** Open a notebook to three blank tabs.
 
-**SHOW / ACTION:** Dispatcher pauses over a blank counteroffer box rather than immediately writing a number.
+**CAMERA / ANGLE:** Tight notebook insert then eye level.
 
-**CAMERA / ANGLE:** Phone close-up; cut between opposing eyelines.
+**TRANSITION / GRAPHICS:** Cut on the notebook opening.
 
-**TRANSITION / GRAPHICS:** Fast two-cut opening with persistent Broker / Dispatcher labels.
+**ON-SCREEN TEXT:** Before you counter
 
-**ON-SCREEN TEXT:** Fictional role-play
-
-**SOUND / DELIVERY:** One soft phone buzz; no actual call recording.
+**SOUND / DELIVERY:** One paper tap.
 
 ### 00:03–00:16
 
 **SAY**
 
-> **Broker:** Can you take this offer?
+> **Host:** First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there.
 
-> **Dispatcher:** I am reviewing it. Can you confirm pickup and delivery dates, appointment times and time zones before we discuss the rate?
+**SHOW / ACTION:** Flip the timing tab and underline time zone.
 
-**SHOW / ACTION:** Dispatcher lays down question card one beside a hypothetical $1,200 offer and leaves the appointment field blank.
+**CAMERA / ANGLE:** Overhead insert.
 
-**CAMERA / ANGLE:** Broker medium shot, Dispatcher over-shoulder, then the appointment insert.
+**TRANSITION / GRAPHICS:** Keep the question on screen long enough to save.
 
-**TRANSITION / GRAPHICS:** Cut to the blank field exactly when confirm is spoken.
+**ON-SCREEN TEXT:** Confirm both appointment windows
 
-**ON-SCREEN TEXT:** Fictional $1,200 offer • Confirm appointments
-
-**SOUND / DELIVERY:** Keep both voices clear and distinguishable.
+**SOUND / DELIVERY:** Give the quote its own breath.
 
 ### 00:16–00:29
 
 **SAY**
 
-> **Broker:** The timing needs confirmation.
+> **Host:** Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip.
 
-> **Dispatcher:** Okay. I will keep that open. What accessorial terms apply, and how would any additional service or waiting time be documented?
+**SHOW / ACTION:** Flip the freight tab.
 
-**SHOW / ACTION:** The first checkbox becomes a question mark, not a tick. Reveal question card two.
+**CAMERA / ANGLE:** Eye-level with a notebook cutaway.
 
-**CAMERA / ANGLE:** Tight insert on the question mark, then Dispatcher’s face.
+**TRANSITION / GRAPHICS:** Write the fields as they are named.
 
-**TRANSITION / GRAPHICS:** Slide transition follows the second card into frame.
+**ON-SCREEN TEXT:** Confirm freight and equipment
 
-**ON-SCREEN TEXT:** Unconfirmed stays unconfirmed
-
-**SOUND / DELIVERY:** Pencil sound under a brief pause; no agreement chime.
+**SOUND / DELIVERY:** Keep delivery direct.
 
 ### 00:29–00:43
 
 **SAY**
 
-> **Broker:** Those terms need checking too.
+> **Host:** For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need.
 
-> **Dispatcher:** Then I will not assume they are paid. Are there extra stops, handling requirements or other delivery details I should review?
+**SHOW / ACTION:** Flip the extra-charge tab.
 
-**SHOW / ACTION:** Dispatcher reveals card three and a schematic route with an extra stop covered by a flap.
+**CAMERA / ANGLE:** Close overhead.
 
-**CAMERA / ANGLE:** Overhead route insert, then a reverse phone angle.
+**TRANSITION / GRAPHICS:** Underline notice and proof.
 
-**TRANSITION / GRAPHICS:** Lift the extra-stop flap without assigning an invented stop charge.
+**ON-SCREEN TEXT:** Get the accessorial terms in writing
 
-**ON-SCREEN TEXT:** 2. Clarify terms • 3. Verify requirements
-
-**SOUND / DELIVERY:** Use room tone across the cut; avoid dramatic confrontation music.
+**SOUND / DELIVERY:** Hold the wording for a beat.
 
 ### 00:43–00:57
 
 **SAY**
 
-> **Dispatcher:** These are fictional replies, not a real broker agreement. Notice I have not written a counteroffer yet. There are still facts to confirm.
+> **Host:** Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”
 
-**SHOW / ACTION:** Dispatcher looks briefly to the viewer, then points at the still-empty counteroffer box.
+**SHOW / ACTION:** Point to the blank rate line and the two facts next to it.
 
-**CAMERA / ANGLE:** Medium shot breaks the role-play for a friendly explanation.
+**CAMERA / ANGLE:** Eye-level delivery.
 
-**TRANSITION / GRAPHICS:** Freeze the Broker side of the split-screen during the aside, labeled fictional.
+**TRANSITION / GRAPHICS:** Show the sentence in short caption chunks.
 
-**ON-SCREEN TEXT:** Facts first • No outcome claimed
+**ON-SCREEN TEXT:** Tie the counter to the trip
 
-**SOUND / DELIVERY:** Dialogue becomes a natural aside, not a lecture voice.
+**SOUND / DELIVERY:** Read it as a real question.
 
 ### 00:57–01:10
 
 **SAY**
 
-> **Dispatcher:** If the details check out, would you consider thirteen hundred for this fictional offer?
+> **Host:** Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation.
 
-> **Broker:** I would need to check.
+**SHOW / ACTION:** Underline carrier floor and written confirmation.
 
-> **Dispatcher:** Then it stays open. No rate or booking is agreed.
+**CAMERA / ANGLE:** Three-quarter desk angle.
 
-**SHOW / ACTION:** Reveal a paper $1,300 CONDITIONAL COUNTER card beside the hypothetical $1,200 offer. Leave the appointments/terms questions open; show no agreement or winning outcome.
+**TRANSITION / GRAPHICS:** Hold the two reminders side by side.
 
-**CAMERA / ANGLE:** Return to opposing phone close-ups, then a quick overhead insert of the two hypothetical amounts.
+**ON-SCREEN TEXT:** Know your floor • Confirm in writing
 
-**TRANSITION / GRAPHICS:** Reveal the counter card only when spoken. Keep FICTIONAL ROLE-PLAY visible; these amounts are arbitrary, not rate guidance.
-
-**ON-SCREEN TEXT:** Hypothetical counter • No agreed rate or booking
-
-**SOUND / DELIVERY:** Leave the reply unresolved; no victory music or success chime.
+**SOUND / DELIVERY:** Pause briefly between reminders.
 
 ### 01:10–01:22
 
 **SAY**
 
-> **Dispatcher:** What would you add before making a counteroffer? Save these questions or leave your own. Keep real customer and broker details out of the comments.
+> **Host:** Save these questions for the next call. What would you want the broker to confirm before you give a number?
 
-**SHOW / ACTION:** The actor places the phone down and looks to the viewer; cards remain available to screenshot.
+**SHOW / ACTION:** Hold the checklist for a screenshot.
 
-**CAMERA / ANGLE:** Eye-level closing shot, then two-second checklist hold.
+**CAMERA / ANGLE:** Return to the overhead opening shot.
 
-**TRANSITION / GRAPHICS:** Return to the blank rate box at the end to loop to the first frame.
+**TRANSITION / GRAPHICS:** Leave the full checklist in frame for two seconds.
 
-**ON-SCREEN TEXT:** What would you ask next?
+**ON-SCREEN TEXT:** What would you ask the broker?
 
-**SOUND / DELIVERY:** Phone-down sound closes the scene.
+**SOUND / DELIVERY:** End on room tone.
 
-**Caption:** Fictional call and hypothetical amounts, not market-rate advice. Three questions, then a conditional counter. What would you add?
+**Caption:** Start the counter with the miles and time you need the rate to cover.
 
 **Hashtags:** #ProfitLane #DispatchTips #TruckDispatch #LoadPlanning
 
-**Natural CTA / production condition:** Save the questions or comment with another detail you would clarify.
+**Natural CTA / production condition:** Save the questions or add one you use on broker calls.
 
 ---
 
-## 8. The same rate, different trip
+## 8. Same pay, different deadhead
 
 **Draft slot:** Day 17 · 2026-11-25
 
-**Target length:** About 81 seconds · 159 spoken words plus visual holds
+**Target length:** About 81 seconds · 150 spoken words plus visual holds
 
 **Creative concept:** Viewers choose between matching payment cards before deadhead and timing are revealed.
 
@@ -1043,7 +1009,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Props / materials:** A/B route lanes on paper, two $1,200 cards, 500 loaded-mile labels, removable 100/200 deadhead strips, unknown-schedule flap.
 
-**Low-budget setup:** Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too.
+**Low-budget setup:** Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too. Keep the illustrative label visible whenever calculation figures appear.
 
 **Opening hook:** A or B? Same payment.
 
@@ -1053,13 +1019,13 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 > **Host:** A or B? Same payment.
 
-**SHOW / ACTION:** Two $1,200 fictional payment cards enter from opposite sides.
+**SHOW / ACTION:** Two $1,200 illustrative payment cards enter from opposite sides.
 
 **CAMERA / ANGLE:** Overhead split-screen or two paper lanes in a single frame.
 
 **TRANSITION / GRAPHICS:** Cards meet in the center on a match cut.
 
-**ON-SCREEN TEXT:** Fictional load challenge • A / B
+**ON-SCREEN TEXT:** Illustrative comparison • A / B
 
 **SOUND / DELIVERY:** Two paper taps, one for each option.
 
@@ -1101,7 +1067,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 > **Host:** Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.
 
-**SHOW / ACTION:** Place calculator/result cards at the end of each route; retain units and fictional labels.
+**SHOW / ACTION:** Place calculator/result cards at the end of each route; retain units and illustrative labels.
 
 **CAMERA / ANGLE:** Alternate close-ups of the two calculations, then return to the full comparison.
 
@@ -1131,7 +1097,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** This example isolates deadhead. It is not a market benchmark or an acceptance rule. A dispatcher needs the rest of the information before making the call.
+> **Host:** Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.
 
 **SHOW / ACTION:** Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile.
 
@@ -1147,31 +1113,31 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Host:** Your final answer: A, B, or need more information? Comment with the reason. The question you ask next is more useful than guessing the winning card.
+> **Host:** Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.
 
-**SHOW / ACTION:** Leave all three answer options in a row beneath the routes, then close the deadhead flaps to reset.
+**SHOW / ACTION:** Hold both results beside the unanswered fields, then close the deadhead flaps to reset.
 
 **CAMERA / ANGLE:** Same symmetrical shot as the hook.
 
 **TRANSITION / GRAPHICS:** Hold for two seconds, then match cut to the two payment cards for a loop.
 
-**ON-SCREEN TEXT:** A / B / Need more information?
+**ON-SCREEN TEXT:** Which has higher revenue per mile? What else would you check?
 
 **SOUND / DELIVERY:** No advertising outro; finish on the question.
 
-**Caption:** A or B? Same fictional payment, different total miles—and still more questions before booking.
+**Caption:** Illustrative comparison. Same payment, different empty miles. What else would you check?
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Comment A, B, or need more information, and explain the question behind your choice.
+**Natural CTA / production condition:** Vote for the better revenue per total mile, then name the detail that could change your booking decision.
 
 ---
 
-## 9. Walk through the proposed assistant
+## 9. Two questions behind ProfitLane
 
 **Draft slot:** Day 19 · 2026-11-27
 
-**Target length:** About 90 seconds · 180 spoken words plus visual holds
+**Target length:** About 90 seconds · 185 spoken words plus visual holds
 
 **Creative concept:** Two separate paper folders unfold to explain two proposed ideas.
 
@@ -1183,13 +1149,13 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **Low-budget setup:** Top-down phone shot. Slide paper between frames to simulate a storyboard, not product behavior. Keep PAPER CONCEPT / IN DEVELOPMENT visible in every shot.
 
-**Opening hook:** Paper prototype. Two different ideas.
+**Opening hook:** Where would you want a second look?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Guide:** Paper prototype. Two different ideas.
+> **Guide:** Where would you want a second look?
 
 **SHOW / ACTION:** Two folders pop open by hand; the camera sees the table edges so the physical medium is obvious.
 
@@ -1269,7 +1235,7 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SAY**
 
-> **Guide:** Close the folders and the dispatcher still has the decision. These ideas are assistance concepts. The TikTok marketing tracker is separate; it is not the ProfitLane dispatch product.
+> **Guide:** One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck.
 
 **SHOW / ACTION:** A human-review card remains on the table after both folders close.
 
@@ -1297,156 +1263,148 @@ Keep **FICTIONAL ROLE-PLAY / HYPOTHETICAL INPUTS** labels throughout the applica
 
 **SOUND / DELIVERY:** End with paper movement, not a corporate ad sting.
 
-**Caption:** Paper, not a product screen: two proposed ProfitLane concepts and the questions still open.
+**Caption:** In development. Two ProfitLane concepts for the work that happens before a dispatcher makes the call.
 
 **Hashtags:** #ProfitLane #DispatchTools #AIassistant #TruckDispatch
 
-**Natural CTA / production condition:** Follow for confirmed product updates; real product-exploration and demo details will be shared only when approved and available.
+**Natural CTA / production condition:** Follow for development notes and tell us which idea you’d like Angel to explain next.
 
 ---
 
-## 10. The dispatcher stays in control
+## 10. What Angel confirms before saying yes
 
 **Draft slot:** Day 22 · 2026-11-30
 
-**Target length:** About 77 seconds · 167 spoken words plus visual holds
+**Target length:** About 77 seconds · 165 spoken words plus visual holds
 
-**Creative concept:** A helper starts a stopwatch; Angel pauses the rush and reveals unanswered questions.
+**Creative concept:** Angel turns a blank appointment field into the next question to ask.
 
-**Purpose:** Demonstrate judgment through a concrete decision moment rather than another brand introduction.
+**Purpose:** Show why dispatcher judgment matters when the offer leaves something open.
 
-**Who appears / roles:** Angel speaks directly to viewers; helper runs the timer and reads a fictional desk prompt. No broker role is depicted.
+**Who appears / roles:** Angel talks directly to the viewer in a relaxed desk setup.
 
-**Props / materials:** Phone stopwatch, paper PAUSE card, fictional load-review sheet, folded unknown-appointment and other-cost tabs, pencil.
+**Props / materials:** Blank checklist, appointment card, pen and proposed concept tab.
 
-**Low-budget setup:** Use a close overhead timer insert and an eye-level Angel response. Keep FICTIONAL DESK SCENARIO visible; the countdown is an editing device, not a real deadline.
+**Low-budget setup:** Use a desk-height master and overhead inserts. Keep the paperwork generic and unpriced.
 
-**Opening hook:** Quick answer? Pause the clock.
+**Opening hook:** What would make you pause before booking?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Helper:** Quick answer?
+> **Angel:** What would make you pause before booking?
 
-> **Angel:** Pause the clock.
+**SHOW / ACTION:** Angel circles an empty appointment field.
 
-**SHOW / ACTION:** Helper starts a phone stopwatch; Angel places a paper PAUSE card beside it.
+**CAMERA / ANGLE:** Tight pen insert then eye level.
 
-**CAMERA / ANGLE:** Close-up of the stopwatch, then Angel’s hand entering frame.
+**TRANSITION / GRAPHICS:** Start on the circle.
 
-**TRANSITION / GRAPHICS:** Freeze-frame the visible timer in editing; it represents no real booking deadline.
+**ON-SCREEN TEXT:** What still needs an answer?
 
-**ON-SCREEN TEXT:** Fictional desk scenario
-
-**SOUND / DELIVERY:** One tick, then a clean silence when paused.
+**SOUND / DELIVERY:** Use one pencil sound.
 
 ### 00:03–00:16
 
 **SAY**
 
-> **Helper:** The payment and miles look fine. So yes?
+> **Angel:** An unconfirmed time would do it for me. I’d ask the broker for the pickup and delivery windows and make sure I have the time zones right.
 
-> **Angel:** What do we know about the appointment? I would ask that before treating a quick summary as a decision.
+**SHOW / ACTION:** Write pickup and delivery on a blank card.
 
-**SHOW / ACTION:** Angel opens the fictional load sheet; an appointment tab shows NOT CONFIRMED.
+**CAMERA / ANGLE:** Overhead insert.
 
-**CAMERA / ANGLE:** Over-shoulder on the sheet, then Angel looks at the viewer.
+**TRANSITION / GRAPHICS:** Show both windows in the same frame.
 
-**TRANSITION / GRAPHICS:** Lift the appointment tab on the question, not before it.
+**ON-SCREEN TEXT:** Confirm the appointment windows
 
-**ON-SCREEN TEXT:** What is still unknown?
-
-**SOUND / DELIVERY:** Room tone resumes under the dialogue.
+**SOUND / DELIVERY:** Leave a beat for the two fields.
 
 ### 00:16–00:29
 
 **SAY**
 
-> **Helper:** That detail is still missing.
+> **Angel:** Then I’d check with the driver. When can the truck get there, and does the timing actually work for the rest of the trip?
 
-> **Angel:** Then it stays a question. What other costs or requirements need review? A neat-looking summary does not fill in missing information.
+**SHOW / ACTION:** Put the truck availability card beside the appointment card.
 
-**SHOW / ACTION:** He circles the blank appointment field and moves unpriced other-cost tabs into a question area.
+**CAMERA / ANGLE:** Desk-height close-up.
 
-**CAMERA / ANGLE:** Pencil close-up with a short reverse angle to show the helper listening.
+**TRANSITION / GRAPHICS:** Cut between the cards and Angel.
 
-**TRANSITION / GRAPHICS:** Cut on the circle; no computer-generated warning or implied working product alert.
+**ON-SCREEN TEXT:** Confirm with the driver
 
-**ON-SCREEN TEXT:** Unknown stays unknown
-
-**SOUND / DELIVERY:** Pencil scratch marks the visual change.
+**SOUND / DELIVERY:** Use a natural pause after the question.
 
 ### 00:29–00:42
 
 **SAY**
 
-> **Angel:** That is why I want the person involved. Your questions, relationships and context matter. I want ProfitLane to support dispatchers while the final judgment stays with them.
+> **Angel:** I’d also ask if there are extra stops or unloading requirements. If the details change the drive or the time at a stop, they change what I’m reviewing.
 
-**SHOW / ACTION:** Angel moves YOUR DECISION from beneath the summary to the top of the page and turns it toward the viewer.
+**SHOW / ACTION:** Slide a stops tab and an unloading tab into the checklist.
 
-**CAMERA / ANGLE:** Eye-level medium close-up, then a low insert on the card.
+**CAMERA / ANGLE:** Overhead.
 
-**TRANSITION / GRAPHICS:** Use a slow physical card slide instead of a static lecture overlay.
+**TRANSITION / GRAPHICS:** Reveal one tab as each is named.
 
-**ON-SCREEN TEXT:** Your judgment stays central
+**ON-SCREEN TEXT:** Extra stops • Unloading
 
-**SOUND / DELIVERY:** Keep a small pause after involved.
+**SOUND / DELIVERY:** Keep the delivery matter of fact.
 
 ### 00:42–00:55
 
 **SAY**
 
-> **Helper:** What would the tool do?
+> **Angel:** That’s what I want ProfitLane to support: give dispatchers help reviewing the details so they can ask the next question. The recommendation score is still a concept in development.
 
-> **Angel:** The score and AI system tracking are proposed assistance concepts. Their working behavior and results have not been demonstrated here. They are not a shortcut around your review.
+**SHOW / ACTION:** Place the concept tab at the edge of the checklist.
 
-**SHOW / ACTION:** Two small concept tabs remain off to the side while the real question area stays centered.
+**CAMERA / ANGLE:** Eye-level medium close-up.
 
-**CAMERA / ANGLE:** Three-quarter desk shot; keep the concepts visually secondary.
+**TRANSITION / GRAPHICS:** Keep the focus on Angel and the checklist.
 
-**TRANSITION / GRAPHICS:** No score number, company detection or auto-booking animation; retain the fictional-scenario label.
+**ON-SCREEN TEXT:** Proposed load score • In development
 
-**ON-SCREEN TEXT:** Proposed concepts • No verified product results
-
-**SOUND / DELIVERY:** Natural back-and-forth; avoid a sales-read change in tone.
+**SOUND / DELIVERY:** Continue at the same pace.
 
 ### 00:55–01:06
 
 **SAY**
 
-> **Angel:** I would rather have the missing answers than rush a yes. That is the point of pausing this fictional clock. You still make the call.
+> **Angel:** If I’m waiting on the appointment, I want to know who can confirm it and when I should follow up. Then I can make the decision with the driver’s schedule in mind.
 
-**SHOW / ACTION:** He places the pencil on the next question and leaves the stopwatch paused; no acceptance decision is shown.
+**SHOW / ACTION:** Write a follow-up line beside the appointment field.
 
-**CAMERA / ANGLE:** Close-up of the paused timer beside the unanswered sheet.
+**CAMERA / ANGLE:** Close insert on the notebook.
 
-**TRANSITION / GRAPHICS:** Hold the unmade decision for two seconds; do not reveal an invented winning outcome.
+**TRANSITION / GRAPHICS:** Hold the follow-up line quietly.
 
-**ON-SCREEN TEXT:** Ask first. Then decide.
+**ON-SCREEN TEXT:** Who can confirm it?
 
-**SOUND / DELIVERY:** Silence during the hold gives the pause meaning.
+**SOUND / DELIVERY:** Let the last phrase land.
 
 ### 01:06–01:17
 
 **SAY**
 
-> **Angel:** What would make you pause? Give me one question you would ask before deciding. Let us talk through the information, not just the number.
+> **Angel:** What detail would make you pause? Tell me one question you’d want answered before you commit the truck.
 
-**SHOW / ACTION:** Angel looks to the viewer; helper returns a finger toward the timer to set up the opening loop.
+**SHOW / ACTION:** Angel turns the checklist toward the viewer.
 
-**CAMERA / ANGLE:** Same eye-level angle as the first answer, with stopwatch in the foreground.
+**CAMERA / ANGLE:** Return to the opening desk angle.
 
-**TRANSITION / GRAPHICS:** End just before the finger touches start, then loop to the opening action.
+**TRANSITION / GRAPHICS:** End near the circled field for a loop.
 
 **ON-SCREEN TEXT:** What would make you pause?
 
-**SOUND / DELIVERY:** One soft tap only at the loop point; no repeated brand introduction.
+**SOUND / DELIVERY:** Finish on Angel’s question.
 
-**Caption:** Fictional desk challenge: quick answer, or better questions? Angel pauses the clock.
+**Caption:** Angel’s question for the dispatch desk. What still needs an answer before you commit the truck?
 
 **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
 
-**Natural CTA / production condition:** What information would make you pause before deciding?
+**Natural CTA / production condition:** What detail would make you pause?
 
 ---

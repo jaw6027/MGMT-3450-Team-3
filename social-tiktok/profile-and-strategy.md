@@ -15,9 +15,9 @@
 
 **Official tagline:** Made for dispatchers by dispatchers.
 
-**Profile link:** Use Angel's verified, approved ProfitLane landing page when one exists. No official domain, signup form or working product access is established by this package. Suggested landing-page structure: overview → development status → request an update or demo → privacy information. Use a TikTok campaign tag such as `utm_source=tiktok&utm_medium=organic_social&utm_campaign=launch30` on a real approved URL. Until then, omit the link rather than inventing one. Link availability depends on the account's current TikTok eligibility; verify in-app.
+**Profile link:** Leave blank for the test run. The website’s teaching calculator is an internal reference for the Day 17 comparison. Its signup form is a preview. Angel can decide whether to add a public destination when he publishes.
 
-**Profile CTA:** “Follow for practical load-review tips.” After a working destination is available: “See development updates or request a demo through our profile link.” Use “try ProfitLane” only after Angel confirms access is available, with honest instructions and any eligibility limits.
+**Profile CTA:** “Follow for practical load-review tips.” The public-facing captions are drafts for Angel’s later use.
 
 ## Why test TikTok?
 
@@ -73,18 +73,16 @@ Open with a specific question or decision, then teach one idea. Ask for a real w
 
 Share approved posts with the website and other social leads for consistency, without editing their folders. Collaborate with relevant trucking educators only after agreeing on factual claims and any required sponsorship disclosure. Use original or properly licensed audio suitable for the chosen TikTok account type. Never film while driving. Use blank checklists and generic props. Label sample math as illustrative on screen and in the caption. Keep customer, broker, rate confirmation, plate, phone and route-identifying details out of visuals.
 
-## From awareness to product exploration and a demo
+## Test-run review
 
-1. Teach a useful concept without requiring a signup.
-2. Explain the proposed workflow with an unmistakable “Concept mockup · in development” label that stays on screen.
-3. Invite questions about the inputs and limitations.
-4. Once an approved product page exists, invite viewers to explore the product's description, development status and available features. Use a real working link only; no approved URL has been supplied here.
-5. Once Angel has approved an actual demo and a functioning request route, use “Explore ProfitLane and request a demo through our profile link.” Until then, use “Follow @profitlane.dispatch for product updates.” Read the conditional CTA in the calendar as a production instruction, not an invitation to an unavailable service.
-6. Invite a trial only when access actually exists. Ask which step helped and where human judgment was needed. Never guarantee better rates, savings or profitability. Angel has not supplied a finalized business email, phone number or contact form; do not invent any.
+1. Rehearse the videos and review the captions with Angel. The publishing slots are a proposed cadence for when he posts independently.
+2. Label the website-style comparison **Illustrative calculator** and the proposed ProfitLane features **In development**. Use **load recommendation score** in TikTok copy, following Angel’s description.
+3. Use saves, questions and follows as draft CTAs. For the Day 15 counteroffer post, borrow the CRM’s discovery approach and ask which detail viewers have to call back to confirm. Build future replies from real audience questions or anonymized, approved feedback.
+4. Keep the profile link blank and save any notes about possible public URLs, signups or demos for Angel’s launch review.
 
 ## Angel's measurement routine
 
-Review weekly, using the same observation window (for example, seven days after each post). Enter cumulative TikTok counts with an “as of” date in notes; do not mix daily increments with lifetime totals. Compare a post's first seven days with other posts' first seven days rather than comparing a one-day post to a month-old one.
+Once Angel publishes, review weekly using the same observation window (for example, seven days after each post). Enter cumulative TikTok counts with an “as of” date in notes; do not mix daily increments with lifetime totals. Compare a post's first seven days with other posts' first seven days rather than comparing a one-day post to a month-old one.
 
 | Metric | What it helps answer | Where to record |
 | --- | --- | --- |
@@ -102,4 +100,4 @@ Set a baseline from the first month rather than inventing growth targets. Choose
 
 ## Pre-publication checklist
 
-Confirm founder wording, AI system tracking language, product/demo availability, arithmetic and labels; remove private information; check caption readability and audio rights; confirm any link works; obtain permission for recognizable people. Angel or the assigned student publishes manually after review. This package never connects to TikTok or publishes content.
+Confirm founder wording, AI system tracking language, arithmetic and labels. Check captions, audio rights and permission for recognizable people. Remove private information. Angel decides what to publish from the test-run package when he is ready.

@@ -2,7 +2,7 @@ Social media TikTok files for ProfitLane (TikTok Lead)
 
 # ProfitLane TikTok marketing package
 
-A college-project launch plan and working local content tracker for Angel. All sample performance is fictional. ProfitLane is in development; product videos describe proposed workflows, not verified capabilities. Nothing connects to TikTok or publishes content.
+An internal TikTok test run and working local content tracker for Angel. All sample performance is fictional. ProfitLane is in development; product videos describe proposed workflows, not verified capabilities. Nothing connects to TikTok or publishes content.
 
 ## What is here
 
@@ -25,7 +25,7 @@ The working handle is **@profitlane.dispatch**, selected by Angel; availability/
 
 AI system tracking is Angel's proposed concept for helping dispatchers identify logistics companies using AI in broker–dispatcher negotiation/communication so they can choose whom to work with. Its method, accuracy and availability are unverified. The proposed 1–100 recommendation score considers weight relative to distance, pre-trip deadhead, diesel prices in relevant areas, pallet count and load payment; it is not a validated profitability or booking decision. Both remain concepts in these materials. The functional TikTok tracker is not evidence of a working ProfitLane dispatching product.
 
-The current draft invites follows once the account is available. Product-exploration and demo-request CTAs are conditional on an approved real page, actual demo and functioning request route; no business email, URL or phone number is invented. The calendar retains 30 days and 13 publishing slots. The plan covers load review, truck fit, broker calls, deadhead, expenses, appointments and accessorials. Founder Q&As connect those decisions to ProfitLane’s purpose. Research entries are unchanged observations from before this alignment; read current product positioning in the playbook alongside the exact stakeholder record.
+Draft CTAs ask for follows, saves and comments for Angel’s eventual posts. Leave the profile link blank for the test run. The website calculator is a reference for the Day 17 illustration, and CRM discovery prompts inform the Day 15 audience question. The calendar retains 30 days and 13 publishing slots. The plan covers load review, truck fit, broker calls, deadhead, expenses, appointments and accessorials. Founder Q&As connect those decisions to ProfitLane’s purpose. Research entries are unchanged observations from before this alignment; read current product positioning in the playbook alongside the exact stakeholder record.
 
 **Existing browser data is preserved:** updated reference scripts/calendar and fresh sample data reflect the revised draft. Your already-saved post copy is not silently overwritten. Export a backup and edit the relevant saved posts manually. Resetting sample data replaces your entire local library and is optional. No account is registered and nothing is published by these changes.
 
@@ -80,11 +80,11 @@ python3 build-content.py
 
 This intentionally regenerates `content.js`, `content-calendar.md`, `content-calendar.csv` and `video-scripts.md`. Check those files for other students' edits first; do not run the generator blindly over their work. Existing browser data stays untouched: importing a backup or explicitly resetting starts a changed reference set. The generator does not alter strategy, branding, application code or other folders.
 
-## Launch with Angel
+## Review the test run with Angel
 
-Confirm account name availability and founder wording; obtain permission for any personal story. Review the package together. Replace/delete the three fictional Published samples before measuring a real account. Update dates to the actual launch, rehearse scripts, check arithmetic and illustrative labels, then mark reviewed videos Ready. Use original/approved audio, check captions and never film while driving. Product concepts must keep the in-development/unvalidated labels. No guaranteed rate improvements, earnings, validated scores or customer results are claimed here.
+Review the draft topics, hooks, captions and timing with Angel. Rehearse the scripts and check the arithmetic, overlay labels and readability. Use original or approved audio and film while parked or at a desk. Angel chooses which drafts to publish when the project moves beyond the test run.
 
-Use the existing default square logo for the profile; see the playbook for safe cropping. Add a profile link only to Angel's approved real destination and only when eligible. Until usable access exists, invite follows and questions rather than claiming a trial is available. Publish manually after Angel's review. Enter actual metrics consistently, compare equal windows each week, and choose the next topic from useful questions and measured interest.
+Leave the TikTok profile link blank and keep the draft CTAs focused on saves, comments and follows. Replace the three fictional Published samples with measured post results only after Angel starts publishing.
 
 ## Testing
 

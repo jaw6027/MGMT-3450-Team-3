@@ -190,10 +190,10 @@ window.PROFITLANE_CONTENT = {
       "category": "Industry tips",
       "hook": "Before you counter, ask this.",
       "format": "Direct-to-camera talk track with margin notes",
-      "message": "Give broker-call wording for confirming appointment windows, freight requirements and written accessorial terms. Show how to tie a counter to route or timing constraints and the carrier’s approved floor.",
+      "message": "Give broker-call wording for confirming appointment windows, freight requirements and written accessorial terms. Tie the counter to the trip and the carrier’s approved floor. Use the CRM’s discovery approach to ask what dispatchers have to confirm in a follow-up call.",
       "caption": "Start the counter with the miles and time you need the rate to cover.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Save the questions or add one you use on broker calls."
+      "cta": "Save this checklist. What detail do you usually have to call back to confirm before you can counter?"
     },
     {
       "day": 16,
@@ -214,12 +214,12 @@ window.PROFITLANE_CONTENT = {
       "activity": "Publish",
       "title": "Same pay, different deadhead",
       "category": "Education",
-      "hook": "A or B? Same payment.",
-      "format": "Split-screen route reveal with a viewer vote",
-      "message": "Use two labeled illustrative calculations to isolate deadhead. Then reveal what’s still needed to decide, including trip costs, appointment feasibility and where the truck will end up.",
-      "caption": "Illustrative comparison. Same payment, different empty miles. What else would you check?",
+      "hook": "What do 100 extra empty miles cost?",
+      "format": "Side-by-side illustrative calculator with a guess-and-reveal",
+      "message": "Adapt the website’s teaching calculator. Keep payment, loaded miles, assumed MPG and diesel price fixed. Change only deadhead from 100 to 200 miles and reveal the estimated fuel cost and revenue per total mile after fuel. Use a paper worksheet or cropped calculator footage with the illustrative label visible and the sample score out of frame.",
+      "caption": "Illustrative calculator. Same pay, extra deadhead. What would you check after fuel?",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Vote for the better revenue per total mile, then name the detail that could change your booking decision."
+      "cta": "Save the comparison and tell us which expense you’d add next."
     },
     {
       "day": 18,
@@ -375,7 +375,7 @@ window.PROFITLANE_CONTENT = {
       "message": "Have Angel connect his two proposed concepts to the work they’re meant to support: evaluating offers and navigating broker communication. Ask where dispatchers want help first.",
       "caption": "ProfitLane is in development. Angel wants to hear which part of the dispatch day needs the most support.",
       "hashtags": "#ProfitLane #TruckDispatch #SmallBusiness #DispatchTools",
-      "cta": "Follow @profitlane.dispatch for confirmed updates and tell us what you’d want to explore in a future demo."
+      "cta": "Which should Angel explain next: checking an offer or getting a clear answer from a broker?"
     },
     {
       "day": 30,
@@ -1229,10 +1229,10 @@ window.PROFITLANE_CONTENT = {
       "format": "Direct-to-camera talk track with margin notes",
       "length": "About 82 seconds",
       "duration": 82,
-      "word_count": 153,
-      "script": "Host: Before you counter, ask this.\n\nHost: First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there.\n\nHost: Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip.\n\nHost: For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need.\n\nHost: Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”\n\nHost: Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation.\n\nHost: Save these questions for the next call. What would you want the broker to confirm before you give a number?",
+      "word_count": 151,
+      "script": "Host: Before you counter, ask this.\n\nHost: First ask, “What are the pickup and delivery windows, and what time zone are they in?” Check those windows against when your driver can actually be there.\n\nHost: Next ask, “What’s the weight, pallet count and equipment requirement?” Follow up about stops or handling instructions that could change the trip.\n\nHost: For extra charges, ask, “Can you send the detention and unloading terms in writing?” Find out when to give notice and what proof they’ll need.\n\nHost: Now explain what you’re pricing. Try, “With the miles to pickup and that delivery window, I’d need room in the rate. Is there flexibility?”\n\nHost: Give a specific counter only once you know what the carrier has authorized and what the trip needs to cover. Ask for the agreed details in the written rate confirmation.\n\nHost: Save this checklist. What detail do you usually have to call back to confirm before you can counter?",
       "scenes": "0–3s: Open a notebook to three blank tabs. Camera: Tight notebook insert then eye level. Edit: Cut on the notebook opening.\n3–16s: Flip the timing tab and underline time zone. Camera: Overhead insert. Edit: Keep the question on screen long enough to save.\n16–29s: Flip the freight tab. Camera: Eye-level with a notebook cutaway. Edit: Write the fields as they are named.\n29–43s: Flip the extra-charge tab. Camera: Close overhead. Edit: Underline notice and proof.\n43–57s: Point to the blank rate line and the two facts next to it. Camera: Eye-level delivery. Edit: Show the sentence in short caption chunks.\n57–70s: Underline carrier floor and written confirmation. Camera: Three-quarter desk angle. Edit: Hold the two reminders side by side.\n70–82s: Hold the checklist for a screenshot. Camera: Return to the overhead opening shot. Edit: Leave the full checklist in frame for two seconds.",
-      "text": "0–3s: Before you counter\n3–16s: Confirm both appointment windows\n16–29s: Confirm freight and equipment\n29–43s: Get the accessorial terms in writing\n43–57s: Tie the counter to the trip\n57–70s: Know your floor • Confirm in writing\n70–82s: What would you ask the broker?",
+      "text": "0–3s: Before you counter\n3–16s: Confirm both appointment windows\n16–29s: Confirm freight and equipment\n29–43s: Get the accessorial terms in writing\n43–57s: Tie the counter to the trip\n57–70s: Know your floor • Confirm in writing\n70–82s: What detail makes you call back?",
       "beats": [
         {
           "start": 0,
@@ -1336,12 +1336,12 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Save these questions for the next call. What would you want the broker to confirm before you give a number?"
+              "line": "Save this checklist. What detail do you usually have to call back to confirm before you can counter?"
             }
           ],
-          "spoken": "Host: Save these questions for the next call. What would you want the broker to confirm before you give a number?",
+          "spoken": "Host: Save this checklist. What detail do you usually have to call back to confirm before you can counter?",
           "visual": "Hold the checklist for a screenshot.",
-          "text": "What would you ask the broker?",
+          "text": "What detail makes you call back?",
           "camera": "Return to the overhead opening shot.",
           "edit": "Leave the full checklist in frame for two seconds.",
           "audio": "End on room tone."
@@ -1349,27 +1349,27 @@ window.PROFITLANE_CONTENT = {
       ],
       "caption": "Start the counter with the miles and time you need the rate to cover.",
       "hashtags": "#ProfitLane #DispatchTips #TruckDispatch #LoadPlanning",
-      "cta": "Save the questions or add one you use on broker calls."
+      "cta": "Save this checklist. What detail do you usually have to call back to confirm before you can counter?"
     },
     {
       "number": 8,
       "day": 17,
       "date": "2026-11-25",
       "title": "Same pay, different deadhead",
-      "hook": "A or B? Same payment.",
-      "speaker": "Helper host/voiceover with hands moving two paper trucks; no Angel appearance.",
-      "cast": "Helper host/voiceover with hands moving two paper trucks; no Angel appearance.",
-      "concept": "Viewers choose between matching payment cards before deadhead and timing are revealed.",
-      "purpose": "Compare total miles, then challenge an incomplete acceptance decision.",
-      "props": "A/B route lanes on paper, two $1,200 cards, 500 loaded-mile labels, removable 100/200 deadhead strips, unknown-schedule flap.",
-      "setup": "Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too. Keep the illustrative label visible whenever calculation figures appear.",
-      "format": "Split-screen route reveal with a viewer vote",
+      "hook": "What do 100 extra empty miles cost?",
+      "speaker": "One host narrates the comparison.",
+      "cast": "One host narrates the comparison.",
+      "concept": "Viewers guess what 100 extra empty miles cost before the fuel figures flip.",
+      "purpose": "Use the website’s illustrative method to show how deadhead changes estimated fuel cost and revenue per total mile after fuel.",
+      "props": "Two route strips and paper input and result cards, or a cropped recording of the website’s sample calculator.",
+      "setup": "Keep ILLUSTRATIVE CALCULATOR visible whenever figures appear. If filming the local website preview, enter the script’s sample inputs and show only the input fields and trip figures. Keep the score, signup preview and browser address out of frame.",
+      "format": "Side-by-side illustrative calculator with a guess-and-reveal",
       "length": "About 81 seconds",
       "duration": 81,
-      "word_count": 150,
-      "script": "Host: A or B? Same payment.\n\nHost: Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal.\n\nHost: Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B.\n\nHost: Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.\n\nHost: Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown.\n\nHost: Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.\n\nHost: Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.",
-      "scenes": "0–3s: Two $1,200 illustrative payment cards enter from opposite sides. Camera: Overhead split-screen or two paper lanes in a single frame. Edit: Cards meet in the center on a match cut.\n3–16s: Toy trucks wait behind two folded deadhead strips; loaded sections look identical. Camera: Top-down symmetrical lanes; no moving handheld camera. Edit: Two-second 3–2–1 countdown, followed by the first flap lift.\n16–29s: Unfold the route strips; B visibly extends farther before pickup. Move both trucks to the pickup line. Camera: Wider overhead so the different empty legs are visible. Edit: Animate two mileage counters in step with the toy trucks, or reveal handwritten totals in camera.\n29–43s: Place calculator/result cards at the end of each route; retain units and illustrative labels. Camera: Alternate close-ups of the two calculations, then return to the full comparison. Edit: Reveal A and B results in the order spoken; hold both for two seconds.\n43–56s: Lift a shared schedule/other-costs flap to reveal question marks under both loads. Camera: Side angle for the surprise lift, then overhead. Edit: Widen the frame to show the unanswered fields; do not fabricate a twist outcome.\n56–69s: Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile. Camera: Overhead with both options equally visible. Edit: Draw a bracket around the two total-mile results to show the limited comparison.\n69–81s: Hold both results beside the unanswered fields, then close the deadhead flaps to reset. Camera: Same symmetrical shot as the hook. Edit: Hold for two seconds, then match cut to the two payment cards for a loop.",
-      "text": "0–3s: Illustrative comparison • A / B\n3–16s: 500 loaded miles each • What is hidden?\n16–29s: A: 600 total • B: 700 total\n29–43s: A: $2.00/total mile • B: about $1.71\n43–56s: Still missing: costs • schedule • next move\n56–69s: One comparison ≠ complete decision\n69–81s: Which has higher revenue per mile? What else would you check?",
+      "word_count": 170,
+      "script": "Host: What do 100 extra empty miles cost?\n\nHost: For this illustrative calculation, both offers pay twelve hundred dollars and have five hundred loaded miles. I’m assuming six and a half miles per gallon and four dollars for diesel.\n\nHost: Here’s the only change. Move deadhead from one hundred to two hundred miles. The total trip goes from six hundred to seven hundred miles. Guess the difference in fuel cost.\n\nHost: Divide the total miles by miles per gallon, then multiply by the diesel price. That’s about three sixty-nine in fuel for the first trip and four thirty-one for the second.\n\nHost: Subtract fuel from the payment, then divide by total miles. Revenue per mile after fuel goes from about one thirty-eight to one ten.\n\nHost: Those figures account for fuel only. Before you decide, check what’s left to cover, like tolls and driver pay, along with the timing and where the truck ends up.\n\nHost: Save the comparison for the next time you’re looking at empty miles. Which expense would you add before making the call?",
+      "scenes": "0–3s: Place the two matching payment cards above the route strips. Camera: Close overhead, with both routes in frame. Edit: Cut on the second card landing.\n3–16s: Show the shared payment and assumptions along the top of the frame. Camera: Locked overhead, or crop to the calculator inputs. Edit: Reveal the assumptions in two short rows.\n16–29s: Add the empty leg to the second strip and cover the fuel results until the guess. Camera: Wide overhead shot. Edit: Pause for the guess before lifting the results.\n29–43s: Reveal the two estimates in cents on paper or show the before and after fuel figures. Camera: Close-up on the result cards. Edit: Keep the illustrative label on screen for the reveal.\n43–56s: Place the formula below the two figures and circle the units. Camera: Overhead on the two figures. Edit: Hold the comparison for two seconds.\n56–69s: Add cost and schedule cards beside the comparison. Camera: Pull back to show the full worksheet. Edit: Reveal each follow-up as it is named.\n69–81s: Hold the worksheet in frame with a blank next-expense line. Camera: Return to the opening crop. Edit: Hold for a screenshot, then return to the payment cards.",
+      "text": "0–3s: Illustrative calculator\n3–16s: $1,200 • 500 loaded mi • 6.5 MPG • $4/gal\n16–29s: Deadhead: 100 → 200 mi • Total: 600 → 700 mi\n29–43s: Estimated fuel: $369.23 → $430.77\n43–56s: Revenue per total mile after fuel: $1.38 → $1.10\n56–69s: Still to check • Other costs • Schedule • Next move\n69–81s: Which expense would you add next?",
       "beats": [
         {
           "start": 0,
@@ -1377,15 +1377,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "A or B? Same payment."
+              "line": "What do 100 extra empty miles cost?"
             }
           ],
-          "spoken": "Host: A or B? Same payment.",
-          "visual": "Two $1,200 illustrative payment cards enter from opposite sides.",
-          "text": "Illustrative comparison • A / B",
-          "camera": "Overhead split-screen or two paper lanes in a single frame.",
-          "edit": "Cards meet in the center on a match cut.",
-          "audio": "Two paper taps, one for each option."
+          "spoken": "Host: What do 100 extra empty miles cost?",
+          "visual": "Place the two matching payment cards above the route strips.",
+          "text": "Illustrative calculator",
+          "camera": "Close overhead, with both routes in frame.",
+          "edit": "Cut on the second card landing.",
+          "audio": "Open on the question."
         },
         {
           "start": 3,
@@ -1393,15 +1393,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal."
+              "line": "For this illustrative calculation, both offers pay twelve hundred dollars and have five hundred loaded miles. I’m assuming six and a half miles per gallon and four dollars for diesel."
             }
           ],
-          "spoken": "Host: Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal.",
-          "visual": "Toy trucks wait behind two folded deadhead strips; loaded sections look identical.",
-          "text": "500 loaded miles each • What is hidden?",
-          "camera": "Top-down symmetrical lanes; no moving handheld camera.",
-          "edit": "Two-second 3–2–1 countdown, followed by the first flap lift.",
-          "audio": "Brief ticks only under the hold."
+          "spoken": "Host: For this illustrative calculation, both offers pay twelve hundred dollars and have five hundred loaded miles. I’m assuming six and a half miles per gallon and four dollars for diesel.",
+          "visual": "Show the shared payment and assumptions along the top of the frame.",
+          "text": "$1,200 • 500 loaded mi • 6.5 MPG • $4/gal",
+          "camera": "Locked overhead, or crop to the calculator inputs.",
+          "edit": "Reveal the assumptions in two short rows.",
+          "audio": "Read the units slowly."
         },
         {
           "start": 16,
@@ -1409,15 +1409,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B."
+              "line": "Here’s the only change. Move deadhead from one hundred to two hundred miles. The total trip goes from six hundred to seven hundred miles. Guess the difference in fuel cost."
             }
           ],
-          "spoken": "Host: Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B.",
-          "visual": "Unfold the route strips; B visibly extends farther before pickup. Move both trucks to the pickup line.",
-          "text": "A: 600 total • B: 700 total",
-          "camera": "Wider overhead so the different empty legs are visible.",
-          "edit": "Animate two mileage counters in step with the toy trucks, or reveal handwritten totals in camera.",
-          "audio": "Soft toy slides with clear voiceover."
+          "spoken": "Host: Here’s the only change. Move deadhead from one hundred to two hundred miles. The total trip goes from six hundred to seven hundred miles. Guess the difference in fuel cost.",
+          "visual": "Add the empty leg to the second strip and cover the fuel results until the guess.",
+          "text": "Deadhead: 100 → 200 mi • Total: 600 → 700 mi",
+          "camera": "Wide overhead shot.",
+          "edit": "Pause for the guess before lifting the results.",
+          "audio": "Leave a brief silence."
         },
         {
           "start": 29,
@@ -1425,15 +1425,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures."
+              "line": "Divide the total miles by miles per gallon, then multiply by the diesel price. That’s about three sixty-nine in fuel for the first trip and four thirty-one for the second."
             }
           ],
-          "spoken": "Host: Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.",
-          "visual": "Place calculator/result cards at the end of each route; retain units and illustrative labels.",
-          "text": "A: $2.00/total mile • B: about $1.71",
-          "camera": "Alternate close-ups of the two calculations, then return to the full comparison.",
-          "edit": "Reveal A and B results in the order spoken; hold both for two seconds.",
-          "audio": "One click per result; no winner sound."
+          "spoken": "Host: Divide the total miles by miles per gallon, then multiply by the diesel price. That’s about three sixty-nine in fuel for the first trip and four thirty-one for the second.",
+          "visual": "Reveal the two estimates in cents on paper or show the before and after fuel figures.",
+          "text": "Estimated fuel: $369.23 → $430.77",
+          "camera": "Close-up on the result cards.",
+          "edit": "Keep the illustrative label on screen for the reveal.",
+          "audio": "Give each amount its own beat."
         },
         {
           "start": 43,
@@ -1441,15 +1441,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown."
+              "line": "Subtract fuel from the payment, then divide by total miles. Revenue per mile after fuel goes from about one thirty-eight to one ten."
             }
           ],
-          "spoken": "Host: Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown.",
-          "visual": "Lift a shared schedule/other-costs flap to reveal question marks under both loads.",
-          "text": "Still missing: costs • schedule • next move",
-          "camera": "Side angle for the surprise lift, then overhead.",
-          "edit": "Widen the frame to show the unanswered fields; do not fabricate a twist outcome.",
-          "audio": "Paper reveal sound and a short quiet beat."
+          "spoken": "Host: Subtract fuel from the payment, then divide by total miles. Revenue per mile after fuel goes from about one thirty-eight to one ten.",
+          "visual": "Place the formula below the two figures and circle the units.",
+          "text": "Revenue per total mile after fuel: $1.38 → $1.10",
+          "camera": "Overhead on the two figures.",
+          "edit": "Hold the comparison for two seconds.",
+          "audio": "Keep the music below the voice."
         },
         {
           "start": 56,
@@ -1457,15 +1457,15 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move."
+              "line": "Those figures account for fuel only. Before you decide, check what’s left to cover, like tolls and driver pay, along with the timing and where the truck ends up."
             }
           ],
-          "spoken": "Host: Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.",
-          "visual": "Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile.",
-          "text": "One comparison ≠ complete decision",
-          "camera": "Overhead with both options equally visible.",
-          "edit": "Draw a bracket around the two total-mile results to show the limited comparison.",
-          "audio": "Narration stays friendly; avoid making the viewer feel tricked."
+          "spoken": "Host: Those figures account for fuel only. Before you decide, check what’s left to cover, like tolls and driver pay, along with the timing and where the truck ends up.",
+          "visual": "Add cost and schedule cards beside the comparison.",
+          "text": "Still to check • Other costs • Schedule • Next move",
+          "camera": "Pull back to show the full worksheet.",
+          "edit": "Reveal each follow-up as it is named.",
+          "audio": "Keep the tone practical."
         },
         {
           "start": 69,
@@ -1473,20 +1473,20 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Host",
-              "line": "Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking."
+              "line": "Save the comparison for the next time you’re looking at empty miles. Which expense would you add before making the call?"
             }
           ],
-          "spoken": "Host: Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.",
-          "visual": "Hold both results beside the unanswered fields, then close the deadhead flaps to reset.",
-          "text": "Which has higher revenue per mile? What else would you check?",
-          "camera": "Same symmetrical shot as the hook.",
-          "edit": "Hold for two seconds, then match cut to the two payment cards for a loop.",
-          "audio": "No advertising outro; finish on the question."
+          "spoken": "Host: Save the comparison for the next time you’re looking at empty miles. Which expense would you add before making the call?",
+          "visual": "Hold the worksheet in frame with a blank next-expense line.",
+          "text": "Which expense would you add next?",
+          "camera": "Return to the opening crop.",
+          "edit": "Hold for a screenshot, then return to the payment cards.",
+          "audio": "Finish on the question."
         }
       ],
-      "caption": "Illustrative comparison. Same payment, different empty miles. What else would you check?",
+      "caption": "Illustrative calculator. Same pay, extra deadhead. What would you check after fuel?",
       "hashtags": "#ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning",
-      "cta": "Vote for the better revenue per total mile, then name the detail that could change your booking decision."
+      "cta": "Save the comparison and tell us which expense you’d add next."
     },
     {
       "number": 9,
@@ -1503,10 +1503,10 @@ window.PROFITLANE_CONTENT = {
       "format": "Overhead paper concept walkthrough",
       "length": "About 90 seconds",
       "duration": 90,
-      "word_count": 185,
-      "script": "Guide: Where would you want a second look?\n\nGuide: Folder one is the proposed load recommendation score. Angel wants it to support a dispatcher reviewing a load, especially someone new to dispatching. It would not make the booking decision.\n\nGuide: The proposed inputs include weight relative to distance, deadhead before the trip, diesel prices in relevant areas, pallet count and load payment. No working or validated score is shown here.\n\nGuide: Folder two is AI system tracking. Its intended purpose concerns identifying logistics companies using AI in broker–dispatcher negotiation or communication, so dispatchers can choose whom to work with.\n\nGuide: How would identification work? What information would it need? How reliable could it be? The method, data access, accuracy and availability still need confirmation. This is a storyboard, not detection software.\n\nGuide: One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck.\n\nGuide: Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them.",
-      "scenes": "0–3s: Two folders pop open by hand; the camera sees the table edges so the physical medium is obvious. Camera: Locked overhead, no fake device frame. Edit: Stop-motion in two frames per folder opening, or a plain jump cut.\n3–18s: Open the score folder to a REVIEW INPUTS page, without a displayed recommendation value. Camera: Overhead close-up of the folder interior. Edit: Slide the input tabs into view; no loading bar or generated result.\n18–33s: Arrange the named input tabs in order, using two passes so the frame is not crowded. Camera: Close overhead with enough room for a clear persistent concept label. Edit: Underline each tab as named. Retain payment emphasis without inventing weights.\n33–48s: Move a question marker between generic broker and dispatcher paper figures. Do not identify any actual company as using AI. Camera: Wider overhead reveals the second folder separately from the first. Edit: A hand-drawn arrow explains the communication context, not a detection operation.\n48–63s: Pull out method, information, accuracy and availability question tabs; leave them unanswered. Camera: Macro inserts on question tabs, returning to the visibly physical paper setup. Edit: No scans, fake company flags, confidence meters or green checks. Questions reveal by hand.\n63–77s: A human-review card remains on the table after both folders close. Camera: Wider tabletop shot showing all props, with no product screen. Edit: Match cut on folder closures leaves the human-review card as the focal point.\n77–90s: The two closed folders sit beside the approved handle; add no fake URL or contact information. Camera: Static overhead end frame with minimal, readable text. Edit: Hold two seconds and reopen the folders to loop to the hook.",
-      "text": "0–3s: PAPER CONCEPT • IN DEVELOPMENT\n3–18s: 1. Proposed recommendation score\n18–33s: Proposed inputs • No validated result\n33–48s: 2. AI system tracking • Proposed purpose\n48–63s: Method / data / accuracy / availability: unverified\n63–77s: AI assists. The dispatcher decides.\n77–90s: @profitlane.dispatch • Demo details when available",
+      "word_count": 180,
+      "script": "Guide: Where would you want a second look?\n\nGuide: Folder one is the proposed load recommendation score. Angel wants it to support a dispatcher reviewing a load, especially someone new to dispatching. It would not make the booking decision.\n\nGuide: The proposed inputs include weight relative to distance, deadhead before the trip, diesel prices in relevant areas, pallet count and load payment. No working or validated score is shown here.\n\nGuide: Folder two is AI system tracking. Its intended purpose concerns identifying logistics companies using AI in broker–dispatcher negotiation or communication, so dispatchers can choose whom to work with.\n\nGuide: How would identification work? What information would it need? How reliable could it be? The method, data access, accuracy and availability still need confirmation. This is a storyboard, not detection software.\n\nGuide: One idea starts with an offer. The other starts with a broker conversation. In both cases, the dispatcher decides what to check next and whether the load works for the truck.\n\nGuide: Which idea would you want Angel to explain further? Tell us what you’d want to see or what question you’d ask about it.",
+      "scenes": "0–3s: Two folders pop open by hand; the camera sees the table edges so the physical medium is obvious. Camera: Locked overhead, no fake device frame. Edit: Stop-motion in two frames per folder opening, or a plain jump cut.\n3–18s: Open the score folder to a REVIEW INPUTS page, without a displayed recommendation value. Camera: Overhead close-up of the folder interior. Edit: Slide the input tabs into view; no loading bar or generated result.\n18–33s: Arrange the named input tabs in order, using two passes so the frame is not crowded. Camera: Close overhead with enough room for a clear persistent concept label. Edit: Underline each tab as named. Retain payment emphasis without inventing weights.\n33–48s: Move a question marker between generic broker and dispatcher paper figures. Do not identify any actual company as using AI. Camera: Wider overhead reveals the second folder separately from the first. Edit: A hand-drawn arrow explains the communication context, not a detection operation.\n48–63s: Pull out method, information, accuracy and availability question tabs; leave them unanswered. Camera: Macro inserts on question tabs, returning to the visibly physical paper setup. Edit: No scans, fake company flags, confidence meters or green checks. Questions reveal by hand.\n63–77s: A human-review card remains on the table after both folders close. Camera: Wider tabletop shot showing all props, with no product screen. Edit: Match cut on folder closures leaves the human-review card as the focal point.\n77–90s: Place a blank question card between the two closed folders. Camera: Static overhead end frame with minimal, readable text. Edit: Hold two seconds and reopen the folders to loop to the hook.",
+      "text": "0–3s: PAPER CONCEPT • IN DEVELOPMENT\n3–18s: 1. Proposed recommendation score\n18–33s: Proposed inputs • No validated result\n33–48s: 2. AI system tracking • Proposed purpose\n48–63s: Method / data / accuracy / availability: unverified\n63–77s: AI assists. The dispatcher decides.\n77–90s: What should Angel explain next?",
       "beats": [
         {
           "start": 0,
@@ -1610,12 +1610,12 @@ window.PROFITLANE_CONTENT = {
           "dialogue": [
             {
               "speaker": "Guide",
-              "line": "Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them."
+              "line": "Which idea would you want Angel to explain further? Tell us what you’d want to see or what question you’d ask about it."
             }
           ],
-          "spoken": "Guide: Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them.",
-          "visual": "The two closed folders sit beside the approved handle; add no fake URL or contact information.",
-          "text": "@profitlane.dispatch • Demo details when available",
+          "spoken": "Guide: Which idea would you want Angel to explain further? Tell us what you’d want to see or what question you’d ask about it.",
+          "visual": "Place a blank question card between the two closed folders.",
+          "text": "What should Angel explain next?",
           "camera": "Static overhead end frame with minimal, readable text.",
           "edit": "Hold two seconds and reopen the folders to loop to the hook.",
           "audio": "End with paper movement, not a corporate ad sting."

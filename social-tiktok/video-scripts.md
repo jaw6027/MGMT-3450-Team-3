@@ -14,7 +14,7 @@ Use the existing brand assets unchanged: charcoal #2B2F33, amber #F5A623, off-wh
 
 Shoot stationary in vertical 9:16. No filming while driving. Original footage of a stationary toy/desk is enough; any real trucking B-roll must be safe, original or properly licensed and contain no identifying customer data. Use clean voice audio and quiet licensed music only where it does not hide speech. No strobe effects or copied competitor footage.
 
-Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and identify them in the caption. Keep **CONCEPT / IN DEVELOPMENT** visible when showing proposed features. Use generic props and blank fields for freight information. Product exploration and demo CTAs wait for an approved page, a real demo and a working request route.
+Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and identify them in the caption. Keep **CONCEPT / IN DEVELOPMENT** visible when showing proposed features. Use generic props and blank fields for freight information. Use the scripts for internal rehearsal. The draft CTAs are for Angel’s future posts and point to in-app actions. Keep the profile link blank for this test run.
 
 ## Video index and format balance
 
@@ -25,7 +25,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 5. **Fuel math you can check** — Desk-side route and fuel-token demonstration · About 77 seconds
 6. **What would go into a load score?** — Angel-led input-card ranking · About 90 seconds
 7. **Ask before you counter** — Direct-to-camera talk track with margin notes · About 82 seconds
-8. **Same pay, different deadhead** — Split-screen route reveal with a viewer vote · About 81 seconds
+8. **Same pay, different deadhead** — Side-by-side illustrative calculator with a guess-and-reveal · About 81 seconds
 9. **Two questions behind ProfitLane** — Overhead paper concept walkthrough · About 90 seconds
 10. **What Angel confirms before saying yes** — Angel desk Q&A with an unanswered-field reveal · About 77 seconds
 
@@ -861,7 +861,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **Draft slot:** Day 15 · 2026-11-23
 
-**Target length:** About 82 seconds · 153 spoken words plus visual holds
+**Target length:** About 82 seconds · 151 spoken words plus visual holds
 
 **Creative concept:** A host gives viewers words they can use on the next broker call.
 
@@ -975,7 +975,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SAY**
 
-> **Host:** Save these questions for the next call. What would you want the broker to confirm before you give a number?
+> **Host:** Save this checklist. What detail do you usually have to call back to confirm before you can counter?
 
 **SHOW / ACTION:** Hold the checklist for a screenshot.
 
@@ -983,7 +983,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **TRANSITION / GRAPHICS:** Leave the full checklist in frame for two seconds.
 
-**ON-SCREEN TEXT:** What would you ask the broker?
+**ON-SCREEN TEXT:** What detail makes you call back?
 
 **SOUND / DELIVERY:** End on room tone.
 
@@ -991,7 +991,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **Hashtags:** #ProfitLane #DispatchTips #TruckDispatch #LoadPlanning
 
-**Natural CTA / production condition:** Save the questions or add one you use on broker calls.
+**Natural CTA / production condition:** Save this checklist. What detail do you usually have to call back to confirm before you can counter?
 
 ---
 
@@ -999,137 +999,137 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **Draft slot:** Day 17 · 2026-11-25
 
-**Target length:** About 81 seconds · 150 spoken words plus visual holds
+**Target length:** About 81 seconds · 170 spoken words plus visual holds
 
-**Creative concept:** Viewers choose between matching payment cards before deadhead and timing are revealed.
+**Creative concept:** Viewers guess what 100 extra empty miles cost before the fuel figures flip.
 
-**Purpose:** Compare total miles, then challenge an incomplete acceptance decision.
+**Purpose:** Use the website’s illustrative method to show how deadhead changes estimated fuel cost and revenue per total mile after fuel.
 
-**Who appears / roles:** Helper host/voiceover with hands moving two paper trucks; no Angel appearance.
+**Who appears / roles:** One host narrates the comparison.
 
-**Props / materials:** A/B route lanes on paper, two $1,200 cards, 500 loaded-mile labels, removable 100/200 deadhead strips, unknown-schedule flap.
+**Props / materials:** Two route strips and paper input and result cards, or a cropped recording of the website’s sample calculator.
 
-**Low-budget setup:** Film each lane overhead, then use a basic vertical split in a free phone editor. An entirely in-camera two-lane tabletop version works too. Keep the illustrative label visible whenever calculation figures appear.
+**Low-budget setup:** Keep ILLUSTRATIVE CALCULATOR visible whenever figures appear. If filming the local website preview, enter the script’s sample inputs and show only the input fields and trip figures. Keep the score, signup preview and browser address out of frame.
 
-**Opening hook:** A or B? Same payment.
+**Opening hook:** What do 100 extra empty miles cost?
 
 ### 00:00–00:03
 
 **SAY**
 
-> **Host:** A or B? Same payment.
+> **Host:** What do 100 extra empty miles cost?
 
-**SHOW / ACTION:** Two $1,200 illustrative payment cards enter from opposite sides.
+**SHOW / ACTION:** Place the two matching payment cards above the route strips.
 
-**CAMERA / ANGLE:** Overhead split-screen or two paper lanes in a single frame.
+**CAMERA / ANGLE:** Close overhead, with both routes in frame.
 
-**TRANSITION / GRAPHICS:** Cards meet in the center on a match cut.
+**TRANSITION / GRAPHICS:** Cut on the second card landing.
 
-**ON-SCREEN TEXT:** Illustrative comparison • A / B
+**ON-SCREEN TEXT:** Illustrative calculator
 
-**SOUND / DELIVERY:** Two paper taps, one for each option.
+**SOUND / DELIVERY:** Open on the question.
 
 ### 00:03–00:16
 
 **SAY**
 
-> **Host:** Both have five hundred loaded miles. Before you choose, I am hiding the empty miles to pickup. Keep your first thought, then watch the reveal.
+> **Host:** For this illustrative calculation, both offers pay twelve hundred dollars and have five hundred loaded miles. I’m assuming six and a half miles per gallon and four dollars for diesel.
 
-**SHOW / ACTION:** Toy trucks wait behind two folded deadhead strips; loaded sections look identical.
+**SHOW / ACTION:** Show the shared payment and assumptions along the top of the frame.
 
-**CAMERA / ANGLE:** Top-down symmetrical lanes; no moving handheld camera.
+**CAMERA / ANGLE:** Locked overhead, or crop to the calculator inputs.
 
-**TRANSITION / GRAPHICS:** Two-second 3–2–1 countdown, followed by the first flap lift.
+**TRANSITION / GRAPHICS:** Reveal the assumptions in two short rows.
 
-**ON-SCREEN TEXT:** 500 loaded miles each • What is hidden?
+**ON-SCREEN TEXT:** $1,200 • 500 loaded mi • 6.5 MPG • $4/gal
 
-**SOUND / DELIVERY:** Brief ticks only under the hold.
+**SOUND / DELIVERY:** Read the units slowly.
 
 ### 00:16–00:29
 
 **SAY**
 
-> **Host:** Load A has one hundred deadhead miles. Load B has two hundred. That makes six hundred total miles for A and seven hundred for B.
+> **Host:** Here’s the only change. Move deadhead from one hundred to two hundred miles. The total trip goes from six hundred to seven hundred miles. Guess the difference in fuel cost.
 
-**SHOW / ACTION:** Unfold the route strips; B visibly extends farther before pickup. Move both trucks to the pickup line.
+**SHOW / ACTION:** Add the empty leg to the second strip and cover the fuel results until the guess.
 
-**CAMERA / ANGLE:** Wider overhead so the different empty legs are visible.
+**CAMERA / ANGLE:** Wide overhead shot.
 
-**TRANSITION / GRAPHICS:** Animate two mileage counters in step with the toy trucks, or reveal handwritten totals in camera.
+**TRANSITION / GRAPHICS:** Pause for the guess before lifting the results.
 
-**ON-SCREEN TEXT:** A: 600 total • B: 700 total
+**ON-SCREEN TEXT:** Deadhead: 100 → 200 mi • Total: 600 → 700 mi
 
-**SOUND / DELIVERY:** Soft toy slides with clear voiceover.
+**SOUND / DELIVERY:** Leave a brief silence.
 
 ### 00:29–00:43
 
 **SAY**
 
-> **Host:** Divide twelve hundred by each total. A gives two dollars per total mile. B gives about one seventy-one. Those are revenue comparisons, not profit figures.
+> **Host:** Divide the total miles by miles per gallon, then multiply by the diesel price. That’s about three sixty-nine in fuel for the first trip and four thirty-one for the second.
 
-**SHOW / ACTION:** Place calculator/result cards at the end of each route; retain units and illustrative labels.
+**SHOW / ACTION:** Reveal the two estimates in cents on paper or show the before and after fuel figures.
 
-**CAMERA / ANGLE:** Alternate close-ups of the two calculations, then return to the full comparison.
+**CAMERA / ANGLE:** Close-up on the result cards.
 
-**TRANSITION / GRAPHICS:** Reveal A and B results in the order spoken; hold both for two seconds.
+**TRANSITION / GRAPHICS:** Keep the illustrative label on screen for the reveal.
 
-**ON-SCREEN TEXT:** A: $2.00/total mile • B: about $1.71
+**ON-SCREEN TEXT:** Estimated fuel: $369.23 → $430.77
 
-**SOUND / DELIVERY:** One click per result; no winner sound.
+**SOUND / DELIVERY:** Give each amount its own beat.
 
 ### 00:43–00:56
 
 **SAY**
 
-> **Host:** Tempted to call A the winner? There is another flap. We have not compared actual costs, appointments or what happens after delivery. Those details are still unknown.
+> **Host:** Subtract fuel from the payment, then divide by total miles. Revenue per mile after fuel goes from about one thirty-eight to one ten.
 
-**SHOW / ACTION:** Lift a shared schedule/other-costs flap to reveal question marks under both loads.
+**SHOW / ACTION:** Place the formula below the two figures and circle the units.
 
-**CAMERA / ANGLE:** Side angle for the surprise lift, then overhead.
+**CAMERA / ANGLE:** Overhead on the two figures.
 
-**TRANSITION / GRAPHICS:** Widen the frame to show the unanswered fields; do not fabricate a twist outcome.
+**TRANSITION / GRAPHICS:** Hold the comparison for two seconds.
 
-**ON-SCREEN TEXT:** Still missing: costs • schedule • next move
+**ON-SCREEN TEXT:** Revenue per total mile after fuel: $1.38 → $1.10
 
-**SOUND / DELIVERY:** Paper reveal sound and a short quiet beat.
+**SOUND / DELIVERY:** Keep the music below the voice.
 
 ### 00:56–01:09
 
 **SAY**
 
-> **Host:** Deadhead explains the mileage difference here. Before choosing, check the driver’s schedule and how the delivery location sets up the next move.
+> **Host:** Those figures account for fuel only. Before you decide, check what’s left to cover, like tolls and driver pay, along with the timing and where the truck ends up.
 
-**SHOW / ACTION:** Hands gather the unknowns into a final review area instead of pushing either truck into an accepted pile.
+**SHOW / ACTION:** Add cost and schedule cards beside the comparison.
 
-**CAMERA / ANGLE:** Overhead with both options equally visible.
+**CAMERA / ANGLE:** Pull back to show the full worksheet.
 
-**TRANSITION / GRAPHICS:** Draw a bracket around the two total-mile results to show the limited comparison.
+**TRANSITION / GRAPHICS:** Reveal each follow-up as it is named.
 
-**ON-SCREEN TEXT:** One comparison ≠ complete decision
+**ON-SCREEN TEXT:** Still to check • Other costs • Schedule • Next move
 
-**SOUND / DELIVERY:** Narration stays friendly; avoid making the viewer feel tricked.
+**SOUND / DELIVERY:** Keep the tone practical.
 
 ### 01:09–01:21
 
 **SAY**
 
-> **Host:** Which pays more per mile driven? Put your answer in the comments and tell us what else you’d confirm before booking.
+> **Host:** Save the comparison for the next time you’re looking at empty miles. Which expense would you add before making the call?
 
-**SHOW / ACTION:** Hold both results beside the unanswered fields, then close the deadhead flaps to reset.
+**SHOW / ACTION:** Hold the worksheet in frame with a blank next-expense line.
 
-**CAMERA / ANGLE:** Same symmetrical shot as the hook.
+**CAMERA / ANGLE:** Return to the opening crop.
 
-**TRANSITION / GRAPHICS:** Hold for two seconds, then match cut to the two payment cards for a loop.
+**TRANSITION / GRAPHICS:** Hold for a screenshot, then return to the payment cards.
 
-**ON-SCREEN TEXT:** Which has higher revenue per mile? What else would you check?
+**ON-SCREEN TEXT:** Which expense would you add next?
 
-**SOUND / DELIVERY:** No advertising outro; finish on the question.
+**SOUND / DELIVERY:** Finish on the question.
 
-**Caption:** Illustrative comparison. Same payment, different empty miles. What else would you check?
+**Caption:** Illustrative calculator. Same pay, extra deadhead. What would you check after fuel?
 
 **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
 
-**Natural CTA / production condition:** Vote for the better revenue per total mile, then name the detail that could change your booking decision.
+**Natural CTA / production condition:** Save the comparison and tell us which expense you’d add next.
 
 ---
 
@@ -1137,7 +1137,7 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **Draft slot:** Day 19 · 2026-11-27
 
-**Target length:** About 90 seconds · 185 spoken words plus visual holds
+**Target length:** About 90 seconds · 180 spoken words plus visual holds
 
 **Creative concept:** Two separate paper folders unfold to explain two proposed ideas.
 
@@ -1251,15 +1251,15 @@ Keep **ILLUSTRATIVE CALCULATION** visible whenever sample figures appear and ide
 
 **SAY**
 
-> **Guide:** Which idea would you want explained further? Follow for confirmed updates. Once an approved product page and actual demo route exist, we will share how to explore them.
+> **Guide:** Which idea would you want Angel to explain further? Tell us what you’d want to see or what question you’d ask about it.
 
-**SHOW / ACTION:** The two closed folders sit beside the approved handle; add no fake URL or contact information.
+**SHOW / ACTION:** Place a blank question card between the two closed folders.
 
 **CAMERA / ANGLE:** Static overhead end frame with minimal, readable text.
 
 **TRANSITION / GRAPHICS:** Hold two seconds and reopen the folders to loop to the hook.
 
-**ON-SCREEN TEXT:** @profitlane.dispatch • Demo details when available
+**ON-SCREEN TEXT:** What should Angel explain next?
 
 **SOUND / DELIVERY:** End with paper movement, not a corporate ad sting.
 

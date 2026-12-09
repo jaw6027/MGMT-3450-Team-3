@@ -1,6 +1,6 @@
 # 30-day TikTok content calendar
 
-Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 publishing slots. The other 17 days are production, response and review days with reserve concepts, not extra daily posts. Draft audience: independent dispatchers first; independent operators starting their own dispatching second. Goals: brand awareness and attracting potential customers. Tone: educational, professional, casual and relatable. The posts draw on everyday dispatch work. Label sample math “Illustrative calculation” on screen and in the caption. Keep proposed ProfitLane concepts labeled “In development.” Dates remain suggested and can be shifted. Suggested publishing test: 6 p.m. in the audience’s primary time zone; validate through account analytics. See the CSV for spreadsheet use.
+Rehearsal window: November 9–December 8, 2026. The 13 draft publishing slots show the cadence Angel can use when he publishes on his own. This test run is for internal review. The draft CTAs use saves, comments and follows for future public posts. The profile link stays blank. The other 17 days are production, response and review days with reserve concepts, not extra daily posts. Draft audience: independent dispatchers first; independent operators starting their own dispatching second. Goals: brand awareness and attracting potential customers. Tone: educational, professional, casual and relatable. The posts draw on everyday dispatch work. Label sample math “Illustrative calculation” on screen and in the caption. Keep proposed ProfitLane concepts labeled “In development.” Dates remain suggested and can be shifted. Suggested publishing test: 6 p.m. in the audience’s primary time zone; validate through account analytics. See the CSV for spreadsheet use.
 
 ## Day 1 · 2026-11-09 · Publish
 
@@ -170,10 +170,10 @@ Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 
 - **Pillar:** Industry tips
 - **Hook:** Before you counter, ask this.
 - **Format:** Direct-to-camera talk track with margin notes
-- **Main message:** Give broker-call wording for confirming appointment windows, freight requirements and written accessorial terms. Show how to tie a counter to route or timing constraints and the carrier’s approved floor.
+- **Main message:** Give broker-call wording for confirming appointment windows, freight requirements and written accessorial terms. Tie the counter to the trip and the carrier’s approved floor. Use the CRM’s discovery approach to ask what dispatchers have to confirm in a follow-up call.
 - **Caption:** Start the counter with the miles and time you need the rate to cover.
 - **Hashtags:** #ProfitLane #DispatchTips #TruckDispatch #LoadPlanning
-- **CTA:** Save the questions or add one you use on broker calls.
+- **CTA:** Save this checklist. What detail do you usually have to call back to confirm before you can counter?
 
 ## Day 16 · 2026-11-24 · Prepare & engage
 
@@ -191,12 +191,12 @@ Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 
 
 - **Video topic / reserve idea:** Same pay, different deadhead
 - **Pillar:** Education
-- **Hook:** A or B? Same payment.
-- **Format:** Split-screen route reveal with a viewer vote
-- **Main message:** Use two labeled illustrative calculations to isolate deadhead. Then reveal what’s still needed to decide, including trip costs, appointment feasibility and where the truck will end up.
-- **Caption:** Illustrative comparison. Same payment, different empty miles. What else would you check?
+- **Hook:** What do 100 extra empty miles cost?
+- **Format:** Side-by-side illustrative calculator with a guess-and-reveal
+- **Main message:** Adapt the website’s teaching calculator. Keep payment, loaded miles, assumed MPG and diesel price fixed. Change only deadhead from 100 to 200 miles and reveal the estimated fuel cost and revenue per total mile after fuel. Use a paper worksheet or cropped calculator footage with the illustrative label visible and the sample score out of frame.
+- **Caption:** Illustrative calculator. Same pay, extra deadhead. What would you check after fuel?
 - **Hashtags:** #ProfitLane #TruckDispatch #IndependentDispatcher #LoadPlanning
-- **CTA:** Vote for the better revenue per total mile, then name the detail that could change your booking decision.
+- **CTA:** Save the comparison and tell us which expense you’d add next.
 
 ## Day 18 · 2026-11-26 · Prepare & engage
 
@@ -335,7 +335,7 @@ Suggested window: November 9–December 8, 2026. Publish three times weekly: 13 
 - **Main message:** Have Angel connect his two proposed concepts to the work they’re meant to support: evaluating offers and navigating broker communication. Ask where dispatchers want help first.
 - **Caption:** ProfitLane is in development. Angel wants to hear which part of the dispatch day needs the most support.
 - **Hashtags:** #ProfitLane #TruckDispatch #SmallBusiness #DispatchTools
-- **CTA:** Follow @profitlane.dispatch for confirmed updates and tell us what you’d want to explore in a future demo.
+- **CTA:** Which should Angel explain next: checking an offer or getting a clear answer from a broker?
 
 ## Day 30 · 2026-12-08 · Prepare & engage
 

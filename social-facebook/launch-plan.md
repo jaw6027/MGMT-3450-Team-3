@@ -9,15 +9,25 @@ The first month gives independent freight dispatchers practical ways to review l
 | Page name | **ProfitLane** |
 | Suggested username | **@profitlane.dispatch**, matching the team’s selected TikTok handle. Facebook availability is unverified. |
 | Short bio | Practical load review tips for independent freight dispatchers. ProfitLane is in development. |
-| Profile picture | Use the approved Version 1 square road badge from `brand/logo-icon.svg`. Center the complete badge with about 10% inset on each side for the circular crop. |
-| Cover image | Place the approved full logo on off-white with a charcoal panel carrying the official tagline, **“Made for dispatchers by dispatchers.”** Use amber as an accent and keep the logo and tagline in the central area for mobile cropping. |
-| Page link and call to action | Use the approved public landing-page URL once confirmed. Start with “Follow for practical load review tips.” The landing page is a concept preview, so use “Explore the sample score” when linking to the example. |
+| Profile picture | Download [facebook-profile.png](facebook-profile.png). The 640 × 640 PNG centers the approved Version 1 road badge with off-white padding for a circular crop. |
+| Cover image | Download [facebook-cover.png](facebook-cover.png). The 1640 × 720 PNG centers the approved logo and the exact tagline **“Made for dispatchers by dispatchers.”** on charcoal with amber accents. Keep the image centered when checking desktop and mobile crops. |
+| Page link and call to action | Leave the public Page link blank until the team approves a destination. Start with “Follow for practical load review tips.” Use saves and discussion questions in the posts. |
 
 Use charcoal `#2B2F33`, amber `#F5A623`, off-white `#F7F5F0`, and white for the badge’s road artwork. Use Barlow Condensed for graphic headlines and Barlow for supporting text. [Brand kit](https://github.com/jaw6027/MGMT-3450-Team-3/blob/main/brand/brand-kit.md)
 
-## 30-day calendar
+## Team coordination
 
-To use the [interactive tracker](index.html), download `index.html` and open it in Chrome. Edits are saved in that browser.
+- **Post 5 and the website.** Use the website’s 71/100 teaching example with the on-graphic label “Illustrative example · Concept in development.” Its fictional $1,800 payment covers 600 loaded miles plus 60 deadhead miles. The teaching formula uses estimated fuel at 6.5 mpg and $4 per gallon. ProfitLane’s proposed score is still in development, and the dispatcher makes the booking decision. [Website teaching example](../website/index.html#demo)
+- **Post 7 and TikTok’s “Ask before you counter.”** Let the video show what to confirm on a broker call. In Facebook comments, ask which detail usually requires a callback before making a counteroffer. Borrow the CRM’s discovery approach to tally recurring themes such as appointment windows, freight requirements, or accessorial terms. Summarize themes without commenter names, handles, or identifying load details. [TikTok Day 15](../social-tiktok/content-calendar.md#day-15--2026-11-23--publish) · [CRM product research](../crm/README.md#product-research)
+- **Post 8 and TikTok’s “Same pay, different deadhead.”** Facebook compares two fictional offers using gross pay divided by loaded plus deadhead miles, before costs. Offer A pays $1,800 for 600 loaded miles and 100 deadhead miles, or about $2.57 per total mile. Offer B pays $1,650 for 550 loaded miles and 50 deadhead miles, or $2.75 per total mile. TikTok holds payment at $1,200, loaded miles at 500, fuel economy at 6.5 mpg, and diesel at $4 per gallon. Increasing deadhead from 100 to 200 miles raises estimated fuel from $369.23 to $430.77 and lowers revenue per total mile after fuel from $1.38 to $1.10. The TikTok figure deducts fuel only. [TikTok Day 17](../social-tiktok/content-calendar.md#day-17--2026-11-25--publish) · [TikTok video script](../social-tiktok/video-scripts.md#8-same-pay-different-deadhead)
+- **Test-run calls to action.** Use follows, saves, and discussion. Leave the public Page link blank until the team confirms an approved destination. The website signup is a preview that sends and stores no information. Instagram campaign alignment is pending. Its folder currently contains only a README. [TikTok test-run review](../social-tiktok/profile-and-strategy.md#test-run-review) · [Instagram folder](../social-instagram/)
+
+## How to open and share
+
+- **Offline planner.** Share [index.html](index.html) and open it directly in Chrome. It contains the Page preview, all 30 days, and the 10 captions and graphic previews. Saved edits stay in the browser profile at the file location or address where they were entered.
+- **Full-size downloads.** Share `facebook-profile.png`, `facebook-cover.png`, and `post-01.png` through `post-10.png` alongside `index.html` in the same folder. If Chrome opens a PNG in a separate tab, right-click the image and choose **Save Image As**. Include `launch-plan.md` if your teammate also needs the written plan. Upload images, publish posts, and record metrics manually.
+
+## 30-day calendar
 
 The calendar has **10 Page posts and 20 workdays** for preparation, group research, replies, and results review. Use Day 1 as the setup day whenever you choose to start.
 
@@ -145,7 +155,7 @@ The calendar has **10 Page posts and 20 workdays** for preparation, group resear
 >
 > “We’re 60 miles out from pickup, and the appointment gives us a tight window. Is there room to move on the rate?”
 >
-> Use the details you’ve confirmed and make a clear ask. What’s one detail you bring into a rate conversation?
+> Use the details you’ve confirmed and make a clear ask. What detail do you usually have to call back to confirm before you counter?
 
 **Visual** — A quote card with “60 miles to pickup” and “Tight appointment window” highlighted in amber on charcoal.
 
@@ -158,7 +168,7 @@ The calendar has **10 Page posts and 20 workdays** for preparation, group resear
 > **Offer A:** $1,800 for 600 loaded miles plus 100 deadhead miles. That’s 700 total miles and about $2.57 per total mile.\
 > **Offer B:** $1,650 for 550 loaded miles plus 50 deadhead miles. That’s 600 total miles and $2.75 per total mile.
 >
-> Offer A pays more up front. Offer B pays more per total mile before costs. What would you need to know about the appointments, fuel, or where the truck ends up before you make the call?
+> Both figures show pay per total mile before costs. Offer A pays more up front. Offer B pays more per total mile. What would you need to know about the appointments, fuel, or where the truck ends up before you make the call?
 
 **Visual** — Two side-by-side offer cards labeled “Fictional example,” with the same rows for pay, loaded miles, deadhead, total miles, and pay per total mile before costs.
 

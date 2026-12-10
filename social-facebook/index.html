@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProfitLane | Facebook Content Tracker</title>
+<style>
+  :root {
+    color-scheme: light;
+    --charcoal: #2b2f33;
+    --amber: #f5a623;
+    --paper: #f7f5f0;
+    --line: #d7d3ca;
+    --muted: #565a5e;
+    --heading: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+    font: 16px/1.5 Barlow, "Segoe UI", Arial, sans-serif;
+    color: var(--charcoal);
+    background: var(--paper);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  a { color: inherit; text-underline-offset: .2em; }
+  :focus-visible { outline: 2px solid var(--charcoal); outline-offset: 3px; }
+  .shell { width: min(72rem, calc(100% - 2rem)); margin-inline: auto; }
+  header { border-top: .35rem solid var(--amber); border-bottom: 1px solid var(--line); }
+  .masthead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1.5rem; padding-block: 1rem; }
+  .logo { display: block; width: 180px; height: auto; }
+  nav { display: flex; gap: 1.25rem; font-weight: 600; }
+  .intro { padding-block: clamp(1rem, 4vw, 2.5rem); }
+  h1, h2, h3 { font-family: var(--heading); line-height: 1.1; }
+  h1 { font-size: clamp(2rem, 5vw, 3.25rem); margin: 0 0 .5rem; }
+  h2 { font-size: 1.7rem; margin: 0 0 .75rem; }
+  h3 { font-size: 1.2rem; margin: 0; }
+  p { margin: .4rem 0; }
+  .intro p, .meta, .visual, .save-message { color: var(--muted); }
+  .layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 1.5rem; padding-bottom: 2rem; }
+  .panel { min-width: 0; }
+  .days { border: 1px solid var(--line); border-radius: .65rem; background: white; list-style: none; margin: 0; padding: 0; overflow: hidden; }
+  .days li { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: .75rem; padding: .65rem .75rem; }
+  .days li + li { border-top: 1px solid var(--line); }
+  .days .post-day { border-left: .3rem solid var(--amber); padding-left: .45rem; background: #fff8eb; }
+  .day-label, .days a { font-weight: 700; }
+  .meta { display: block; font-size: .875rem; }
+  .save-message { margin: 0 0 .65rem; }
+  details { border: 1px solid var(--line); border-radius: .65rem; background: white; margin-bottom: .65rem; scroll-margin-top: 1rem; }
+  summary { cursor: pointer; padding: .85rem; }
+  summary strong { font-family: var(--heading); font-size: 1.125rem; }
+  .badge { display: inline-block; background: var(--paper); border: 1px solid var(--line); border-radius: 1rem; padding: .05rem .55rem; margin-left: .25rem; font-size: .8rem; }
+  details[open] summary { border-bottom: 1px solid var(--line); }
+  form { display: grid; gap: .85rem; padding: .85rem; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  label { display: grid; gap: .25rem; min-width: 0; font-weight: 600; }
+  input, select, textarea { width: 100%; min-width: 0; border: 1px solid #858783; border-radius: .35rem; padding: .45rem .55rem; min-height: 2.65rem; color: inherit; background: white; font: inherit; font-weight: 400; }
+  textarea { resize: vertical; }
+  fieldset { min-width: 0; margin: 0; border: 1px solid var(--line); border-radius: .35rem; padding: .65rem; }
+  legend { font-weight: 600; }
+  @media (max-width: 760px) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 380px) {
+    .shell { width: calc(100% - 1.25rem); }
+    .days li { gap: .35rem; }
+    .fields { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="shell masthead">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 112" role="img" aria-labelledby="title"><title id="title">ProfitLane — Version 1 full logo (default)</title><rect width="440" height="112" fill="#F7F5F0"/><g transform="translate(0 8) scale(.75)"><rect width="128" height="128" rx="12" fill="#2B2F33"/><path d="M64 11 109 37v54l-45 26-45-26V37Zm0 12L30 43v42l34 20 34-20V43Z" fill="#F5A623"/><path d="m44 89 9-47h8l-4 47Zm27 0-4-47h8l9 47Z" fill="#FFFFFF"/><path d="M62 48h4v12h-4Zm0 22h4v12h-4Z" fill="#FFFFFF"/></g><text x="114" y="73" fill="#2B2F33" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.5">ProfitLane</text></svg>
+    <nav aria-label="On this page"><a href="#calendar">Calendar</a><a href="#tracker">Post tracker</a></nav>
+  </div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <h1>Facebook content tracker</h1>
+    <p>30 days and 10 Page posts for independent freight dispatchers.</p>
+  </div>
+  <div class="layout">
+    <section class="panel" id="calendar" aria-labelledby="calendar-heading">
+      <h2 id="calendar-heading">30-day calendar</h2>
+      <ol class="days" id="days"></ol>
+    </section>
+    <section class="panel" id="tracker" aria-labelledby="tracker-heading">
+      <h2 id="tracker-heading">Post tracker</h2>
+      <p class="save-message">Edits save in this browser. Publish on Facebook and enter results here.</p>
+      <p id="save-status" class="save-message" role="status" hidden></p>
+      <div id="posts"></div>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to view the calendar and edit posts.</noscript>
+</main>
+<template id="post-template">
+  <details>
+    <summary><strong></strong> <span class="badge"></span><span class="meta"></span></summary>
+    <form>
+      <p class="visual"><strong>Visual idea</strong><br><span></span></p>
+      <div class="fields">
+        <label>Planned date <input type="date" name="date"></label>
+        <label>Status
+          <select name="status">
+            <option>Draft</option>
+            <option>Ready</option>
+            <option>Scheduled</option>
+            <option>Published</option>
+          </select>
+        </label>
+      </div>
+      <label>Caption <textarea name="caption" rows="9"></textarea></label>
+      <label>Notes <textarea name="notes" rows="3"></textarea></label>
+      <fieldset>
+        <legend>Facebook link and results (optional)</legend>
+        <label>Facebook post link <input type="url" name="link" placeholder="https://www.facebook.com/…"></label>
+        <div class="fields">
+          <label>Reach <input type="number" name="reach" min="0" step="1"></label>
+          <label>Reactions <input type="number" name="reactions" min="0" step="1"></label>
+          <label>Comments <input type="number" name="comments" min="0" step="1"></label>
+          <label>Shares <input type="number" name="shares" min="0" step="1"></label>
+        </div>
+      </fieldset>
+    </form>
+  </details>
+</template>
+<script>
+  const posts = [
+    {
+      day: 2,
+      topic: "Welcome to ProfitLane",
+      visual: "The approved full logo on off-white with the landing-page headline “Know the load. Own the call.”",
+      caption: `Welcome to ProfitLane. We’re building a load review tool for independent freight dispatchers who want the details in front of them before a rate conversation.
+
+We’ll share practical ways to check offers, count the miles, and spot questions worth asking before you book. You make the call.
+
+Made for dispatchers by dispatchers.
+
+What’s one part of reviewing an offer you wish were easier?`
+    },
+    {
+      day: 5,
+      topic: "Deadhead miles",
+      visual: "A simple route graphic with two labeled segments, “60 mi empty” and “600 mi loaded,” and “660 mi total” below.",
+      caption: `A load is listed at 600 miles. The truck is 60 miles from pickup. That’s 660 miles from where the truck is now to delivery.
+
+Count the empty miles to pickup before you compare offers. Those miles take fuel and time, too.
+
+How do you account for deadhead when you’re reviewing an offer?`
+    },
+    {
+      day: 8,
+      topic: "What dispatchers check first",
+      visual: "Four large, lettered choices in a two-by-two grid, with “What do you check first?” at the top.",
+      caption: `A broker sends you a load while you’re lining up the truck’s next move. What do you look at first?
+
+A. Rate
+B. Miles to pickup
+C. Pickup and delivery windows
+D. Equipment and weight
+
+What’s your first check, and what makes it the first?`
+    },
+    {
+      day: 11,
+      topic: "Before-booking checklist",
+      visual: "A saveable checklist with five short labels and room between each line.",
+      caption: `Before you book, take one more pass through the offer.
+
+✓ Confirm the rate and what it covers.
+✓ Add loaded miles and deadhead to pickup.
+✓ Check appointment windows against the driver’s schedule.
+✓ Confirm equipment, weight, pallet count, and any special requirements.
+✓ Ask how detention or other extra charges are handled.
+
+Save this for your next load review. What would you add?`
+    },
+    {
+      day: 14,
+      topic: "The sample load score",
+      visual: "Recreate the landing-page sample card with “Illustrative example · Concept in development” next to 71/100. Show payment, total miles, and deadhead.",
+      caption: `What could a load score bring to your review? We’re exploring a 1–100 score to help dispatchers see the details behind an offer and decide what to ask next.
+
+In our teaching demo, a fictional $1,800 offer over 660 total miles shows a sample score of 71/100. That number comes from a simplified example using payment, miles, and estimated fuel. The concept is in development, and the formula and accuracy still need validation. Use the example to ask better questions about the offer and make the call yourself.
+
+What detail would you want to see next to the score?`
+    },
+    {
+      day: 17,
+      topic: "Missing load details",
+      visual: "A fictional listing with three blank fields highlighted. Label them “Pickup window,” “Weight and pallets,” and “Detention terms.”",
+      caption: `The listing says “600 loaded miles, pickup tomorrow.” Before you quote, what would you ask?
+
+A pickup window tells you whether the truck can make it. Weight and pallet count help you check equipment fit. Detention terms tell you what to expect if there’s a delay.
+
+Which missing detail sends you back to the broker first?`
+    },
+    {
+      day: 20,
+      topic: "Rate conversation tip",
+      visual: "A quote card with “60 miles to pickup” and “Tight appointment window” highlighted in amber on charcoal.",
+      caption: `Before you ask whether there’s room on the rate, give the broker one concrete reason for your counter.
+
+“We’re 60 miles out from pickup, and the appointment gives us a tight window. Is there room to move on the rate?”
+
+Use the details you’ve confirmed and make a clear ask. What’s one detail you bring into a rate conversation?`
+    },
+    {
+      day: 23,
+      topic: "Compare two fictional offers",
+      visual: "Two side-by-side offer cards labeled “Fictional example,” with the same rows for pay, loaded miles, deadhead, total miles, and pay per total mile before costs.",
+      caption: `Which of these fictional offers would you look at more closely?
+
+Offer A: $1,800 for 600 loaded miles plus 100 deadhead miles. That’s 700 total miles and about $2.57 per total mile.
+Offer B: $1,650 for 550 loaded miles plus 50 deadhead miles. That’s 600 total miles and $2.75 per total mile.
+
+Offer A pays more up front. Offer B pays more per total mile before costs. What would you need to know about the appointments, fuel, or where the truck ends up before you make the call?`
+    },
+    {
+      day: 26,
+      topic: "Feedback on a load review tool",
+      visual: "A paper-style sketch labeled “Concept mockup · In development,” showing the four possible fields.",
+      caption: `We’re sketching a load review tool for independent dispatchers. If you could put one detail at the top of the screen, what would it be?
+
+Total miles? Estimated fuel cost? Appointment windows? A list of details you still need from the broker?
+
+Tell us what you’d want to see first and how it would help you review the offer.`
+    },
+    {
+      day: 28,
+      topic: "Vote on next month’s topic",
+      visual: "A four-option vote card with large letters and short labels that match the caption.",
+      caption: `Help pick next month’s dispatch topic. Which would you like us to work through with an example?
+
+A. Deadhead and where the truck ends up
+B. Questions to ask about detention
+C. Comparing two offers before booking
+D. Preparing for a rate conversation
+
+Comment with A, B, C, or D. If there’s a specific question you want us to cover, add it to your vote.`
+    }
+  ];
+
+  const tasks = {
+    1: ["Prep", "Confirm the handle, check the profile and cover crops, and prepare the welcome graphic."],
+    3: ["Reply", "Welcome commenters and note the load-review problems they mention."],
+    4: ["Group research", "Review independent dispatch and trucking groups for recurring deadhead questions. Read each group’s rules."],
+    6: ["Reply", "Answer mileage questions and record any detail that needs a clearer explanation."],
+    7: ["Prep", "Build the “What do you check first?” graphic and start the before-booking checklist."],
+    9: ["Reply and review", "Note which details dispatchers check first and review the welcome post’s first seven days."],
+    10: ["Group research", "Look for recurring questions about appointments, equipment fit, and load confirmation."],
+    12: ["Reply and review", "Respond to checklist additions and review the deadhead post’s first seven days."],
+    13: ["Prep", "Check the landing-page example and make the concept label easy to read on a phone."],
+    15: ["Reply and review", "Answer questions about the sample and review the first seven days of Post 3."],
+    16: ["Group research", "Look for examples of incomplete load listings and record common themes."],
+    18: ["Reply and review", "Note the missing details people name and review the checklist’s first seven days."],
+    19: ["Prep", "Create the rate-conversation graphic and check the fictional example."],
+    21: ["Reply and review", "Respond to rate-conversation examples and review the sample-score post’s first seven days."],
+    22: ["Prep", "Verify the two-offer math and check the comparison graphic on mobile."],
+    24: ["Reply and review", "Record which details commenters want before deciding and review Post 6’s first seven days."],
+    25: ["Group research and prep", "Review load-review workflows discussed in dispatch groups and prepare the feedback graphic."],
+    27: ["Reply and review", "Group feedback into recurring needs and review Post 7’s first seven days."],
+    29: ["Reply and review", "Reply to comments and tally votes on Post 10."],
+    30: ["Review", "Collect Post 8’s seven-day results and compare reach, reactions, comments, and shares over the same seven-day window for Posts 1–8. Record preliminary results for Posts 9–10 and use the feedback and votes to pick a provisional topic for next month."]
+  };
+
+  const calendar = document.querySelector("#days");
+  const tracker = document.querySelector("#posts");
+  const template = document.querySelector("#post-template");
+  const saveStatus = document.querySelector("#save-status");
+  const storagePrefix = "profitlane-facebook-v1-post-";
+
+  function showSaveError() {
+    saveStatus.textContent = "Browser storage is unavailable. Edits may be lost when you close or refresh this page.";
+    saveStatus.hidden = false;
+  }
+
+  function readPost(key) {
+    try {
+      return JSON.parse(localStorage.getItem(key)) ?? {};
+    } catch {
+      showSaveError();
+      return {};
+    }
+  }
+
+  for (let day = 1; day <= 30; day++) {
+    const row = document.createElement("li");
+    const dayLabel = document.createElement("span");
+    dayLabel.className = "day-label";
+    dayLabel.textContent = `Day ${day}`;
+    const activity = document.createElement("div");
+    row.append(dayLabel, activity);
+    calendar.append(row);
+
+    const index = posts.findIndex(post => post.day === day);
+    if (index === -1) {
+      const [category, task] = tasks[day];
+      const title = document.createElement("strong");
+      title.textContent = category;
+      const description = document.createElement("div");
+      description.textContent = task;
+      activity.append(title, description);
+      continue;
+    }
+
+    const post = posts[index];
+    const number = index + 1;
+    const id = `post-${number}`;
+    const key = storagePrefix + number;
+    const saved = readPost(key);
+    const card = template.content.firstElementChild.cloneNode(true);
+    card.id = id;
+    card.querySelector("summary strong").textContent = post.topic;
+    card.querySelector("summary .meta").textContent = `Day ${day} · Post ${number}`;
+    card.querySelector(".visual span").textContent = post.visual;
+    const form = card.querySelector("form");
+    const fields = [...form.elements].filter(field => field.name);
+    const status = form.elements.namedItem("status");
+    for (const field of fields) {
+      const initial = field.name === "caption" ? post.caption : field.value;
+      field.value = typeof saved[field.name] === "string" ? saved[field.name] : initial;
+    }
+
+    row.classList.add("post-day");
+    const link = document.createElement("a");
+    link.href = `#${id}`;
+    link.textContent = `Post ${number} · ${post.topic}`;
+    const calendarMeta = document.createElement("span");
+    calendarMeta.className = "meta";
+    activity.append(link, calendarMeta);
+    tracker.append(card);
+
+    function updateSummary() {
+      card.querySelector(".badge").textContent = status.value;
+      const date = form.elements.namedItem("date").value;
+      const planned = date ? ` · ${new Date(date + "T00:00:00").toLocaleDateString()}` : "";
+      calendarMeta.textContent = status.value + planned;
+    }
+
+    form.addEventListener("submit", event => event.preventDefault());
+    form.addEventListener("input", () => {
+      updateSummary();
+      try {
+        const values = Object.fromEntries(fields.map(field => [field.name, field.value]));
+        localStorage.setItem(key, JSON.stringify(values));
+      } catch {
+        showSaveError();
+      }
+    });
+    updateSummary();
+  }
+
+  function revealLinkedPost() {
+    const card = document.getElementById(location.hash.slice(1));
+    if (card instanceof HTMLDetailsElement) {
+      card.open = true;
+      card.scrollIntoView();
+    }
+  }
+
+  calendar.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    if (link) document.getElementById(link.hash.slice(1)).open = true;
+  });
+  window.addEventListener("hashchange", revealLinkedPost);
+  revealLinkedPost();
+</script>
+</body>
+</html>

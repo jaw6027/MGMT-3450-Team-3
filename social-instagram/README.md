@@ -12,6 +12,7 @@ This classroom package gives Angel an Instagram launch plan and a working local 
 | Username options, bio, profile image guidance and marketing strategy | [Profile and strategy](profile-and-strategy.md) |
 | All 30 calendar days with hooks, captions, hashtags and CTAs | [Content calendar CSV](content-calendar.csv) |
 | First 10 scripts with individual illustrative cover photos | [Post scripts and photos](first-ten-posts.md) |
+| 15 interactive Story prompts with response options and a purpose for each | [Instagram Story concepts](story-concepts.md) |
 
 ## Open the tracker
 

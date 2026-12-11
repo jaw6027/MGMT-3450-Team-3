@@ -3,7 +3,7 @@
 
   const { calendar, categories } = window.instagramPlan;
   const model = window.instagramTracker;
-  const pageNames = ['overview', 'calendar', 'posts'];
+  const pageNames = ['overview', 'calendar', 'posts', 'research'];
   const launchDate = calendar[0].date;
   const planByDate = new Map(calendar.map(day => [day.date, day]));
   const number = new Intl.NumberFormat('en-US');
@@ -373,6 +373,7 @@
     selectedDate = launchDate;
     renderCalendar();
   });
+  window.initInstagramResearch({ byId, element, safeURL: model.safeURL, announce });
   window.addEventListener('hashchange', renderPage);
   renderPage();
 })();

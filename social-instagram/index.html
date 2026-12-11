@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="studio.css">
   <script src="calendar.js" defer></script>
   <script src="tracker-model.js" defer></script>
+  <script src="research.js" defer></script>
   <script src="studio.js" defer></script>
 </head>
 <body class="instagram-studio">
@@ -23,6 +24,7 @@
         <a href="#overview" aria-current="page">Overview</a>
         <a href="#calendar">Calendar</a>
         <a href="#posts">Posts</a>
+        <a href="#research">Research</a>
       </nav>
       <button class="button secondary" type="button" data-add>+ New post</button>
     </div>
@@ -102,6 +104,40 @@
         <p class="table-note" id="rate-note">Engagement = (likes + comments + shares) ÷ views × 100. A dash means the field is blank or the rate cannot be calculated.</p>
       </section>
     </section>
+    <section id="research" aria-labelledby="research-title" hidden>
+      <div class="intro">
+        <div><p class="kicker">Instagram · Audience research</p><h1 id="research-title">Competitor research</h1><p>Log what you observe and compare it with ProfitLane’s content plan.</p></div>
+        <button class="button" id="add-competitor" type="button">+ Add competitor</button>
+      </div>
+      <p id="research-storage" class="storage-alert" role="alert" hidden></p>
+      <div class="research-layout">
+        <section class="panel" aria-labelledby="competitor-list-title">
+          <div class="panel-head"><div><h2 id="competitor-list-title">Competitors</h2><p id="competitor-count"></p></div></div>
+          <div id="competitor-list"></div>
+        </section>
+        <section class="panel" aria-labelledby="comparison-title">
+          <div class="panel-head"><div><h2 id="comparison-title">Content comparison</h2><p>Use your observations to choose what ProfitLane can offer dispatchers.</p></div></div>
+          <label id="comparison-picker">Compare with<select id="comparison-competitor"></select></label>
+          <div class="comparison-grid">
+            <article class="comparison-row">
+              <h3>Content themes</h3>
+              <div><p class="comparison-label">Competitor observation</p><p id="comparison-themes"></p></div>
+              <div><p class="comparison-label">ProfitLane angle</p><p>Teach dispatch decisions with worked examples. Show how deadhead, fuel and appointments change the same fictional offer.</p></div>
+            </article>
+            <article class="comparison-row">
+              <h3>Posting frequency</h3>
+              <div><p class="comparison-label">Competitor observation</p><p id="comparison-frequency"></p></div>
+              <div><p class="comparison-label">ProfitLane angle</p><p>Plan about three feed posts a week. Use Stories between them to ask a specific dispatch question and follow up on the replies.</p></div>
+            </article>
+            <article class="comparison-row">
+              <h3>Notes and opportunities</h3>
+              <div><p class="comparison-label">Competitor observation</p><p id="comparison-notes"></p></div>
+              <div><p class="comparison-label">ProfitLane angle</p><p>Turn an unanswered question into a checklist or an Angel Q&amp;A. When showing the proposed load score, label it as a concept and show the inputs so the dispatcher can weigh them.</p></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
   </main>
   <footer class="layout footer">
     <span>Made for dispatchers by dispatchers.</span>
@@ -149,6 +185,31 @@
       <div class="dialog-actions">
         <button class="button outline" value="cancel" autofocus>Cancel</button>
         <button class="button danger" value="delete">Delete post</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="competitor-editor" aria-labelledby="competitor-editor-title">
+    <form id="competitor-form">
+      <div class="dialog-head"><h2 id="competitor-editor-title">Add competitor</h2><button type="button" class="button outline" id="close-competitor" aria-label="Close competitor editor">Close</button></div>
+      <div class="form-grid">
+        <label>Competitor name<input name="name" required maxlength="120" autofocus></label>
+        <label>Instagram handle<input name="handle" maxlength="31" placeholder="@handle" autocapitalize="off" spellcheck="false"></label>
+        <label class="full">Profile link<input name="url" type="url" maxlength="2048" placeholder="https://www.instagram.com/handle/"></label>
+        <label class="full">Content themes<textarea name="themes" rows="2" maxlength="1000" placeholder="e.g., driver Q&amp;As and route tips"></textarea></label>
+        <label class="full">Posting frequency<input name="frequency" maxlength="150" placeholder="e.g., 3 Reels in the past 2 weeks"></label>
+        <label class="full">Notes<textarea name="notes" rows="3" maxlength="4000" placeholder="e.g., a recurring question you could cover"></textarea></label>
+      </div>
+      <p id="competitor-error" role="alert" class="form-error" hidden></p>
+      <div class="dialog-actions"><button type="button" class="button outline" id="cancel-competitor">Cancel</button><button class="button secondary" type="submit">Save competitor</button></div>
+    </form>
+  </dialog>
+  <dialog id="competitor-delete" aria-labelledby="competitor-delete-title">
+    <form method="dialog">
+      <h2 id="competitor-delete-title">Delete competitor?</h2>
+      <p id="competitor-delete-name"></p>
+      <div class="dialog-actions">
+        <button class="button outline" value="cancel" autofocus>Cancel</button>
+        <button class="button danger" value="delete">Delete competitor</button>
       </div>
     </form>
   </dialog>

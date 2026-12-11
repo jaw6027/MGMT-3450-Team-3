@@ -34,6 +34,12 @@ Then open [http://127.0.0.1:8000/social-instagram/](http://127.0.0.1:8000/social
 4. Use **Download plan CSV** to open the reference calendar in a spreadsheet for a planning conversation. To change the shared starter plan, edit the rows or `LAUNCH_DATE` in [calendar.js](calendar.js), then run `node social-instagram/build-calendar.cjs` from the repository root to refresh the CSV. Existing browser records keep their edits. Update their schedule in the tracker.
 5. Keep the calendar and the first-ten script headers aligned if the launch dates or first-ten topics change.
 
+## Compare competitor content
+
+Open **Research** and select **Add competitor**. Enter a name and any observations you have. The handle, profile link, content themes, posting frequency and notes are optional. Include the observation period in the frequency field, such as “3 Reels in the past 2 weeks,” so it’s clear what you reviewed. Use **Edit** to update an observation or **Delete** to remove the record.
+
+Choose a competitor under **Content comparison** to see their recorded themes, frequency and notes alongside ways ProfitLane can differentiate its content. Records stay in this browser’s local storage. The tracker does not retrieve Instagram data. A profile link opens only when you select it.
+
 ## Track post performance
 
 Once Angel has an approved Instagram account, copy the public post URL manually and set the record to **Published**. At a consistent interval, such as seven days after posting, enter views, likes, comments and shares from the post’s Insights. Leave unknown fields blank and use 0 for a confirmed zero. Keep the observation date, saves, reach or watch time in Notes when helpful.

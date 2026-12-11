@@ -16,11 +16,13 @@ test('Instagram Studio browser workflow', async () => {
     const page = await browser.newPage();
     const errors = [];
     const failed = [];
+    const external = [];
     page.on('pageerror', error => errors.push(error.message));
     page.on('response', response => { if (response.status() >= 400) failed.push(response.url()); });
     page.setDefaultTimeout(5000);
     await page.route('**/*', async route => {
       const url = new URL(route.request().url());
+      if (url.origin !== origin) external.push(url.href);
       if (url.origin !== origin || !/^\/(?:brand|social-instagram)\/[a-z0-9.-]+$/.test(url.pathname)) {
         await route.abort();
         return;
@@ -98,14 +100,60 @@ test('Instagram Studio browser workflow', async () => {
     await page.reload();
     assert.equal(await updated.count(), 0);
 
+    await nav.getByRole('link', { name: 'Research' }).click();
+    await page.getByRole('heading', { name: 'Competitor research' }).waitFor();
+    await page.getByText('No competitors recorded yet.').waitFor();
+    await page.getByRole('button', { name: 'Add competitor' }).click();
+    const researchEditor = page.getByRole('dialog', { name: 'Add competitor' });
+    await researchEditor.getByLabel('Competitor name').fill('Dispatch test account');
+    await researchEditor.getByLabel('Instagram handle').fill('dispatch.test');
+    await researchEditor.getByLabel('Profile link').fill('javascript:alert(1)');
+    await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
+    await researchEditor.getByRole('alert').getByText('Enter an HTTP or HTTPS profile link.').waitFor();
+    await researchEditor.getByLabel('Profile link').fill('https://www.instagram.com/dispatch.test/');
+    await researchEditor.getByLabel('Content themes').fill('Rate call walkthroughs');
+    await researchEditor.getByLabel('Posting frequency').fill('2 Reels in 7 days');
+    await researchEditor.getByLabel('Notes').fill('Followers ask about empty miles.');
+    await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
+    const card = page.locator('.competitor-card').filter({ hasText: 'Dispatch test account' });
+    await card.waitFor();
+    assert.equal(await card.getByRole('link', { name: 'Open profile' }).getAttribute('href'), 'https://www.instagram.com/dispatch.test/');
+    assert.match(await card.textContent(), /@dispatch\.test/);
+    assert.equal(await page.locator('#comparison-themes').textContent(), 'Rate call walkthroughs');
+    assert.equal(await page.locator('#comparison-frequency').textContent(), '2 Reels in 7 days');
+    assert.equal(await page.locator('#comparison-notes').textContent(), 'Followers ask about empty miles.');
+    await page.getByRole('button', { name: 'Add competitor' }).click();
+    await researchEditor.getByLabel('Competitor name').fill('Owner-operator test account');
+    await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
+    assert.equal(await page.locator('#comparison-themes').textContent(), 'Not recorded.');
+    await page.locator('#comparison-competitor').selectOption({ label: 'Dispatch test account · @dispatch.test' });
+    assert.equal(await page.locator('#comparison-themes').textContent(), 'Rate call walkthroughs');
+    await card.getByRole('button', { name: 'Edit' }).click();
+    const researchEdit = page.getByRole('dialog', { name: 'Edit competitor' });
+    await researchEdit.getByLabel('Posting frequency').fill('1 Reel and 2 Stories in a week');
+    await researchEdit.getByRole('button', { name: 'Save competitor' }).click();
+    await page.reload();
+    assert.equal(await page.locator('#comparison-frequency').textContent(), '1 Reel and 2 Stories in a week');
+    await card.getByRole('button', { name: 'Delete' }).click();
+    const researchDelete = page.getByRole('dialog', { name: 'Delete competitor?' });
+    await researchDelete.getByRole('button', { name: 'Cancel' }).click();
+    assert.equal(await card.count(), 1);
+    await card.getByRole('button', { name: 'Delete' }).click();
+    await researchDelete.getByRole('button', { name: 'Delete competitor' }).click();
+    await card.waitFor({ state: 'detached' });
+    await page.reload();
+    assert.equal(await card.count(), 0);
+    await page.getByRole('heading', { name: 'Owner-operator test account' }).waitFor();
+
     await page.setViewportSize({ width: 375, height: 820 });
-    for (const tab of ['Overview', 'Calendar', 'Posts']) {
+    for (const tab of ['Overview', 'Calendar', 'Posts', 'Research']) {
       await nav.getByRole('link', { name: tab }).click();
       await page.locator('#' + tab.toLowerCase()).waitFor();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), tab + ' overflows the page');
     }
     assert.deepEqual(errors, []);
     assert.deepEqual(failed, []);
+    assert.deepEqual(external, []);
   } finally {
     await browser.close();
   }

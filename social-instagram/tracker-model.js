@@ -123,7 +123,7 @@
     return /^\d{4}-\d{2}$/.test(next) && !next.startsWith('0000') ? next : month;
   }
 
-  const model = { statuses, formats, metrics, storageKey, engagement, normalizePost, seedPosts, sortByDate, filterPosts, summarize, monthDays, moveMonth };
+  const model = { statuses, formats, metrics, storageKey, safeURL, engagement, normalizePost, seedPosts, sortByDate, filterPosts, summarize, monthDays, moveMonth };
   if (typeof module === 'object' && module.exports) module.exports = model;
   else window.instagramTracker = model;
 })();

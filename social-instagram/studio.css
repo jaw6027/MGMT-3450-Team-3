@@ -106,12 +106,27 @@ fieldset { padding: 9px 12px; border: 1px solid var(--line); border-radius: 5px;
 legend { font-weight: 700; }
 .form-note, .form-error { margin: 5px 0 0; font-size: .85rem; }
 .form-error, .storage-alert { color: var(--color-error); }
+.research-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); gap: 18px; align-items: start; }
+.competitor-card { padding: 14px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.competitor-card:last-child { padding-bottom: 0; }
+.competitor-card h3, .comparison-row h3 { font-size: 1.25rem; }
+.competitor-identity, .competitor-actions { display: flex; flex-wrap: wrap; gap: 5px 12px; font-size: .87rem; }
+.competitor-identity { margin-top: 4px; color: var(--muted-ink); }
+.competitor-observations { margin: 8px 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 10px; font-size: .88rem; }
+.competitor-observations dt { font-weight: 700; }
+.competitor-observations dd { margin: 0; white-space: pre-wrap; }
+.comparison-grid { margin-top: 14px; }
+.comparison-row { border-top: 1px solid var(--line); padding: 12px 0 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; overflow-wrap: anywhere; }
+.comparison-row h3 { grid-column: 1 / -1; }
+.comparison-row p { font-size: .89rem; margin: 0 0 4px; white-space: pre-wrap; }
+.comparison-row .comparison-label { font-size: .78rem; font-weight: 700; color: var(--muted-ink); }
+.comparison-row > :last-child { border-left: 3px solid var(--color-accent); padding-left: 9px; }
 .footer { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-block: 17px 28px; border-top: 1px solid var(--line); font-size: .86rem; }
 .footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 860px) {
   .layout { width: calc(100% - 36px); }
-  .calendar-layout { grid-template-columns: 1fr; }
+  .calendar-layout, .research-layout { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
   .layout { width: calc(100% - 24px); }

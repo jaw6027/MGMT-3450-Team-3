@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProfitLane Instagram Studio</title>
+  <link rel="icon" href="../brand/logo-icon.svg">
+  <link rel="stylesheet" href="../brand/brand.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="calendar.js" defer></script>
+  <script src="tracker-model.js" defer></script>
+  <script src="studio.js" defer></script>
+</head>
+<body class="instagram-studio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="layout top-inner">
+      <a href="#overview" class="identity" aria-label="ProfitLane Instagram Studio home">
+        <img src="../brand/logo-icon.svg" alt="" width="40" height="40">
+        <span>ProfitLane <small>Instagram Studio</small></span>
+      </a>
+      <nav class="studio-nav" aria-label="Studio">
+        <a href="#overview" aria-current="page">Overview</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#posts">Posts</a>
+      </nav>
+      <button class="button secondary" type="button" data-add>+ New post</button>
+    </div>
+  </header>
+  <main class="layout main-content" id="main">
+    <p id="storage-alert" class="storage-alert" role="alert" hidden>Browser storage is unavailable. Changes will last only until you close or reload this page.</p>
+    <p id="announcement" class="visually-hidden" role="status"></p>
+    <section id="overview" aria-labelledby="overview-title">
+      <div class="intro">
+        <div>
+          <p class="kicker">Instagram · Launch workspace</p>
+          <h1 id="overview-title">Content overview</h1>
+          <p>Plan your posts, organize drafts, and review performance.</p>
+        </div>
+        <div class="intro-note"><span>Demo workspace</span><p>Sample results are fictional. Edits stay in this browser.</p></div>
+      </div>
+      <div id="stats" class="stats" aria-label="Summary statistics"></div>
+      <div class="overview-grid">
+        <section class="panel" aria-labelledby="pipeline-title">
+          <div class="panel-head"><div><h2 id="pipeline-title">Post pipeline</h2><p>Posts by workflow status</p></div><a href="#posts">View posts</a></div>
+          <div id="status-chart"></div>
+        </section>
+        <section class="panel" aria-labelledby="views-title">
+          <div class="panel-head"><div><h2 id="views-title">Views by post</h2><p>Top five published posts with views entered</p></div></div>
+          <div id="views-chart"></div>
+        </section>
+      </div>
+      <section class="panel schedule-panel" aria-labelledby="schedule-title">
+        <div class="panel-head"><div><h2 id="schedule-title">Scheduled work</h2><p>Earliest dated drafts and ready posts</p></div><a href="#calendar">Open calendar</a></div>
+        <div id="schedule"></div>
+      </section>
+    </section>
+    <section id="calendar" aria-labelledby="calendar-title" hidden>
+      <div class="intro">
+        <div><p class="kicker">Instagram · Launch planner</p><h1 id="calendar-title">Content calendar</h1><p>View the 30-day reference plan alongside your editable schedule.</p></div>
+        <a class="button outline" href="content-calendar.csv" download>Download plan CSV</a>
+      </div>
+      <div class="calendar-layout">
+        <section class="panel calendar-panel" aria-labelledby="month-label">
+          <div class="panel-head calendar-head">
+            <h2 id="month-label" aria-live="polite"></h2>
+            <div class="month-actions">
+              <button type="button" class="button outline" id="month-prev" aria-label="Previous month">‹</button>
+              <button type="button" class="button outline" id="month-launch">Launch month</button>
+              <button type="button" class="button outline" id="month-next" aria-label="Next month">›</button>
+            </div>
+          </div>
+          <div class="weekdays" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          <div id="month-grid" class="month-grid"></div>
+          <p class="calendar-key"><span class="marker" aria-hidden="true"></span> Reference activity <span aria-hidden="true">·</span> Post counts are from your tracker.</p>
+        </section>
+        <section class="panel day-panel" aria-labelledby="day-label">
+          <div class="panel-head"><h2 id="day-label"></h2></div>
+          <div id="day-detail"></div>
+        </section>
+      </div>
+    </section>
+    <section id="posts" aria-labelledby="posts-title" hidden>
+      <div class="intro">
+        <div><p class="kicker">Instagram · Post management</p><h1 id="posts-title">Post tracker</h1><p>Search drafts, update the schedule, and record Instagram Insights manually.</p></div>
+        <button class="button" data-add type="button">+ New post</button>
+      </div>
+      <section class="panel" aria-label="Post list">
+        <div class="filters">
+          <label>Search posts<input id="search" type="search" placeholder="Title, description, notes…"></label>
+          <label>Status<select id="status-filter"><option value="">All statuses</option></select></label>
+          <label>Category<select id="category-filter"><option value="">All categories</option></select></label>
+          <button class="button outline" id="clear-filters" type="button">Clear filters</button>
+        </div>
+        <p class="table-note" id="post-count" role="status"></p>
+        <div class="table-scroll" role="region" aria-label="Instagram posts" tabindex="0">
+          <table aria-describedby="rate-note">
+            <thead><tr><th scope="col">Post</th><th scope="col">Date</th><th scope="col">Category</th><th scope="col">Status</th><th scope="col">Views</th><th scope="col">Likes</th><th scope="col">Comments</th><th scope="col">Shares</th><th scope="col">Engagement</th><th scope="col">Actions</th></tr></thead>
+            <tbody id="post-rows"></tbody>
+          </table>
+        </div>
+        <p class="table-note" id="rate-note">Engagement = (likes + comments + shares) ÷ views × 100. A dash means the field is blank or the rate cannot be calculated.</p>
+      </section>
+    </section>
+  </main>
+  <footer class="layout footer">
+    <span>Made for dispatchers by dispatchers.</span>
+    <nav aria-label="Instagram playbook">
+      <a href="profile-and-strategy.md">Profile &amp; strategy</a>
+      <a href="first-ten-posts.md">First 10 posts</a>
+      <a href="README.md">Help</a>
+    </nav>
+  </footer>
+  <dialog id="post-editor" aria-labelledby="editor-title">
+    <form id="post-form">
+      <div class="dialog-head"><h2 id="editor-title">New post</h2><button type="button" class="button outline" id="close-editor" aria-label="Close editor">Close</button></div>
+      <div class="form-grid">
+        <label class="full">Post title<input name="title" required maxlength="120" autofocus></label>
+        <label class="full">Description<textarea name="description" rows="2" maxlength="4000"></textarea></label>
+        <label>Planned posting date<input type="date" name="date" min="0001-01-01" max="9999-12-31"></label>
+        <label>Format<select name="format"><option>Reel</option><option>Carousel</option><option>Story</option><option>Photo</option></select></label>
+        <label>Category<select name="category"></select></label>
+        <label>Status<select name="status"></select></label>
+        <label class="full">Post URL<input type="url" name="url" placeholder="https://www.instagram.com/…" maxlength="2048"></label>
+      </div>
+      <fieldset>
+        <legend>Performance</legend>
+        <p class="form-note">Leave unknown metrics blank. Enter 0 for an observed zero.</p>
+        <div class="metric-inputs">
+          <label>Views<input type="number" id="views" name="views" min="0" max="1000000000" step="1"></label>
+          <label>Likes<input type="number" id="likes" name="likes" min="0" max="1000000000" step="1"></label>
+          <label>Comments<input type="number" id="comments" name="comments" min="0" max="1000000000" step="1"></label>
+          <label>Shares<input type="number" id="shares" name="shares" min="0" max="1000000000" step="1"></label>
+        </div>
+        <p class="form-note">Engagement <output id="editor-rate" for="views likes comments shares">—</output></p>
+      </fieldset>
+      <div class="form-grid">
+        <label class="full">Notes<textarea name="notes" rows="2" maxlength="4000"></textarea></label>
+        <label class="full">Next steps<textarea name="next" rows="2" maxlength="4000"></textarea></label>
+      </div>
+      <p id="form-error" role="alert" class="form-error" hidden></p>
+      <div class="dialog-actions"><button type="button" class="button outline" id="cancel-editor">Cancel</button><button class="button secondary" type="submit">Save post</button></div>
+    </form>
+  </dialog>
+  <dialog id="delete-dialog" aria-labelledby="delete-title">
+    <form method="dialog">
+      <h2 id="delete-title">Delete post?</h2>
+      <p id="delete-name"></p>
+      <div class="dialog-actions">
+        <button class="button outline" value="cancel" autofocus>Cancel</button>
+        <button class="button danger" value="delete">Delete post</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript><p class="layout">Enable JavaScript to use the tracker. The CSV, post scripts, and strategy are available from the repository.</p></noscript>
+</body>
+</html>

@@ -8,7 +8,24 @@ const scoreError = document.querySelector('#score-input-error');
 const scoreAnnouncement = document.querySelector('#score-announcement');
 const summaryScore = document.querySelector('#summary-score');
 const summaryPerMile = document.querySelector('#summary-per-mile');
+const otherCosts = document.querySelector('#other-costs');
+const costEstimate = document.querySelector('#cost-estimate');
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+
+function updateCostEstimate(afterFuel, miles) {
+  const validCosts = otherCosts.validity.valid;
+  otherCosts.setAttribute('aria-invalid', String(!validCosts));
+  let message = 'Enter costs to estimate what’s left after expenses.';
+  if (!validCosts) {
+    message = otherCosts.validationMessage;
+  } else if (otherCosts.value !== '' && miles === undefined) {
+    message = 'Enter valid load details to estimate what’s left.';
+  } else if (otherCosts.value !== '') {
+    const remainder = afterFuel - otherCosts.valueAsNumber;
+    message = `Estimated remainder after fuel and entered costs: ${dollars.format(remainder)} for the load (${dollars.format(remainder / miles)}/mi).`;
+  }
+  if (costEstimate.textContent !== message) costEstimate.textContent = message;
+}
 
 function updateScore(announce = false) {
   const invalidInput = scoreInputs.find(input => !input.validity.valid);
@@ -28,6 +45,7 @@ function updateScore(announce = false) {
     scoreExplanation.textContent = 'Enter valid values to see a sample score.';
     summaryScore.textContent = '—';
     summaryPerMile.textContent = 'Check the inputs below';
+    updateCostEstimate();
     if (announce) scoreAnnouncement.textContent = scoreError.textContent;
     return;
   }
@@ -36,7 +54,8 @@ function updateScore(announce = false) {
   const values = Object.fromEntries(new FormData(scoreForm));
   const total = Number(values.miles) + Number(values.deadhead);
   const fuel = total / 6.5 * Number(values.diesel);
-  const perMile = (Number(values.payment) - fuel) / total;
+  const afterFuel = Number(values.payment) - fuel;
+  const perMile = afterFuel / total;
   const score = Math.max(1, Math.min(100, Math.round(perMile / 3 * 99 + 1)));
 
   document.querySelector('#score').textContent = String(score);
@@ -50,6 +69,7 @@ function updateScore(announce = false) {
   scoreExplanation.textContent = perMile < 0
     ? `Estimated fuel costs ${amount} more per total mile than this offer pays.`
     : `This offer leaves ${amount} per total mile after estimated fuel and before other costs.`;
+  updateCostEstimate(afterFuel, total);
   if (announce) scoreAnnouncement.textContent = `Sample score ${score} out of 100. ${scoreExplanation.textContent}`;
 }
 
@@ -59,12 +79,17 @@ scoreForm.addEventListener('submit', event => {
   event.preventDefault();
   updateScore(true);
 });
-scoreForm.addEventListener('reset', () => setTimeout(() => updateScore(true), 0));
+scoreForm.addEventListener('reset', () => {
+  otherCosts.value = '';
+  setTimeout(() => updateScore(true), 0);
+});
+otherCosts.addEventListener('input', () => updateScore());
 document.querySelector('#remove-empty-miles').addEventListener('click', () => {
   scoreForm.elements.deadhead.value = '0';
   updateScore(true);
 });
 scoreForm.querySelector('fieldset').disabled = false;
+otherCosts.disabled = false;
 updateScore();
 
 const signup = document.querySelector('#signup-form');

@@ -301,6 +301,7 @@
 
 .demo-inputs,
 .demo-result { padding: clamp(20px, 3vw, 36px); }
+.demo-entry { min-width: 0; }
 
 .demo-inputs fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
 .demo-inputs legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
@@ -384,6 +385,13 @@
 }
 
 .result-facts dd { margin: 0; font-weight: 700; }
+
+.cost-check { margin-top: 14px; border-top: 1px solid #f7f5f040; }
+.cost-check summary { min-height: 44px; padding-block: 9px; cursor: pointer; font-weight: 700; }
+.cost-check summary:focus-visible, .cost-check input:focus-visible { outline-color: var(--color-accent); }
+.cost-check p { margin: 8px 0 12px; font-size: 15px; }
+.cost-check input[aria-invalid="true"] { border: 2px solid var(--color-error); }
+#cost-estimate { margin-bottom: 0; font-weight: 700; }
 
 .method { border-bottom: 1px solid var(--line); padding-block: 14px; }
 .method summary { padding-block: 4px; font-weight: 700; cursor: pointer; }
@@ -540,7 +548,7 @@
   .demo-summary p { margin: 0; }
   .demo-summary-score strong { margin-left: 4px; }
   .demo-result-link { display: inline-flex; align-items: center; min-height: 44px; }
-  .demo-result { border-radius: 0 0 7px 7px; scroll-margin-top: 88px; }
+  .demo-result { border-radius: 0 0 7px 7px; scroll-margin-top: 12px; }
   .demo-inputs input, .demo-inputs button { scroll-margin-top: 88px; }
   .demo-inputs .cta-row { gap: 8px 16px; }
   .demo-inputs .reset { padding-inline: 8px; }

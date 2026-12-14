@@ -6,6 +6,8 @@ The signup demo validates a sample email, clears the form, and shows a confirmat
 
 The calculator demonstrates an unvalidated fairness score with sample data. It recalculates as visitors edit payment, loaded miles, empty miles to pickup or diesel price, and hides the result while any field is invalid. Payment accepts cents. The formula uses 6.5 mpg and a $3 sample scale. It rounds `(after-fuel dollars per total mile / 3) × 99 + 1` and limits the score to 1–100. This is the same scoring formula as the original demo. The tracker link opens the existing TikTok content workspace.
 
+The optional cost check subtracts entered non-fuel costs from the load’s estimated after-fuel amount. It shows the remainder for the load and per total mile without affecting the score. Blank or invalid optional costs leave the original score and fuel estimates available.
+
 Colors, default logo and font families come from `../brand/brand-kit.md` and `../brand/brand.css`. Fonts are self-hosted under `fonts/`, with their SIL Open Font Licenses. The landing page makes no third-party requests. The hero reuses the freight photograph from the Instagram launch package.
 
 The original project request and signup decision are preserved in [LANDING-PAGE-PROMPT.md](LANDING-PAGE-PROMPT.md).

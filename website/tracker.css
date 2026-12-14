@@ -38,7 +38,9 @@ button,input,select,textarea{font:inherit;color:inherit}button,.file-label{curso
   font-weight: 700;
 }
 
-.workspace-intro { max-width: 70ch; }
+.workspace-intro { max-width: 70ch; margin-bottom: 16px; }
+.workspace-intro p { margin-bottom: 0; }
+.workspace-start-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 
 @media (max-width: 800px) {
   .topbar { min-height: 55px; }

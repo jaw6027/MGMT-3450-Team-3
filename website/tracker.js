@@ -62,14 +62,49 @@ function renderOverview(){
 function filtered(){const q=$('#search').value.trim().toLowerCase(),s=$('#status-filter').value,c=$('#category-filter').value,from=$('#date-from').value,to=$('#date-to').value;return posts.filter(p=>(!q||[p.title,p.description,p.notes,p.caption,p.hook,p.hashtags].join(' ').toLowerCase().includes(q))&&(!s||p.status===s)&&(!c||p.category===c)&&(!from||p.date>=from)&&(!to||p.date<=to)).sort((a,b)=>a.date.localeCompare(b.date)||a.title.localeCompare(b.title));}
 function renderTable(){
  const list=filtered();$('#result-count').textContent=`${list.length} of ${posts.length} posts · chronological order`;
- $('#post-rows').innerHTML=list.length?list.map(p=>`<tr><td><strong>${escape(p.title)}</strong><p>${escape(p.description)}</p>${p.notes?`<details><summary>Notes & next steps</summary><p>${escape(p.notes)}</p></details>`:''}${p.url?`<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">Open video ↗</a>`:'<small>No video URL</small>'}</td><td>${escape(dateLabel(p.date))}</td><td>${escape(p.category)}</td><td>${badge(p.status)}</td>${metrics.map(k=>`<td>${p[k]===null?'—':fmt(p[k])}</td>`).join('')}<td>${rateText(p)}</td><td><button data-edit="${escape(p.id)}" aria-label="Edit ${escape(p.title)}">Edit</button><button class="danger" data-delete="${escape(p.id)}" aria-label="Delete ${escape(p.title)}">Delete</button></td></tr>`).join(''):'<tr><td colspan="10">No matching posts. Clear filters or add a new idea.</td></tr>';
+ const cell = (label, value) => `<td role="cell"><span class="post-cell-label" aria-hidden="true">${label}</span>${value}</td>`;
+ $('#post-rows').innerHTML = list.length ? list.map(p => `
+  <tr role="row">
+   <td class="post-title-cell" role="cell">
+    <strong>${escape(p.title)}</strong><p>${escape(p.description)}</p>
+    ${p.notes ? `<details><summary>Notes & next steps</summary><p>${escape(p.notes)}</p></details>` : ''}
+    ${p.url ? `<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">Open video ↗</a>` : '<small>No video URL</small>'}
+   </td>
+   ${cell('Planned date', escape(dateLabel(p.date)))}
+   ${cell('Category', escape(p.category))}
+   ${cell('Status', badge(p.status))}
+   ${metrics.map(key => cell(key, p[key] === null ? '—' : fmt(p[key]))).join('')}
+   ${cell('Engagement', rateText(p))}
+   <td class="post-actions" role="cell">
+    <button data-edit="${escape(p.id)}" aria-label="Edit ${escape(p.title)}">Edit</button>
+    <button class="danger" data-delete="${escape(p.id)}" aria-label="Delete ${escape(p.title)}">Delete</button>
+   </td>
+  </tr>`).join('') : '<tr role="row"><td role="cell" colspan="10">No matching posts. Clear filters or add a new idea.</td></tr>';
 }
 function isoDate(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
 function renderCalendar(){
  $('#month-title').textContent=month.toLocaleDateString('en-US',{month:'long',year:'numeric'});
  const offset=(month.getDay()+6)%7,start=new Date(month.getFullYear(),month.getMonth(),1-offset);
- let cells='';for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const key=isoDate(d),dayPosts=posts.filter(p=>p.date===key),prompts=window.PROFITLANE_CONTENT.calendar.filter(p=>p.date===key&&p.activity!=='Publish');cells+=`<div class="day-cell ${d.getMonth()!==month.getMonth()?'outside':''}" aria-label="${dateLabel(key)}"><span class="day-number">${d.getDate()}</span>${dayPosts.map(p=>`<button class="calendar-post" data-edit="${escape(p.id)}">● ${escape(p.title)}<br>${escape(p.status)}</button>`).join('')}${prompts.map(p=>`<button class="calendar-prompt" data-prompt="${p.day}">○ ${escape(p.activity)}<br>${escape(p.title)}</button>`).join('')}</div>`;}
- $('#calendar-grid').innerHTML=cells;
+ let cells = '';
+ let hasEntries = false;
+ for (let i = 0; i < 42; i++) {
+  const date = new Date(start);
+  date.setDate(start.getDate() + i);
+  const key = isoDate(date);
+  const label = dateLabel(key);
+  const dayPosts = posts.filter(post => post.date === key);
+  const prompts = window.PROFITLANE_CONTENT.calendar.filter(post => post.date === key && post.activity !== 'Publish');
+  const hasDayEntries = Boolean(dayPosts.length || prompts.length);
+  hasEntries ||= hasDayEntries;
+  cells += `<div class="day-cell${date.getMonth() !== month.getMonth() ? ' outside' : ''}${hasDayEntries ? '' : ' empty-day'}">
+   <span class="day-number">${date.getDate()}</span>
+   <span class="calendar-date">${label}</span>
+   ${dayPosts.map(post => `<button class="calendar-post" data-edit="${escape(post.id)}" aria-label="Edit ${escape(post.title)}, ${label}, ${escape(post.status)}">● ${escape(post.title)}<br>${escape(post.status)}</button>`).join('')}
+   ${prompts.map(prompt => `<button class="calendar-prompt" data-prompt="${prompt.day}" aria-label="${escape(prompt.activity)}, ${escape(prompt.title)}, ${label}">○ ${escape(prompt.activity)}<br>${escape(prompt.title)}</button>`).join('')}
+  </div>`;
+ }
+ $('#calendar-grid').innerHTML = cells;
+ $('.calendar-empty').hidden = hasEntries;
 }
 function render(){renderOverview();renderTable();renderCalendar();}
 function openEditor(id){

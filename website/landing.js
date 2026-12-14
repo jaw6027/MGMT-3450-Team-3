@@ -6,6 +6,8 @@ const scoreDetails = document.querySelector('#score-details');
 const scoreExplanation = document.querySelector('#score-explanation');
 const scoreError = document.querySelector('#score-input-error');
 const scoreAnnouncement = document.querySelector('#score-announcement');
+const summaryScore = document.querySelector('#summary-score');
+const summaryPerMile = document.querySelector('#summary-per-mile');
 const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
 
 function updateScore(announce = false) {
@@ -24,6 +26,8 @@ function updateScore(announce = false) {
   if (invalidInput) {
     scoreError.textContent = `${invalidInput.labels[0].textContent.trim()}. ${invalidInput.validationMessage}`;
     scoreExplanation.textContent = 'Enter valid values to see a sample score.';
+    summaryScore.textContent = '—';
+    summaryPerMile.textContent = 'Check the inputs below';
     if (announce) scoreAnnouncement.textContent = scoreError.textContent;
     return;
   }
@@ -40,6 +44,8 @@ function updateScore(announce = false) {
   document.querySelector('#total-miles').textContent = `${total.toLocaleString('en-US')} mi`;
   document.querySelector('#fuel').textContent = dollars.format(fuel);
   document.querySelector('#per-mile').textContent = dollars.format(perMile);
+  summaryScore.textContent = `${score} / 100`;
+  summaryPerMile.textContent = `${dollars.format(perMile)}/mi after fuel`;
   const amount = dollars.format(Math.abs(perMile));
   scoreExplanation.textContent = perMile < 0
     ? `Estimated fuel costs ${amount} more per total mile than this offer pays.`

@@ -97,21 +97,27 @@
         <p>The demo score shows how much of the offer is left per mile after estimated fuel. It uses the load payment, loaded miles, empty miles to pickup and diesel price. Higher scores mean more money left per mile on this sample scale.</p>
       </div>
       <div class="demo-grid">
+        <div class="demo-summary">
+          <div>
+            <p class="demo-summary-score">Sample score <strong id="summary-score">71 / 100</strong></p>
+            <p id="summary-per-mile">$2.11/mi after fuel</p>
+          </div>
+          <a class="text-link demo-result-link" href="#demo-result">See result <span class="arrow arrow-down" aria-hidden="true"></span></a>
+        </div>
         <form id="score-form" class="demo-inputs">
           <fieldset disabled>
             <legend>Sample load details</legend>
             <p class="demo-instructions">Start with the prefilled offer. Select “Try zero empty miles” to see what changes with a closer pickup, or edit any field. Reset restores the original example.</p>
             <div class="input-grid">
-              <label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="0.01" value="1800" required></label>
-              <label>Loaded miles<input name="miles" type="number" min="1" max="10000" step="1" value="600" required></label>
-              <label>Empty miles to pickup<input name="deadhead" type="number" min="0" max="10000" step="1" value="60" required></label>
-              <label>Diesel ($ / gallon)<input name="diesel" type="number" min="0" max="20" step="0.01" value="4" required></label>
+              <label>Load payment ($)<input name="payment" type="number" inputmode="decimal" min="0" max="100000" step="0.01" value="1800" required></label>
+              <label>Loaded miles<input name="miles" type="number" inputmode="numeric" min="1" max="10000" step="1" value="600" required></label>
+              <label>Empty miles to pickup<input name="deadhead" type="number" inputmode="numeric" min="0" max="10000" step="1" value="60" required></label>
+              <label>Diesel ($ / gallon)<input name="diesel" type="number" inputmode="decimal" min="0" max="20" step="0.01" value="4" required></label>
             </div>
             <p class="demo-error" id="score-input-error" hidden></p>
             <div class="cta-row">
               <button class="action" type="button" id="remove-empty-miles">Try zero empty miles</button>
               <button class="reset" type="reset">Reset example</button>
-              <a class="text-link demo-result-link" href="#demo-result">See result <span class="arrow arrow-down" aria-hidden="true"></span></a>
             </div>
           </fieldset>
           <p class="fine">Fuel use assumes 6.5 miles per gallon across all miles.</p>

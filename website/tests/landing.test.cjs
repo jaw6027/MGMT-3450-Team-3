@@ -117,7 +117,7 @@ const pass = name => console.log('PASS', name);
   pass('Signup validates email, confirms preview, clears fields, sends no request and saves no data');
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.screenshot({path:path.join(artifacts,'landing-desktop.png'),fullPage:true});
-  for (const width of [320, 390, 768, 1024, 1440]) {
+  for (const width of [320, 375, 768, 1024, 1440]) {
     await page.setViewportSize({width, height:900});
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
   }
@@ -125,13 +125,18 @@ const pass = name => console.log('PASS', name);
   await page.setViewportSize({width:320,height:568});
   const primaryBounds = await primaryTrackerLink.boundingBox();
   assert(primaryBounds.y >= 0 && primaryBounds.y + primaryBounds.height <= 568);
-  await page.setViewportSize({width:390,height:844});
+  await page.setViewportSize({width:375,height:812});
   await page.screenshot({path:path.join(artifacts,'landing-mobile.png'),fullPage:true});
   pass('No horizontal overflow at five widths and the primary CTA fits a 320×568 first viewport');
+  await page.locator('[name=deadhead]').fill('60');
+  assert.equal(await page.locator('#summary-score').innerText(), '71 / 100');
+  await page.getByRole('button', {name:'Try zero empty miles'}).click();
+  assert.equal(await page.locator('#summary-score').innerText(), '80 / 100');
+  assert.equal(await page.locator('#summary-per-mile').innerText(), '$2.38/mi after fuel');
   await page.getByRole('link', {name:'See result'}).click();
   assert.equal(await page.evaluate(() => document.activeElement.id), 'demo-result');
   assert.equal(new URL(page.url()).hash, '#demo-result');
-  pass('Mobile result link takes keyboard focus to the updated score');
+  pass('Mobile score summary updates with the inputs and links to the full result');
   await mainNav.getByRole('link', {name:'Content tracker'}).click();
   assert.equal(new URL(page.url()).pathname, '/website/tracker.html');
   const trackerNav = page.getByRole('navigation', {name:'ProfitLane website'});

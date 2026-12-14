@@ -12,6 +12,8 @@ The original project request and signup decision are preserved in [LANDING-PAGE-
 
 Run `node website/tests/landing.test.cjs` from the repository root with Playwright and Chromium available. This checks calculator behavior, signup privacy, local assets, mobile layout and the tracker link. Screenshots are written to ignored `tests/artifacts/`.
 
+On phones, the calculator keeps the sample score and after-fuel amount in view above the form. The tracker calendar displays a dated agenda on phones, and the post library displays cards whenever its container is too narrow for the table. Browser captures from the responsive review are in `tests/screenshots/`.
+
 The existing content studio is now at [tracker.html](tracker.html). Its storage key and origin remain unchanged, so existing browser data stays available at the same host/port. The standalone HTML and ZIP remain content tracker downloads. `build-standalone.py` now reads `tracker.html`, so rebuilding the download cannot accidentally package the landing page.
 
 ---

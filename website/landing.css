@@ -305,7 +305,7 @@
 .demo-inputs fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
 .demo-inputs legend { padding: 0; margin-bottom: 8px; font-weight: 700; }
 .demo-instructions { max-width: 47ch; }
-.demo-result-link { display: none; }
+.demo-summary { display: none; }
 
 .input-grid {
   display: grid;
@@ -491,8 +491,33 @@
   .problem, .section-heading, .steps { gap: 16px; }
   .problem > div:last-child { padding-top: 0; }
   .section-heading { margin-bottom: 24px; }
-  .demo-result-link { display: inline-block; }
   .signup-grid { gap: 12px; padding-block: 48px; }
+
+  .masthead nav a, .demo-navigation a { min-height: 44px; }
+  .demo-grid { overflow: visible; }
+  .demo-summary {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 12px;
+    padding: 8px 14px;
+    border-bottom: 1px solid var(--line);
+    border-radius: 7px 7px 0 0;
+    background: var(--color-background);
+    font-size: 15px;
+  }
+  .demo-summary p { margin: 0; }
+  .demo-summary-score strong { margin-left: 4px; }
+  .demo-result-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .demo-result { border-radius: 0 0 7px 7px; scroll-margin-top: 88px; }
+  .demo-inputs input, .demo-inputs button { scroll-margin-top: 88px; }
+  .demo-inputs .cta-row { gap: 8px 16px; }
+  .demo-inputs .reset { padding-inline: 8px; }
+  .method summary { min-height: 44px; padding-block: 8px; }
 }
 
 @media (max-width: 400px) {

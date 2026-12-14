@@ -40,7 +40,38 @@ async function main(){
  page.once('dialog',d=>d.dismiss());await importFile(backupFile);assert.equal(await page.locator('#post-rows tr').count(),16);page.once('dialog',d=>d.accept());await importFile(backupFile);assert.equal(await page.locator('#post-rows tr').count(),17);await page.reload();assert.equal(await page.locator('#post-rows tr').count(),17);check('Import validation rejects invalid dates/unsafe links; cancellation and backup restoration work');
  page.once('dialog',d=>d.dismiss());await page.locator('#reset-demo').click();assert.equal(await page.locator('#post-rows tr').count(),17);page.once('dialog',d=>d.accept());await page.locator('#reset-demo').click();assert.equal(await page.locator('#post-rows tr').count(),16);check('Reset requires confirmation and restores fictional samples');
  await page.locator('#add-post').click();await page.keyboard.press('Escape');assert(!(await page.locator('#post-dialog').isVisible()));assert.equal(await page.locator('#add-post').evaluate(el=>el===document.activeElement),true);check('Keyboard Escape closes modal and restores focus');
- await page.setViewportSize({width:390,height:844});for(const view of ['overview','calendar','posts','playbook']){await page.locator(`[data-view="${view}"]`).click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Overflow on ${view}`);}await page.locator('[data-view="overview"]').click();await page.screenshot({path:path.join(artifacts,'overview-mobile.png'),fullPage:true});check('All four views fit a 390px mobile viewport');await page.locator('[data-view="playbook"]').click();await page.locator('#scripts summary').first().click();await page.locator('#scripts .script-beat').first().scrollIntoViewIfNeeded();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.locator('#scripts .script-beat').first().screenshot({path:path.join(artifacts,'filming-script-mobile.png')});
+ for (const width of [1440, 768, 375]) {
+  await page.setViewportSize({width,height:900});
+  for (const view of ['overview','calendar','posts','playbook']) {
+   await page.locator(`[data-view="${view}"]`).click();
+   await page.locator(`#${view}-view`).waitFor();
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Overflow on ${view} at ${width}px`);
+  }
+  await page.locator('[data-view="posts"]').click();
+  await page.locator('.table-wrap').waitFor();
+  assert(await page.locator('.table-wrap').evaluate(el => el.scrollWidth <= el.clientWidth));
+  assert.equal(await page.locator('#post-rows tr').first().evaluate(el => getComputedStyle(el).display), width === 1440 ? 'table-row' : 'grid');
+ }
+ check('All tracker views fit 375, 768 and 1440px; narrow post cards and the desktop table need no sideways scrolling');
+ const firstEdit = page.locator('#post-rows [data-edit]').first();
+ const editBounds = await firstEdit.boundingBox();
+ assert(editBounds.x >= 0 && editBounds.x + editBounds.width <= 375 && editBounds.height >= 44);
+ await firstEdit.click();
+ assert(await page.locator('#post-dialog').isVisible());
+ await page.getByRole('button',{name:'Close post editor'}).click();
+ await page.locator('[data-view="calendar"]').click();
+ assert(await page.locator('.calendar-date').filter({visible:true}).first().isVisible());
+ assert(await page.locator('.calendar-scroll').evaluate(el => el.scrollWidth <= el.clientWidth));
+ await page.locator('.calendar-post').first().click();
+ assert(await page.locator('#post-dialog').isVisible());
+ await page.getByRole('button',{name:'Close post editor'}).click();
+ await page.locator('#next-month').click();
+ await page.locator('#next-month').click();
+ assert(await page.locator('.calendar-empty').isVisible());
+ await page.locator('#launch-month').click();
+ assert(!(await page.locator('.calendar-empty').isVisible()));
+ check('Phone cards and the dated agenda open the editor; changing months shows an empty state when needed');
+ await page.locator('[data-view="overview"]').click();await page.screenshot({path:path.join(artifacts,'overview-mobile.png'),fullPage:true});await page.locator('[data-view="playbook"]').click();await page.locator('#scripts summary').first().click();await page.locator('#scripts .script-beat').first().scrollIntoViewIfNeeded();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.locator('#scripts .script-beat').first().screenshot({path:path.join(artifacts,'filming-script-mobile.png')});
  await page.evaluate(()=>localStorage.setItem('profitlane-tiktok-v1','broken-json'));await page.reload();assert((await page.locator('#feedback').innerText()).includes('could not be read'));assert.equal(await page.evaluate(()=>localStorage.getItem('profitlane-tiktok-v1')),'broken-json');check('Unreadable saved data is warned about and not overwritten');
  const empty={version:1,posts:[]};await page.locator('[data-view="posts"]').click();page.once('dialog',d=>d.accept());await importFile({name:'empty.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(empty))});await page.locator('[data-view="overview"]').click();assert.equal(await page.locator('#stats .stat strong').nth(3).innerText(),'—');assert((await page.locator('#up-next').innerText()).includes('No unpublished posts'));check('Empty workspace and no-denominator engagement state');
  const limited=await browser.newContext();await limited.addInitScript(()=>{Storage.prototype.setItem=function(){throw new DOMException('Quota exceeded','QuotaExceededError');};});const lp=await limited.newPage();await lp.goto(url);await lp.locator('#add-post').click();await lp.locator('[name="title"]').fill('Session only');await lp.locator('[name="description"]').fill('Storage error scenario');await lp.locator('button[type="submit"]').click();assert((await lp.locator('#feedback').innerText()).includes('session-only'));assert.equal(await lp.locator('#stats .stat strong').nth(0).innerText(),'17');await limited.close();check('Storage failure retains session work and clearly requests export');

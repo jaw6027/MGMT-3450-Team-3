@@ -4,7 +4,9 @@
 
 The signup is a preview only, as requested: it validates the email, shows a clear preview message and clears the fields. It sends no request and stores no personal data. A real form endpoint and privacy/consent requirements must be supplied before accepting subscriptions. Without JavaScript, signup submission and the demo controls stay disabled. The default example remains visible.
 
-The calculator is an illustrative teaching example, not a production fairness model. Its formula and excluded factors are explained on the page. Colors, default logo and font families come from `../brand/brand-kit.md` and `../brand/brand.css`. Fonts are self-hosted under `fonts/`, with their SIL Open Font Licenses; the landing page makes no third-party requests. The hero reuses the freight photograph from the Instagram launch package.
+The calculator demonstrates an unvalidated fairness score with sample data. It recalculates as visitors edit payment, loaded miles, empty miles to pickup or diesel price, and hides the result while any field is invalid. Payment accepts cents. The formula uses 6.5 mpg and a $3 sample scale. It rounds `(after-fuel dollars per total mile / 3) × 99 + 1` and limits the score to 1–100. This is the same scoring formula as the original demo. The tracker link opens the existing TikTok content workspace.
+
+Colors, default logo and font families come from `../brand/brand-kit.md` and `../brand/brand.css`. Fonts are self-hosted under `fonts/`, with their SIL Open Font Licenses. The landing page makes no third-party requests. The hero reuses the freight photograph from the Instagram launch package.
 
 The original project request and signup decision are preserved in [LANDING-PAGE-PROMPT.md](LANDING-PAGE-PROMPT.md).
 

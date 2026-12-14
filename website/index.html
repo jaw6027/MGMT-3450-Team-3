@@ -82,7 +82,7 @@
           <p>ProfitLane is developing a 1–100 fairness score to bring the details of an offer together. The score is still a concept and its accuracy has yet to be validated.</p>
         </div>
         <div class="steps">
-          <article><h3>Bring the details.</h3><p>Put payment, loaded miles, deadhead, fuel and load requirements in one place.</p></article>
+          <article><h3>Bring the details.</h3><p>Start with the offer payment, loaded and empty miles, and the price of diesel.</p></article>
           <article><h3>Check the offer.</h3><p>Compare the numbers across offers and see which details are worth a second look.</p></article>
           <article><h3>Make your call.</h3><p>Use the score and what you know about the driver and route to decide how to respond.</p></article>
         </div>
@@ -92,46 +92,68 @@
     <section id="demo" class="section-space shell" aria-labelledby="demo-heading">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Interactive demo</p>
-          <h2 id="demo-heading">What do 60 empty<br>miles change?</h2>
+          <p class="eyebrow">Demonstration · Sample data</p>
+          <h2 id="demo-heading">Try the fairness score.</h2>
         </div>
-        <p>Try setting deadhead to zero, then calculate again to see how empty miles affect this sample score. The example uses a simplified formula and sample rates.</p>
+        <p>The demo score shows how much of the offer is left per mile after estimated fuel. It uses the load payment, loaded miles, empty miles to pickup and diesel price. Higher scores mean more money left per mile on this sample scale.</p>
       </div>
       <div class="demo-grid">
         <form id="score-form" class="demo-inputs">
           <fieldset disabled>
             <legend>Sample load details</legend>
+            <p class="demo-instructions">Change any value to update the score. Try removing the empty miles to compare the same offer with a closer pickup.</p>
             <div class="input-grid">
-              <label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="1" value="1800" required></label>
+              <label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="0.01" value="1800" required></label>
               <label>Loaded miles<input name="miles" type="number" min="1" max="10000" step="1" value="600" required></label>
-              <label>Deadhead miles<input name="deadhead" type="number" min="0" max="10000" step="1" value="60" required></label>
+              <label>Empty miles to pickup<input name="deadhead" type="number" min="0" max="10000" step="1" value="60" required></label>
               <label>Diesel ($ / gallon)<input name="diesel" type="number" min="0" max="20" step="0.01" value="4" required></label>
             </div>
+            <p class="demo-error" id="score-input-error" hidden></p>
             <div class="cta-row">
-              <button class="action" type="submit">Calculate sample score <span class="arrow" aria-hidden="true"></span></button>
+              <button class="action" type="button" id="remove-empty-miles">Try zero empty miles</button>
               <button class="reset" type="reset">Reset example</button>
+              <a class="text-link demo-result-link" href="#demo-result">See result <span class="arrow arrow-down" aria-hidden="true"></span></a>
             </div>
           </fieldset>
-          <p class="fine">This example assumes 6.5 miles per gallon.</p>
-          <noscript><p class="fine">Enable JavaScript to change the inputs and recalculate the score.</p></noscript>
+          <p class="fine">Fuel use assumes 6.5 miles per gallon across all miles.</p>
+          <noscript><p class="fine">Enable JavaScript to experiment with the sample inputs.</p></noscript>
         </form>
-        <div class="demo-result" role="status" aria-atomic="true">
-          <p class="eyebrow">Illustrative load score</p>
-          <p class="result-number"><span id="score">71</span><span> / 100</span></p>
-          <div class="result-meter" aria-hidden="true"><span id="score-bar"></span></div>
-          <dl class="result-facts">
-            <div><dt>Total miles</dt><dd id="total-miles">660 mi</dd></div>
-            <div><dt>Estimated fuel</dt><dd id="fuel">$406.15</dd></div>
-            <div><dt>Per mile after fuel</dt><dd id="per-mile">$2.11</dd></div>
-          </dl>
-          <p class="fine">Driver pay, maintenance, insurance and fees come out of the remaining amount.</p>
-        </div>
+        <section class="demo-result" id="demo-result" tabindex="-1" aria-labelledby="demo-result-heading">
+          <h3 class="eyebrow" id="demo-result-heading">Sample fairness score</h3>
+          <div id="score-details">
+            <p class="result-number"><span id="score">71</span><span> / 100</span></p>
+            <div class="result-meter" aria-hidden="true"><span id="score-bar"></span></div>
+            <dl class="result-facts">
+              <div><dt>Total miles</dt><dd id="total-miles">660 mi</dd></div>
+              <div><dt>Estimated fuel</dt><dd id="fuel">$406.15</dd></div>
+              <div><dt>Per mile after fuel</dt><dd id="per-mile">$2.11</dd></div>
+            </dl>
+          </div>
+          <p class="result-explanation" id="score-explanation">This offer leaves $2.11 per total mile after estimated fuel and before other costs.</p>
+          <p class="fine">The demo scale has no fair-rate or booking cutoff.</p>
+          <p class="visually-hidden" id="score-announcement" role="status"></p>
+        </section>
       </div>
       <details class="method">
         <summary>How this example is calculated</summary>
-        <p>Total miles = loaded miles + deadhead. Estimated fuel cost = total miles ÷ 6.5 mpg × diesel price. Amount per mile after fuel = (payment − fuel cost) ÷ total miles.</p>
-        <p>The sample score is the rounded amount per mile after fuel ÷ $3 × 99 + 1, limited to 1–100. The $3 scale is arbitrary, not a market benchmark. The formula leaves out weight, pallets, wait time, tolls, region, equipment and other costs. It cannot establish a fair rate.</p>
+        <p>Total miles = loaded miles + empty miles to pickup (deadhead). Estimated fuel cost = total miles ÷ 6.5 mpg × diesel price. Amount per mile after fuel = (payment − fuel cost) ÷ total miles.</p>
+        <p>The sample score rounds (amount per mile after fuel ÷ $3) × 99 + 1 to the nearest whole number and limits the result to 1–100. The $3 scale is arbitrary, not a market benchmark.</p>
       </details>
+    </section>
+
+    <section class="solution-band" aria-labelledby="score-use-heading">
+      <div class="shell section-space score-use">
+        <h2 id="score-use-heading">How dispatchers can use the score</h2>
+        <div class="steps">
+          <article><h3>Compare load offers.</h3><p>Compare what each offer leaves per mile after fuel, counting both loaded and empty miles.</p></article>
+          <article><h3>Check profitability.</h3><p>Use the after-fuel amount as a starting point. Subtract driver pay, maintenance, insurance and other expenses to estimate profit.</p></article>
+          <article><h3>Discuss a fair rate.</h3><p>Show the broker what empty miles and fuel cost on the offer. Use your costs and judgment to decide what rate to ask for.</p></article>
+        </div>
+        <div class="tracker-callout">
+          <p>The ProfitLane tracker is the team’s TikTok content workspace, with a launch calendar, post library and playbook.</p>
+          <a class="action" href="tracker.html">Explore the ProfitLane tracker <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </div>
     </section>
 
     <section class="signup-band" id="signup" aria-labelledby="signup-heading">

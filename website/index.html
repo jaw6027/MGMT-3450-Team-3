@@ -4,34 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ProfitLane — Made for dispatchers by dispatchers.</title>
-  <meta name="description" content="Compare the numbers behind a load offer. Explore ProfitLane’s proposed 1–100 fairness score for independent dispatchers.">
+  <meta name="description" content="ProfitLane is a load-review assistant in development for independent dispatchers and owner-operators. Try the sample load score and explore the content tracker.">
   <meta name="theme-color" content="#2B2F33">
   <link rel="icon" href="../brand/logo-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../brand/brand.css">
   <link rel="stylesheet" href="landing.css">
   <script src="landing.js" defer></script>
 </head>
-<body class="landing" id="top">
+<body class="landing">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead shell">
+  <header class="masthead shell" id="top" tabindex="-1">
     <a href="#top" aria-label="ProfitLane home"><img src="../brand/logo.svg" width="220" height="56" alt="ProfitLane"></a>
     <nav aria-label="Main navigation">
-      <a href="#approach">How it works</a>
-      <a href="#demo">Try the demo</a>
-      <a class="action small" href="#signup">Signup preview <span class="arrow" aria-hidden="true"></span></a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#demo">Score demo</a>
+      <a href="tracker.html">Content tracker</a>
+      <a href="#signup" aria-label="Signup preview">Signup</a>
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="intro shell" aria-labelledby="headline">
       <div class="intro-copy">
-        <p class="eyebrow"><span class="signal" aria-hidden="true"></span>For independent dispatchers</p>
-        <h1 id="headline">Know the load.<br>Own the <em>call.</em></h1>
-        <p class="lede">See how payment, empty miles and fuel change a load offer. ProfitLane’s proposed 1–100 fairness score gives you a starting point for the rate conversation.</p>
+        <h1 id="headline">Review load offers before you book.</h1>
+        <p class="lede">ProfitLane is a load-review assistant in development for independent dispatchers and owner-operators. Count empty miles and estimated fuel to see what an offer leaves per mile.</p>
         <div class="cta-row">
-          <a class="action" href="#demo">Try the load score <span class="arrow" aria-hidden="true"></span></a>
-          <a class="text-link" href="#signup">Preview signup <span class="arrow arrow-down" aria-hidden="true"></span></a>
+          <a class="action" href="tracker.html" aria-describedby="tracker-preview-note">Try the ProfitLane Tracker <span class="arrow" aria-hidden="true"></span></a>
+          <a class="text-link" href="#demo">Try the score demo <span class="arrow arrow-down" aria-hidden="true"></span></a>
         </div>
+        <p class="fine tracker-preview-note" id="tracker-preview-note">The tracker opens the team’s TikTok content workspace. The score demo is where you can review a sample load.</p>
         <p class="tagline">Made for dispatchers by dispatchers.</p>
       </div>
 
@@ -72,24 +73,22 @@
       </div>
     </section>
 
-    <section class="solution-band" aria-labelledby="solution-heading">
+    <section class="solution-band" id="how-it-works" tabindex="-1" aria-labelledby="workflow-heading">
       <div class="shell section-space">
         <div class="section-heading">
-          <div>
-            <p class="eyebrow">The proposed solution</p>
-            <h2 id="solution-heading">More context.<br>A fairer conversation.</h2>
-          </div>
-          <p>ProfitLane is developing a 1–100 fairness score to bring the details of an offer together. The score is still a concept and its accuracy has yet to be validated.</p>
+          <h2 id="workflow-heading">How ProfitLane Works</h2>
+          <p>Walk through a typical load review using the demo. It uses sample values and an illustrative 1–100 score.</p>
         </div>
-        <div class="steps">
-          <article><h3>Bring the details.</h3><p>Start with the offer payment, loaded and empty miles, and the price of diesel.</p></article>
-          <article><h3>Check the offer.</h3><p>Compare the numbers across offers and see which details are worth a second look.</p></article>
-          <article><h3>Make your call.</h3><p>Use the score and what you know about the driver and route to decide how to respond.</p></article>
-        </div>
+        <ol class="steps workflow-steps" role="list">
+          <li><p class="eyebrow">Step 1</p><h3>Review the load offer</h3><p>Check the payment, loaded miles, empty miles to pickup and diesel price. Start with the prefilled offer or change the numbers to try another scenario.</p></li>
+          <li><p class="eyebrow">Step 2</p><h3>Read the cost and score</h3><p>Review estimated fuel cost, what the offer leaves per mile and the sample fairness score. Account for other expenses when estimating profit.</p></li>
+          <li><p class="eyebrow">Step 3</p><h3>Decide how to respond</h3><p>Use the numbers alongside what you know about the route and driver to decide whether to accept the offer, counter or pass.</p></li>
+        </ol>
+        <div class="cta-row"><a class="action" href="#demo">Review a sample load <span class="arrow arrow-down" aria-hidden="true"></span></a></div>
       </div>
     </section>
 
-    <section id="demo" class="section-space shell" aria-labelledby="demo-heading">
+    <section id="demo" class="section-space shell" tabindex="-1" aria-labelledby="demo-heading">
       <div class="section-heading">
         <div>
           <p class="eyebrow">Demonstration · Sample data</p>
@@ -101,7 +100,7 @@
         <form id="score-form" class="demo-inputs">
           <fieldset disabled>
             <legend>Sample load details</legend>
-            <p class="demo-instructions">Change any value to update the score. Try removing the empty miles to compare the same offer with a closer pickup.</p>
+            <p class="demo-instructions">Start with the prefilled offer. Select “Try zero empty miles” to see what changes with a closer pickup, or edit any field. Reset restores the original example.</p>
             <div class="input-grid">
               <label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="0.01" value="1800" required></label>
               <label>Loaded miles<input name="miles" type="number" min="1" max="10000" step="1" value="600" required></label>
@@ -139,6 +138,10 @@
         <p>Total miles = loaded miles + empty miles to pickup (deadhead). Estimated fuel cost = total miles ÷ 6.5 mpg × diesel price. Amount per mile after fuel = (payment − fuel cost) ÷ total miles.</p>
         <p>The sample score rounds (amount per mile after fuel ÷ $3) × 99 + 1 to the nearest whole number and limits the result to 1–100. The $3 scale is arbitrary, not a market benchmark.</p>
       </details>
+      <nav class="demo-navigation" aria-label="Continue from the score demo">
+        <a class="text-link" href="#top">Back to homepage</a>
+        <a class="text-link" href="tracker.html">Open the content tracker</a>
+      </nav>
     </section>
 
     <section class="solution-band" aria-labelledby="score-use-heading">
@@ -156,7 +159,7 @@
       </div>
     </section>
 
-    <section class="signup-band" id="signup" aria-labelledby="signup-heading">
+    <section class="signup-band" id="signup" tabindex="-1" aria-labelledby="signup-heading">
       <div class="shell signup-grid">
         <div>
           <h2 id="signup-heading">Interested in<br>ProfitLane?</h2>

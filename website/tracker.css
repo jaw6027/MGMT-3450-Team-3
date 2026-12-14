@@ -13,3 +13,34 @@ button,input,select,textarea{font:inherit;color:inherit}button,.file-label{curso
 @media(max-width:600px){.visual-directions{grid-template-columns:1fr;gap:15px}.spoken-block,.visual-directions{padding:16px}.spoken-block .spoken-line{font-size:1rem}.script-duration{display:block;width:fit-content;margin:8px 0}.script-beat h3{padding:12px 16px}}
 
 .production-brief{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:16px 20px;margin:18px 0}.production-brief p{font-size:.9rem;line-height:1.65;margin:0 0 14px}.production-brief p:last-child{margin-bottom:0}.production-brief strong{font-size:.76rem;letter-spacing:.02em}.spoken-line strong{font-size:.85em}.spoken-block .spoken-line+.spoken-line{margin-top:14px}
+
+/* Keep the product links available separately from workspace views. */
+.sidebar { overflow-y: auto; }
+
+.topbar {
+  height: auto;
+  min-height: 76px;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  padding-block: 8px;
+}
+
+.site-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+
+.site-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  font-weight: 700;
+}
+
+.workspace-intro { max-width: 70ch; }
+
+@media (max-width: 800px) {
+  .topbar { min-height: 55px; }
+  .site-links { order: 1; width: 100%; }
+}

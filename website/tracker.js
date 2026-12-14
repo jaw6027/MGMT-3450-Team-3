@@ -105,6 +105,37 @@ $('#import').addEventListener('change',async e=>{const file=e.target.files[0];if
 $('#reset-demo').addEventListener('click',()=>{if(confirm('Replace all current posts with fictional sample data? This cannot be undone without a backup.')){posts=seed();storageLocked=false;persist('Sample data restored.');render();}});
 window.addEventListener('storage',e=>{if(e.key===KEY)say('This workspace changed in another tab. Export this tab before reloading if you have unsaved work. Avoid editing in multiple tabs.',true);});
 const titles={overview:['Your content, in motion.','A clear plan. Useful conversations. One post at a time.'],calendar:['Make room for good content.','A sustainable launch rhythm, from first idea to final review.'],posts:['From idea to conversation.','Plan the post, record the result, decide what comes next.'],playbook:['A practical start for ProfitLane.','The mission, the plan and the first ten videos—ready for your review.']};
-function route(){let v=location.hash.slice(1);if(!titles[v])v='overview';for(const key of Object.keys(titles))$(`#${key}-view`).hidden=key!==v;document.querySelectorAll('[data-view]').forEach(a=>{if(a.dataset.view===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});$('#page-title').textContent=titles[v][0];$('#page-subtitle').textContent=titles[v][1];document.title=`ProfitLane · ${v[0].toUpperCase()+v.slice(1)} · TikTok studio`;}
-window.addEventListener('hashchange',route);render();route();if(storageMessage){$('#storage-state').textContent='Session only; existing storage could not be read.';say(storageMessage,true);}
+function route() {
+ const requestedView = location.hash.slice(1);
+ const view = Object.hasOwn(titles, requestedView) ? requestedView : 'overview';
+ for (const key of Object.keys(titles)) $(`#${key}-view`).hidden = key !== view;
+ for (const link of document.querySelectorAll('[data-view]')) {
+  if (link.dataset.view === view) link.setAttribute('aria-current', 'page');
+  else link.removeAttribute('aria-current');
+ }
+ const [title, subtitle] = titles[view];
+ $('#page-title').textContent = title;
+ $('#page-subtitle').textContent = subtitle;
+ document.title = `ProfitLane · ${view[0].toUpperCase() + view.slice(1)} · TikTok studio`;
+}
+
+$('.skip-link').addEventListener('click', event => {
+ event.preventDefault();
+ $('#main').focus();
+});
+
+window.addEventListener('hashchange', () => {
+ route();
+ if (!location.hash || Object.hasOwn(titles, location.hash.slice(1))) {
+  window.scrollTo({top: 0, behavior: 'instant'});
+  $('#page-title').focus({preventScroll: true});
+ }
+});
+
+render();
+route();
+if (storageMessage) {
+ $('#storage-state').textContent = 'Session only; existing storage could not be read.';
+ say(storageMessage, true);
+}
 })();

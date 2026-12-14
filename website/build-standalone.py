@@ -4,13 +4,15 @@ Reads approved brand assets unchanged. Writes only inside website/.
 from pathlib import Path
 from base64 import b64encode
 from html import escape
-import json, zipfile
+import json, re, zipfile
 ROOT = Path(__file__).resolve().parent
 
 def asset(name, mime):
     return 'data:' + mime + ';base64,' + b64encode((ROOT.parent / 'brand' / name).read_bytes()).decode()
 
 html = (ROOT / 'tracker.html').read_text()
+# The downloaded tracker runs independently of the website.
+html = re.sub(r'\n  <nav class="site-links"[^>]*>.*?</nav>', '', html, count=1, flags=re.DOTALL)
 html = html.replace('href="../brand/logo-icon.svg"', 'href="' + asset('logo-icon.svg', 'image/svg+xml') + '"')
 html = html.replace('src="../brand/logo.svg"', 'src="' + asset('logo.svg', 'image/svg+xml') + '"')
 css = (ROOT.parent / 'brand' / 'brand.css').read_text() + '\n' + (ROOT / 'tracker.css').read_text()

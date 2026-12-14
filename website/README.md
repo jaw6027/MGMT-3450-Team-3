@@ -1,6 +1,6 @@
 # ProfitLane website
 
-`index.html` is the public landing page: the dispatcher problem, proposed fairness score, assistant message, interactive sample calculator and signup preview. `landing.css` and `landing.js` provide its styles and interactions. Serve the repository root with `python3 -m http.server 8000` and visit `/website/`.
+`index.html` introduces ProfitLane and guides visitors through a sample load review. It links to the score demo, signup preview and TikTok content tracker. The web tracker links back to the homepage and score demo. Serve the repository root with `python3 -m http.server 8000` and visit `/website/`.
 
 The signup is a preview only, as requested: it validates the email, shows a clear preview message and clears the fields. It sends no request and stores no personal data. A real form endpoint and privacy/consent requirements must be supplied before accepting subscriptions. Without JavaScript, signup submission and the demo controls stay disabled. The default example remains visible.
 
@@ -24,7 +24,7 @@ A college-project launch plan and working local content tracker for Angel. All s
 
 ## What is here
 
-- **`index.html`** — interactive studio: overview, calendar, searchable post library and script rehearsal library.
+- **`tracker.html`** — interactive studio: overview, calendar, searchable post library and script rehearsal library.
 - **`profile-and-strategy.md`** — owner-selected handle, display name, bio, approved-logo guidance, audience, goals, tone, proposed product concepts, link/CTA plan and measurement.
 - **`angel-stakeholder-feedback.md`** — Angel’s exact questions/responses, preserved verbatim.
 - **`research/`** — the four original research entries and comparison index, preserved as historical research.

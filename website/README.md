@@ -2,7 +2,7 @@
 
 `index.html` introduces ProfitLane and guides visitors through a sample load review. It links to the score demo, signup preview and TikTok content tracker. The web tracker links back to the homepage and score demo. Serve the repository root with `python3 -m http.server 8000` and visit `/website/`.
 
-The signup is a preview only, as requested: it validates the email, shows a clear preview message and clears the fields. It sends no request and stores no personal data. A real form endpoint and privacy/consent requirements must be supplied before accepting subscriptions. Without JavaScript, signup submission and the demo controls stay disabled. The default example remains visible.
+The signup demo validates a sample email, clears the form, and shows a confirmation and a short onboarding tour of the existing TikTok content tracker. The signup fields have no submission names, and the landing page blocks native form submissions. The demo sends no requests, saves no entries and creates no accounts. Without JavaScript, the signup and calculator controls stay disabled and the default score example remains visible.
 
 The calculator demonstrates an unvalidated fairness score with sample data. It recalculates as visitors edit payment, loaded miles, empty miles to pickup or diesel price, and hides the result while any field is invalid. Payment accepts cents. The formula uses 6.5 mpg and a $3 sample scale. It rounds `(after-fuel dollars per total mile / 3) × 99 + 1` and limits the score to 1–100. This is the same scoring formula as the original demo. The tracker link opens the existing TikTok content workspace.
 

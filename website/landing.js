@@ -68,9 +68,31 @@ scoreForm.querySelector('fieldset').disabled = false;
 updateScore();
 
 const signup = document.querySelector('#signup-form');
+const signupConfirmation = document.querySelector('#signup-confirmation');
+const signupOnboarding = document.querySelector('#signup-onboarding');
+
+function showSignupStep(current, next) {
+  current.hidden = true;
+  next.hidden = false;
+  document.getElementById(next.getAttribute('aria-labelledby')).focus();
+}
+
+document.querySelector('#signup-sample').addEventListener('click', () => {
+  document.querySelector('#signup-email').value = 'dispatcher@example.com';
+  document.querySelector('#signup-role').value = 'Independent dispatcher';
+  document.querySelector('#signup-email').focus();
+});
+
 signup.addEventListener('submit', event => {
   event.preventDefault();
   signup.reset();
-  document.querySelector('#signup-status').textContent = 'Preview complete. Nothing was sent or saved.';
+  showSignupStep(signup, signupConfirmation);
 });
-signup.querySelector('button[type="submit"]').disabled = false;
+document.querySelector('#signup-continue').addEventListener('click', () => {
+  showSignupStep(signupConfirmation, signupOnboarding);
+});
+document.querySelector('#signup-restart').addEventListener('click', () => {
+  showSignupStep(signupOnboarding, signup);
+});
+window.addEventListener('pagehide', () => signup.reset());
+signup.querySelector('fieldset').disabled = false;

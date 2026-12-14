@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ProfitLane — Made for dispatchers by dispatchers.</title>
   <meta name="description" content="ProfitLane is a load-review assistant in development for independent dispatchers and owner-operators. Try the sample load score and explore the content tracker.">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
   <meta name="theme-color" content="#2B2F33">
   <link rel="icon" href="../brand/logo-icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../brand/brand.css">
@@ -19,7 +20,7 @@
       <a href="#how-it-works">How it works</a>
       <a href="#demo">Score demo</a>
       <a href="tracker.html">Content tracker</a>
-      <a href="#signup" aria-label="Signup preview">Signup</a>
+      <a href="#signup" aria-label="Signup demo">Signup</a>
     </nav>
   </header>
 
@@ -167,26 +168,56 @@
 
     <section class="signup-band" id="signup" tabindex="-1" aria-labelledby="signup-heading">
       <div class="shell signup-grid">
-        <div>
-          <h2 id="signup-heading">Interested in<br>ProfitLane?</h2>
-          <p>Try the signup form for independent dispatchers and owner-operators while ProfitLane is in development.</p>
+        <div class="signup-intro">
+          <h2 id="signup-heading">Try the ProfitLane signup demo.</h2>
+          <p id="signup-help">This is a demonstration signup. Information entered here is not submitted, collected, or stored.</p>
         </div>
-        <form id="signup-form" aria-labelledby="signup-form-heading">
-          <h3 id="signup-form-heading">Signup preview</h3>
-          <p id="signup-help">Use a sample email. Preview entries stay on this page and won’t subscribe you to updates.</p>
-          <label for="signup-email">Email address</label>
-          <input id="signup-email" name="email" type="email" autocomplete="off" placeholder="you@example.com" maxlength="254" required aria-describedby="signup-help">
-          <label for="signup-role">Your role <span>(optional)</span></label>
-          <select id="signup-role" name="role">
-            <option value="">Select your role</option>
-            <option>Independent dispatcher</option>
-            <option>Owner-operator</option>
-            <option>Other</option>
-          </select>
-          <button class="action" type="submit" disabled>Try signup preview <span class="arrow" aria-hidden="true"></span></button>
-          <p id="signup-status" role="status"></p>
-          <noscript><p>Enable JavaScript to try the form.</p></noscript>
-        </form>
+        <div class="signup-panel">
+          <form id="signup-form" autocomplete="off" aria-labelledby="signup-form-heading" aria-describedby="signup-help">
+            <p class="eyebrow">Step 1 of 3 · Demo signup</p>
+            <h3 id="signup-form-heading" tabindex="-1">Try the sample form</h3>
+            <p>Use a sample email like dispatcher@example.com.</p>
+            <fieldset disabled>
+              <label for="signup-email">Sample email address</label>
+              <input id="signup-email" type="email" placeholder="dispatcher@example.com" maxlength="254" required>
+              <label for="signup-role">Your role <span>(optional)</span></label>
+              <select id="signup-role">
+                <option value="">Select your role</option>
+                <option>Independent dispatcher</option>
+                <option>Owner-operator</option>
+                <option>Other</option>
+              </select>
+              <button class="action" type="submit">Complete demo signup <span class="arrow" aria-hidden="true"></span></button>
+              <button class="text-link signup-secondary" id="signup-sample" type="button">Use sample details</button>
+            </fieldset>
+            <noscript><p>Enable JavaScript to try the form.</p></noscript>
+          </form>
+
+          <section id="signup-confirmation" aria-labelledby="signup-confirmation-heading" hidden>
+            <p class="eyebrow">Step 2 of 3 · Demo confirmation</p>
+            <h3 id="signup-confirmation-heading" tabindex="-1">Demo signup complete</h3>
+            <p>Your sample entries were cleared. No account was created.</p>
+            <p>After a live signup, you’d verify your email and set up your account. Here you can see what getting started in the tracker would look like.</p>
+            <button class="action" id="signup-continue" type="button">Continue to demo onboarding <span class="arrow" aria-hidden="true"></span></button>
+          </section>
+
+          <section id="signup-onboarding" aria-labelledby="signup-onboarding-heading" hidden>
+            <p class="eyebrow">Step 3 of 3 · Demo onboarding</p>
+            <h3 id="signup-onboarding-heading" tabindex="-1">Get to know the tracker</h3>
+            <p>The ProfitLane Tracker is a TikTok content workspace. Start with its fictional sample posts and performance data.</p>
+            <ol class="onboarding-steps">
+              <li><strong>Overview</strong> shows the status of planned posts and a summary of sample performance.</li>
+              <li><strong>Calendar</strong> shows the launch schedule and preparation tasks.</li>
+              <li><strong>Post library</strong> lets you open a sample post and see how its details and metrics are organized.</li>
+            </ol>
+            <a class="action" href="tracker.html">Explore the ProfitLane Tracker <span class="arrow" aria-hidden="true"></span></a>
+            <button class="text-link signup-secondary" id="signup-restart" type="button">Restart signup demo</button>
+          </section>
+        </div>
+        <div class="signup-production">
+          <h3>How a live signup could work</h3>
+          <p>A future version could collect contact details with consent over HTTPS and store them in a database with access limited to authorized staff. A managed sign-in service could verify email addresses before activating customer accounts.</p>
+        </div>
       </div>
     </section>
   </main>

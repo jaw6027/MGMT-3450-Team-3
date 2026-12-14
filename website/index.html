@@ -1,27 +1,170 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ProfitLane — Made for dispatchers by dispatchers.</title>
-<meta name="description" content="A clearer view of the load offer. Explore ProfitLane’s proposed fairness score for independent dispatchers. AI assists. You make the call.">
-<meta name="theme-color" content="#2B2F33">
-<link rel="icon" href="../brand/logo-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../brand/brand.css"><link rel="stylesheet" href="landing.css">
-<script src="landing.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProfitLane — Made for dispatchers by dispatchers.</title>
+  <meta name="description" content="Compare the numbers behind a load offer. Explore ProfitLane’s proposed 1–100 fairness score for independent dispatchers.">
+  <meta name="theme-color" content="#2B2F33">
+  <link rel="icon" href="../brand/logo-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../brand/brand.css">
+  <link rel="stylesheet" href="landing.css">
+  <script src="landing.js" defer></script>
 </head>
-<body class="landing">
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="masthead shell"><a href="#" aria-label="ProfitLane home"><img src="../brand/logo.svg" width="220" height="56" alt="ProfitLane"></a><nav aria-label="Main navigation"><a href="#approach">Our approach</a><a href="#demo">Try the demo</a><a class="action small" href="#signup">Stay in the loop <svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a></nav></header>
-<main id="main">
-<section class="intro shell" aria-labelledby="headline">
-<div class="intro-copy"><p class="eyebrow"><span class="signal" aria-hidden="true"></span> FOR INDEPENDENT DISPATCHERS</p><h1 id="headline">Know the load.<br>Own the <em>call.</em></h1><p class="lede">A good rate starts with the whole picture. ProfitLane is being built to help you review load offers and bring clearer numbers to the conversation.</p><div class="cta-row"><a class="action" href="#demo">Explore a sample score <svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="text-link" href="#approach">See the approach <span aria-hidden="true">↓</span></a></div><p class="tagline">Made for dispatchers by dispatchers.</p></div>
-<div class="offer-visual"><div class="visual-top"><span>THE LOAD, IN PERSPECTIVE</span><span>01 / SAMPLE</span></div><div class="route" aria-hidden="true"><span class="route-dot"></span><span class="route-line"></span><span class="route-dot filled"></span></div><div class="route-labels"><span>Every mile in.</span><span>Every detail counts.</span></div><div class="sample-card"><div class="card-top"><span class="eyebrow">ILLUSTRATIVE LOAD SCORE</span><span class="sample-label">Sample only</span></div><div class="sample-score">71<span>/ 100</span></div><div class="sample-meter" aria-hidden="true"><span></span></div><p>A starting point for a conversation.<br>Your experience completes the picture.</p><dl class="sample-facts"><div><dt>Load payment</dt><dd>$1,800</dd></div><div><dt>Total distance</dt><dd>660 mi</dd></div><div><dt>Deadhead included</dt><dd>60 mi</dd></div></dl></div><div class="visual-bottom"><svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg> AI assists. You make the call.</div></div>
-</section>
-<div class="principle"><div class="shell principle-inner"><span>BUILT AROUND YOUR JUDGMENT</span><p>An assistant, <strong>not a replacement.</strong></p><svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></div></div>
-<section class="section-space shell problem" id="approach"><div><p class="eyebrow">01 / THE PROBLEM</p><h2>The rate tells<br>half the story.</h2></div><div><p class="section-lede">An offer can look good until you count the empty miles.</p><p>Deadhead, fuel, load weight, pallet count and the time involved all change the picture. Independent dispatchers have to weigh those details while keeping the conversation moving.</p><p>You know the driver, the route and what the numbers leave out. You deserve tools that help you put it together.</p></div></section>
-<section class="solution-band"><div class="shell section-space"><div class="section-heading"><div><p class="eyebrow">02 / THE PROPOSED SOLUTION</p><h2>More context.<br>A fairer conversation.</h2></div><p>Our proposed 1–100 fairness score is a way to bring the details of a load offer into view. The concept is in development; its formula and accuracy are not yet validated.</p></div><div class="steps"><article><span class="step-number">01</span><h3>Bring the details.</h3><p>Put payment, loaded miles, deadhead, fuel and load requirements in one place.</p></article><article><span class="step-number">02</span><h3>Check the offer.</h3><p>Use a proposed score to surface questions and compare the numbers behind an offer.</p></article><article><span class="step-number">03</span><h3>Make your call.</h3><p>Keep the negotiation and final decision with the dispatcher. A score supports your judgment.</p></article></div></div></section>
-<section id="demo" class="section-space shell"><div class="section-heading"><div><p class="eyebrow">03 / WORK THROUGH AN EXAMPLE</p><h2>Change the numbers.<br>See the tradeoffs.</h2></div><p>This interactive example uses a simple teaching formula. It demonstrates how payment, distance and fuel can affect a score; it does not measure fairness or recommend a load.</p></div><div class="demo-grid"><form id="score-form" class="demo-inputs"><fieldset><legend>Sample load details</legend><div class="input-grid"><label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="1" value="1800" required></label><label>Loaded miles<input name="miles" type="number" min="1" max="10000" step="1" value="600" required></label><label>Deadhead miles<input name="deadhead" type="number" min="0" max="10000" step="1" value="60" required></label><label>Diesel ($ / gallon)<input name="diesel" type="number" min="0" max="20" step="0.01" value="4" required></label></div></fieldset><div class="cta-row"><button class="action" type="submit">Calculate sample score <svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></button><button class="reset" type="reset">Reset example</button></div><p class="fine">Assumes 6.5 mpg. Sample numbers only. No live rates or market data.</p></form><div class="demo-result" aria-live="polite" aria-atomic="true"><p class="eyebrow">ILLUSTRATIVE SCORE · NOT A RECOMMENDATION</p><p class="result-number"><output id="score">71</output><span>/ 100</span></p><div class="result-meter" aria-hidden="true"><span id="score-bar"></span></div><dl class="result-facts"><div><dt>Total miles</dt><dd id="total-miles">660 mi</dd></div><div><dt>Estimated fuel</dt><dd id="fuel">$406.15</dd></div><div><dt>Per mile after fuel*</dt><dd id="per-mile">$2.11</dd></div></dl><p class="fine">*Before driver pay, maintenance, insurance, fees and other costs. This is not profit.</p></div></div><details class="method"><summary>How this example is calculated</summary><p>Total miles = loaded miles + deadhead. Estimated fuel cost = total miles ÷ 6.5 mpg × diesel price. Amount per mile after fuel = (payment − fuel cost) ÷ total miles.</p><p>The sample score is the rounded amount per mile after fuel ÷ $3 × 99 + 1, limited to 1–100. The $3 scale is arbitrary, not a market benchmark. Weight, pallets, wait time, tolls, region, equipment and other costs are excluded. This is not ProfitLane’s proposed production formula and does not establish a fair rate.</p></details><noscript><p>The calculator requires JavaScript. The displayed example is $1,800 over 660 total miles at $4 per gallon and 6.5 mpg: about $406.15 in fuel, $2.11 per mile after fuel, and a sample score of 71.</p></noscript></section>
-<section class="signup-band" id="signup"><div class="shell signup-grid"><div><p class="eyebrow">LET’S BUILD SOMETHING USEFUL</p><h2>Keep your seat<br>at the table.</h2><p>Interested in a clearer way to review offers? This is a preview of our future signup experience.</p><p class="signup-note">ProfitLane is in development. No launch date or product access is promised.</p></div><form id="signup-form"><span class="preview-tag">SIGNUP PREVIEW</span><h3>Help shape what’s next.</h3><p id="signup-help">Try the form with a sample email. This preview does not send or save your details, join a waitlist, or subscribe you to updates.</p><label for="signup-email">Email address</label><input id="signup-email" name="email" type="email" autocomplete="off" placeholder="you@example.com" maxlength="254" required aria-describedby="signup-help"><label for="signup-role">Your role <span>(optional)</span></label><select id="signup-role" name="role"><option value="">Select your role</option><option>Independent dispatcher</option><option>Owner-operator</option><option>Other</option></select><button class="action" type="submit" disabled>Try signup preview <svg class="arrow-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19 19 5M5 5h14v14"/></svg></button><p id="signup-status" role="status" aria-live="polite"></p><noscript><p>JavaScript is required for this preview. No signup service is connected.</p></noscript></form></div></section>
-</main>
-<footer class="shell landing-footer"><a href="#" aria-label="ProfitLane home"><img src="../brand/logo.svg" alt="ProfitLane" width="180" height="46"></a><p>Made for dispatchers by dispatchers.</p><div><a href="tracker.html">Content studio</a><a href="../brand/index.html">Brand kit</a></div><small>ProfitLane · Class project · Product concept in development</small></footer>
-</body></html>
+<body class="landing" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead shell">
+    <a href="#top" aria-label="ProfitLane home"><img src="../brand/logo.svg" width="220" height="56" alt="ProfitLane"></a>
+    <nav aria-label="Main navigation">
+      <a href="#approach">How it works</a>
+      <a href="#demo">Try the demo</a>
+      <a class="action small" href="#signup">Signup preview <span class="arrow" aria-hidden="true"></span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro shell" aria-labelledby="headline">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span>For independent dispatchers</p>
+        <h1 id="headline">Know the load.<br>Own the <em>call.</em></h1>
+        <p class="lede">See how payment, empty miles and fuel change a load offer. ProfitLane’s proposed 1–100 fairness score gives you a starting point for the rate conversation.</p>
+        <div class="cta-row">
+          <a class="action" href="#demo">Try the load score <span class="arrow" aria-hidden="true"></span></a>
+          <a class="text-link" href="#signup">Preview signup <span class="arrow arrow-down" aria-hidden="true"></span></a>
+        </div>
+        <p class="tagline">Made for dispatchers by dispatchers.</p>
+      </div>
+
+      <div class="offer-visual">
+        <img class="offer-photo" src="../social-instagram/photos/10.jpg" alt="" width="356" height="356" fetchpriority="high">
+        <div class="sample-card">
+          <div class="card-top">
+            <p class="eyebrow">Load score</p>
+            <span class="sample-label">Illustrative example</span>
+          </div>
+          <div class="sample-score">71<span> / 100</span></div>
+          <div class="sample-meter" aria-hidden="true"><span></span></div>
+          <dl class="sample-facts">
+            <div><dt>Load payment</dt><dd>$1,800</dd></div>
+            <div><dt>Total distance</dt><dd>660 mi</dd></div>
+            <div><dt>Empty miles</dt><dd>60 mi</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <div class="principle">
+      <div class="shell principle-inner">
+        <p>An assistant, <strong>not a replacement.</strong></p>
+        <p>ProfitLane helps you review the numbers. You negotiate the rate and decide which loads to take.</p>
+      </div>
+    </div>
+
+    <section class="section-space shell problem" id="approach" aria-labelledby="problem-heading">
+      <div>
+        <p class="eyebrow">The problem</p>
+        <h2 id="problem-heading">The rate tells<br>half the story.</h2>
+      </div>
+      <div>
+        <p class="section-lede">An offer can look good until you count the empty miles.</p>
+        <p>On a $1,800 offer for 600 loaded miles, the rate looks like $3.00 a mile. Add 60 empty miles to pickup and it drops to $2.73 across all miles, before you pay for fuel.</p>
+        <p>Dispatchers have to weigh that alongside load weight, pallet count and the driver’s time while the broker is still on the line.</p>
+      </div>
+    </section>
+
+    <section class="solution-band" aria-labelledby="solution-heading">
+      <div class="shell section-space">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The proposed solution</p>
+            <h2 id="solution-heading">More context.<br>A fairer conversation.</h2>
+          </div>
+          <p>ProfitLane is developing a 1–100 fairness score to bring the details of an offer together. The score is still a concept and its accuracy has yet to be validated.</p>
+        </div>
+        <div class="steps">
+          <article><h3>Bring the details.</h3><p>Put payment, loaded miles, deadhead, fuel and load requirements in one place.</p></article>
+          <article><h3>Check the offer.</h3><p>Compare the numbers across offers and see which details are worth a second look.</p></article>
+          <article><h3>Make your call.</h3><p>Use the score and what you know about the driver and route to decide how to respond.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section-space shell" aria-labelledby="demo-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Interactive demo</p>
+          <h2 id="demo-heading">What do 60 empty<br>miles change?</h2>
+        </div>
+        <p>Try setting deadhead to zero, then calculate again to see how empty miles affect this sample score. The example uses a simplified formula and sample rates.</p>
+      </div>
+      <div class="demo-grid">
+        <form id="score-form" class="demo-inputs">
+          <fieldset disabled>
+            <legend>Sample load details</legend>
+            <div class="input-grid">
+              <label>Load payment ($)<input name="payment" type="number" min="0" max="100000" step="1" value="1800" required></label>
+              <label>Loaded miles<input name="miles" type="number" min="1" max="10000" step="1" value="600" required></label>
+              <label>Deadhead miles<input name="deadhead" type="number" min="0" max="10000" step="1" value="60" required></label>
+              <label>Diesel ($ / gallon)<input name="diesel" type="number" min="0" max="20" step="0.01" value="4" required></label>
+            </div>
+            <div class="cta-row">
+              <button class="action" type="submit">Calculate sample score <span class="arrow" aria-hidden="true"></span></button>
+              <button class="reset" type="reset">Reset example</button>
+            </div>
+          </fieldset>
+          <p class="fine">This example assumes 6.5 miles per gallon.</p>
+          <noscript><p class="fine">Enable JavaScript to change the inputs and recalculate the score.</p></noscript>
+        </form>
+        <div class="demo-result" role="status" aria-atomic="true">
+          <p class="eyebrow">Illustrative load score</p>
+          <p class="result-number"><span id="score">71</span><span> / 100</span></p>
+          <div class="result-meter" aria-hidden="true"><span id="score-bar"></span></div>
+          <dl class="result-facts">
+            <div><dt>Total miles</dt><dd id="total-miles">660 mi</dd></div>
+            <div><dt>Estimated fuel</dt><dd id="fuel">$406.15</dd></div>
+            <div><dt>Per mile after fuel</dt><dd id="per-mile">$2.11</dd></div>
+          </dl>
+          <p class="fine">Driver pay, maintenance, insurance and fees come out of the remaining amount.</p>
+        </div>
+      </div>
+      <details class="method">
+        <summary>How this example is calculated</summary>
+        <p>Total miles = loaded miles + deadhead. Estimated fuel cost = total miles ÷ 6.5 mpg × diesel price. Amount per mile after fuel = (payment − fuel cost) ÷ total miles.</p>
+        <p>The sample score is the rounded amount per mile after fuel ÷ $3 × 99 + 1, limited to 1–100. The $3 scale is arbitrary, not a market benchmark. The formula leaves out weight, pallets, wait time, tolls, region, equipment and other costs. It cannot establish a fair rate.</p>
+      </details>
+    </section>
+
+    <section class="signup-band" id="signup" aria-labelledby="signup-heading">
+      <div class="shell signup-grid">
+        <div>
+          <h2 id="signup-heading">Interested in<br>ProfitLane?</h2>
+          <p>Try the signup form for independent dispatchers and owner-operators while ProfitLane is in development.</p>
+        </div>
+        <form id="signup-form" aria-labelledby="signup-form-heading">
+          <h3 id="signup-form-heading">Signup preview</h3>
+          <p id="signup-help">Use a sample email. Preview entries stay on this page and won’t subscribe you to updates.</p>
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email" autocomplete="off" placeholder="you@example.com" maxlength="254" required aria-describedby="signup-help">
+          <label for="signup-role">Your role <span>(optional)</span></label>
+          <select id="signup-role" name="role">
+            <option value="">Select your role</option>
+            <option>Independent dispatcher</option>
+            <option>Owner-operator</option>
+            <option>Other</option>
+          </select>
+          <button class="action" type="submit" disabled>Try signup preview <span class="arrow" aria-hidden="true"></span></button>
+          <p id="signup-status" role="status"></p>
+          <noscript><p>Enable JavaScript to try the form.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell landing-footer">
+    <a href="#top" aria-label="ProfitLane home"><img src="../brand/logo.svg" alt="ProfitLane" width="180" height="46"></a>
+    <p>Made for dispatchers by dispatchers.</p>
+    <div><a href="tracker.html">Content studio</a><a href="../brand/index.html">Brand kit</a></div>
+    <small>ProfitLane · Class project · Product concept in development</small>
+  </footer>
+</body>
+</html>

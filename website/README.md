@@ -2,9 +2,9 @@
 
 `index.html` is the public landing page: the dispatcher problem, proposed fairness score, assistant message, interactive sample calculator and signup preview. `landing.css` and `landing.js` provide its styles and interactions. Serve the repository root with `python3 -m http.server 8000` and visit `/website/`.
 
-The signup is a preview only, as requested: it validates the email, shows a clear preview message and clears the fields. It sends no request and stores no personal data. A real form endpoint and privacy/consent requirements must be supplied before accepting subscriptions. Without JavaScript its submit button stays disabled.
+The signup is a preview only, as requested: it validates the email, shows a clear preview message and clears the fields. It sends no request and stores no personal data. A real form endpoint and privacy/consent requirements must be supplied before accepting subscriptions. Without JavaScript, signup submission and the demo controls stay disabled. The default example remains visible.
 
-The calculator is an illustrative teaching example, not a production fairness model. Its formula and excluded factors are explained on the page. Colors, default logo and font families come from `../brand/brand-kit.md` and `../brand/brand.css`. Fonts are self-hosted under `fonts/`, with their SIL Open Font Licenses; the landing page makes no third-party requests.
+The calculator is an illustrative teaching example, not a production fairness model. Its formula and excluded factors are explained on the page. Colors, default logo and font families come from `../brand/brand-kit.md` and `../brand/brand.css`. Fonts are self-hosted under `fonts/`, with their SIL Open Font Licenses; the landing page makes no third-party requests. The hero reuses the freight photograph from the Instagram launch package.
 
 The original project request and signup decision are preserved in [LANDING-PAGE-PROMPT.md](LANDING-PAGE-PROMPT.md).
 

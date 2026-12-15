@@ -151,6 +151,23 @@ test('Instagram Studio browser workflow', async () => {
       await page.locator('#' + tab.toLowerCase()).waitFor();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), tab + ' overflows the page');
     }
+    const savedPosts = await page.evaluate(() => localStorage.getItem('profitlane.instagram.posts.v1'));
+    assert.ok(savedPosts);
+    await nav.getByRole('link', { name: 'Posts' }).click();
+    await page.getByRole('link', { name: 'Open the fictional sample preview' }).click();
+    await page.getByText('Fictional sample preview.', { exact: true }).waitFor();
+    assert.match(await page.locator('#post-count').textContent(), /Showing 6 of 18 posts/);
+    const sample = page.getByRole('row').filter({ hasText: 'A score concept on paper' });
+    assert.match(await sample.textContent(), /Fictional sample.*4\.86%/);
+    await sample.getByRole('button', { name: 'Edit' }).click();
+    const sampleEditor = page.getByRole('dialog', { name: 'Edit post' });
+    await sampleEditor.getByLabel('Views').fill('370');
+    assert.equal(await sampleEditor.locator('#editor-rate').textContent(), '10%');
+    await sampleEditor.getByRole('button', { name: 'Save post' }).click();
+    assert.match(await sample.textContent(), /10%/);
+    assert.equal(await page.evaluate(() => localStorage.getItem('profitlane.instagram.posts.v1')), savedPosts);
+    await page.reload();
+    assert.match(await sample.textContent(), /4\.86%/);
     assert.deepEqual(errors, []);
     assert.deepEqual(failed, []);
     assert.deepEqual(external, []);

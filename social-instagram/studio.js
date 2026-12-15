@@ -4,6 +4,7 @@
   const { calendar, categories } = window.instagramPlan;
   const model = window.instagramTracker;
   const pageNames = ['overview', 'calendar', 'posts', 'research'];
+  const samplePreview = new URLSearchParams(location.search).get('sample') === '1';
   const launchDate = calendar[0].date;
   const planByDate = new Map(calendar.map(day => [day.date, day]));
   const number = new Intl.NumberFormat('en-US');
@@ -22,7 +23,11 @@
   let editorId = null;
   let deleteId = null;
   let sequence = 0;
-  let posts = loadPosts();
+  let posts = samplePreview ? model.seedPosts(calendar) : loadPosts();
+
+  byId('sample-preview').hidden = !samplePreview;
+  byId('sample-entry').hidden = samplePreview;
+  byId('sample-posts-link').hidden = samplePreview;
 
   function element(tag, className, text) {
     const node = document.createElement(tag);
@@ -67,6 +72,7 @@
   }
 
   function persist() {
+    if (samplePreview) return;
     try {
       localStorage.setItem(model.storageKey, JSON.stringify(posts));
       byId('storage-alert').hidden = true;
@@ -118,6 +124,7 @@
 
   function renderOverview() {
     const summary = model.summarize(posts);
+    byId('sample-totals').hidden = !summary.publishedWithViews.some(post => post.fictionalSample);
     const cards = [
       ['Tracked posts', number.format(posts.length), `${summary.counts.Idea} ideas`],
       ['Published', number.format(summary.counts.Published), `${summary.counts.Ready} ready to post`],
@@ -131,7 +138,7 @@
     }));
     drawBars(byId('status-chart'), Object.entries(summary.counts));
     const top = [...summary.publishedWithViews].sort((a, b) => b.views - a.views || a.title.localeCompare(b.title)).slice(0, 5);
-    drawBars(byId('views-chart'), top.map(post => [post.title, post.views]), 'Enter views for a published post to see it here.');
+    drawBars(byId('views-chart'), top.map(post => [post.fictionalSample ? `${post.title} (sample)` : post.title, post.views]), 'Enter views for a published post to see it here.');
 
     const scheduled = model.sortByDate(posts.filter(post => post.date && ['Planned', 'Ready'].includes(post.status))).slice(0, 4);
     byId('schedule').replaceChildren(...scheduled.map(post => {
@@ -216,6 +223,7 @@
       const row = element('tr');
       const title = element('td');
       title.append(element('strong', '', post.title), element('small', '', post.format));
+      if (post.fictionalSample || samplePreview) title.append(element('small', '', 'Fictional sample'));
       if (post.description) title.append(element('small', '', post.description));
       if (post.url) {
         const link = element('a', '', 'Open post link');
@@ -288,6 +296,11 @@
     byId('editor-title').textContent = post ? 'Edit post' : 'New post';
     for (const input of form.elements) {
       if (!input.name) continue;
+      if (input.name === 'fictionalSample') {
+        input.checked = Boolean(post?.fictionalSample) || samplePreview;
+        input.disabled = samplePreview;
+        continue;
+      }
       if (post) input.value = post[input.name] ?? '';
       else if (input.name === 'date') input.value = date;
     }
@@ -296,6 +309,7 @@
   }
 
   setOptions(statusFilter, model.statuses);
+  if (samplePreview) statusFilter.value = 'Published';
   setOptions(categoryFilter, categories);
   setOptions(form.elements.status, model.statuses);
   setOptions(form.elements.category, categories);
@@ -329,7 +343,7 @@
     let post;
     try {
       const id = editorId ?? `post-${Date.now()}-${++sequence}`;
-      post = model.normalizePost(formData(), id, categories);
+      post = model.normalizePost({ ...formData(), fictionalSample: samplePreview || form.elements.fictionalSample.checked }, id, categories);
     } catch (error) {
       byId('form-error').textContent = error.message;
       byId('form-error').hidden = false;

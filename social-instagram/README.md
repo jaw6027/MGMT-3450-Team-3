@@ -42,6 +42,8 @@ Choose a competitor under **Content comparison** to see their recorded themes, f
 
 ## Track post performance
 
+To try engagement calculations, open **Overview** or **Posts** and select the fictional sample preview. It starts on the six example published posts, with fictional seven-day counts. Select **Edit** on a post and change a count to see the rate update before you save. Preview changes reset on reload and leave your saved posts intact. **Return to saved posts** opens your regular workspace.
+
 Once Angel has an approved Instagram account, copy the public post URL manually and set the record to **Published**. At a consistent interval, such as seven days after posting, enter views, likes, comments and shares from the post’s Insights. Leave unknown fields blank and use 0 for a confirmed zero. Keep the observation date, saves, reach or watch time in Notes when helpful.
 
 The per-post engagement rate is **(likes + comments + shares) ÷ views × 100**. It appears once all four counts are entered and views are greater than zero. Overall engagement pools interactions and views from published posts with a measurable rate. It is weighted by views. Published views totals include every published post with a recorded view count. Audience actions can overlap, so the rate is a ratio of interactions to views.

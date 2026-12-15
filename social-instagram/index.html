@@ -32,6 +32,7 @@
   <main class="layout main-content" id="main">
     <p id="storage-alert" class="storage-alert" role="alert" hidden>Browser storage is unavailable. Changes will last only until you close or reload this page.</p>
     <p id="announcement" class="visually-hidden" role="status"></p>
+    <p id="sample-preview" class="sample-notice" hidden><strong>Fictional sample preview.</strong> Post edits here reset when you reload. <a href="index.html#posts">Return to saved posts</a>.</p>
     <section id="overview" aria-labelledby="overview-title">
       <div class="intro">
         <div>
@@ -39,9 +40,10 @@
           <h1 id="overview-title">Content overview</h1>
           <p>Plan your posts, organize drafts, and review performance.</p>
         </div>
-        <div class="intro-note"><span>Demo workspace</span><p>Sample results are fictional. Edits stay in this browser.</p></div>
+        <div class="intro-note" id="sample-entry"><span>Fictional sample results</span><p>Review six example posts in a separate preview.</p><a href="?sample=1#posts">Open sample preview</a></div>
       </div>
       <div id="stats" class="stats" aria-label="Summary statistics"></div>
+      <p id="sample-totals" class="table-note" hidden>Published totals include fictional sample results.</p>
       <div class="overview-grid">
         <section class="panel" aria-labelledby="pipeline-title">
           <div class="panel-head"><div><h2 id="pipeline-title">Post pipeline</h2><p>Posts by workflow status</p></div><a href="#posts">View posts</a></div>
@@ -102,6 +104,7 @@
           </table>
         </div>
         <p class="table-note" id="rate-note">Engagement = (likes + comments + shares) ÷ views × 100. A dash means the field is blank or the rate cannot be calculated.</p>
+        <p class="table-note" id="sample-posts-link"><a href="?sample=1#posts">Open the fictional sample preview</a></p>
       </section>
     </section>
     <section id="research" aria-labelledby="research-title" hidden>
@@ -169,6 +172,7 @@
           <label>Shares<input type="number" id="shares" name="shares" min="0" max="1000000000" step="1"></label>
         </div>
         <p class="form-note">Engagement <output id="editor-rate" for="views likes comments shares">—</output></p>
+        <label class="sample-control"><input type="checkbox" name="fictionalSample"> Fictional sample results</label>
       </fieldset>
       <div class="form-grid">
         <label class="full">Notes<textarea name="notes" rows="2" maxlength="4000"></textarea></label>

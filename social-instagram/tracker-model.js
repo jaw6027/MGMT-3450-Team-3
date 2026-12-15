@@ -5,6 +5,7 @@
   const formats = ['Reel', 'Carousel', 'Story', 'Photo'];
   const metrics = ['views', 'likes', 'comments', 'shares'];
   const storageKey = 'profitlane.instagram.posts.v1';
+  const sampleNote = 'Fictional seven-day sample for the classroom demo.';
 
   function metric(value) {
     if (value === '' || value === null || value === undefined) return null;
@@ -50,16 +51,26 @@
       }
       return [key, number];
     }));
+    const notes = String(data.notes ?? '').trim();
     return {
       id, title, category: data.category, status: data.status, format: data.format,
       description: String(data.description ?? '').trim(),
       date: data.date || '', url, ...numbers,
-      notes: String(data.notes ?? '').trim(), next: String(data.next ?? '').trim(),
+      fictionalSample: data.fictionalSample === true || (data.fictionalSample === undefined && notes === sampleNote),
+      notes, next: String(data.next ?? '').trim(),
     };
   }
 
   function seedPosts(calendar) {
-    const sampleFeedMetrics = [[682, 28, 4, 6], [418, 19, 2, 4], [307, 12, 1, 3]];
+    // Fictional seven-day results in views, likes, comments, shares order.
+    const sampleFeedMetrics = [
+      [682, 28, 4, 6],
+      [418, 19, 2, 4],
+      [307, 12, 1, 3],
+      [935, 39, 7, 12],
+      [524, 23, 3, 9],
+      [761, 31, 0, 6],
+    ];
     const published = new Map(calendar.filter(day => ['Reel', 'Carousel'].includes(day.format))
       .slice(0, sampleFeedMetrics.length).map((day, index) => [day.day, sampleFeedMetrics[index]]));
     return calendar.filter(day => day.format === 'Reel' || day.format === 'Carousel' || day.format === 'Story')
@@ -71,7 +82,8 @@
           title: day.title, description: day.message, date: day.date, category: day.category, format: day.format, status,
           url: '',
           ...Object.fromEntries(metrics.map((key, i) => [key, demoMetrics?.[i] ?? null])),
-          notes: demoMetrics ? 'Fictional seven-day sample for the classroom demo.' : '',
+          fictionalSample: Boolean(demoMetrics),
+          notes: demoMetrics ? sampleNote : '',
           next: demoMetrics ? 'Compare with the next post in this format.' : day.cta,
         };
       });

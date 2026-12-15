@@ -78,6 +78,19 @@ test('overview aggregates published views and pools rates without incomplete pos
   assert.equal(stats.counts.Published, 3);
 });
 
+test('six published samples are labeled and their totals use all four fictional counts', () => {
+  const posts = seedPosts(calendar);
+  const samples = posts.filter(post => post.status === 'Published');
+  assert.equal(samples.length, 6);
+  assert.ok(samples.every(post => post.fictionalSample && /^Fictional/.test(post.notes)));
+  assert.deepEqual(samples.map(post => engagement(post).toFixed(2)), ['5.57', '5.98', '5.21', '6.20', '6.68', '4.86']);
+  const summary = summarize(posts);
+  assert.equal(summary.views, 3627);
+  assert.equal(summary.ratedCount, 6);
+  assert.equal(summary.rate.toFixed(2), '5.76');
+  assert.equal(normalizePost({ ...draft, notes: samples[0].notes }, 'legacy', categories).fictionalSample, true);
+});
+
 test('calendar handles Monday starts, month boundaries, and leap days', () => {
   assert.deepEqual(monthDays('2027-02').slice(0, 2), ['2027-02-01', '2027-02-02']);
   assert.deepEqual(monthDays('2027-01').slice(0, 5), ['', '', '', '', '2027-01-01']);

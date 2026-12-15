@@ -106,6 +106,9 @@ fieldset { padding: 9px 12px; border: 1px solid var(--line); border-radius: 5px;
 legend { font-weight: 700; }
 .form-note, .form-error { margin: 5px 0 0; font-size: .85rem; }
 .form-error, .storage-alert { color: var(--color-error); }
+.sample-notice { border-left: 4px solid var(--color-accent); padding: 10px 14px; background: var(--inset); }
+.instagram-studio .sample-control { display: flex; align-items: center; gap: 7px; margin-top: 8px; }
+.sample-control input[type="checkbox"] { width: auto; min-height: 0; }
 .research-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); gap: 18px; align-items: start; }
 .competitor-card { padding: 14px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .competitor-card:last-child { padding-bottom: 0; }

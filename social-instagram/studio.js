@@ -279,6 +279,7 @@
 
   function renderPage() {
     const page = currentPage();
+    if (samplePreview) byId('sample-exit').href = `index.html#${page}`;
     for (const section of pageNames) {
       byId(section).hidden = section !== page;
       const link = document.querySelector(`.studio-nav a[href="#${section}"]`);
@@ -404,7 +405,7 @@
     selectedDate = launchDate;
     renderCalendar();
   });
-  window.initInstagramResearch({ byId, element, safeURL: model.safeURL, announce });
+  window.initInstagramResearch({ byId, element, safeURL: model.safeURL, announce, samplePreview });
   window.addEventListener('hashchange', renderPage);
   renderPage();
 })();

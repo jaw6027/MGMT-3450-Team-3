@@ -38,7 +38,11 @@ Then open [http://127.0.0.1:8000/social-instagram/](http://127.0.0.1:8000/social
 
 Open **Research** and select **Add competitor**. Enter a name and any observations you have. The handle, profile link, content themes, posting frequency and notes are optional. Include the observation period in the frequency field, such as “3 Reels in the past 2 weeks,” so it’s clear what you reviewed. Use **Edit** to update an observation or **Delete** to remove the record.
 
-Choose a competitor under **Content comparison** to see their recorded themes, frequency and notes alongside ways ProfitLane can differentiate its content. Records stay in this browser’s local storage. The tracker does not retrieve Instagram data. A profile link opens only when you select it.
+Choose a competitor under **Content comparison** to see their recorded themes, frequency and notes alongside ways ProfitLane can differentiate its content. Use the optional **ProfitLane content idea** field to save a specific Reel, carousel, or Story idea for that comparison.
+
+Select **Try three fictional competitors** to practice in a separate preview. Switch between the examples to compare a lane breakdown, an appointment checklist and a broker call. You can add, edit, and delete preview records. Changes reset on reload and leave your saved research intact. The sample profiles are fictional.
+
+Your regular research records stay in this browser’s local storage. The tracker does not retrieve Instagram data. A profile link opens only when you select it.
 
 ## Track post performance
 

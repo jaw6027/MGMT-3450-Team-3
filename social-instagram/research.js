@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  window.initInstagramResearch = function ({ byId, element, safeURL, announce }) {
+  window.initInstagramResearch = function ({ byId, element, safeURL, announce, samplePreview }) {
     const storageKey = 'profitlane.instagram.competitors.v1';
     const editor = byId('competitor-editor');
     const form = byId('competitor-form');
@@ -9,14 +9,38 @@
     const add = byId('add-competitor');
     const picker = byId('comparison-competitor');
     const storageWarning = byId('research-storage');
+    const defaultIdea = byId('comparison-idea').textContent;
     let editingId = null;
     let deletingId = null;
     let sequence = 0;
     let storageReadable = true;
-    let competitors = load();
+    let competitors = samplePreview ? [
+      {
+        id: 'sample-lane', name: 'Lane Notes Studio', handle: 'fictional_lane_notes', url: '',
+        themes: 'Lane breakdowns and quick rate-per-mile Reels.',
+        frequency: '4 Reels in the past 2 weeks.',
+        notes: 'The examples show loaded miles. Miles from the truck to pickup are usually left out.',
+        idea: 'Film a 25-second two-offer Reel. Show loaded miles and miles to pickup side by side, then ask which offer the dispatcher would look at first.',
+      },
+      {
+        id: 'sample-dock', name: 'Dock Window Desk', handle: 'fictional_dock_desk', url: '',
+        themes: 'Appointment checklists and Stories about delays at receivers.',
+        frequency: '2 carousels and 3 Stories in the past 2 weeks.',
+        notes: 'Several Story replies ask how to tell when the free-time window ends.',
+        idea: 'Run a fictional detention-time Story quiz. Reveal the math on the next frame and remind viewers to check the written terms and required documentation.',
+      },
+      {
+        id: 'sample-rate', name: 'Rate Call Workshop', handle: 'fictional_rate_calls', url: '',
+        themes: 'Sample broker calls and short rate negotiation tips.',
+        frequency: '3 Reels and 1 carousel in the past 2 weeks.',
+        notes: 'The audience sees the opening ask but rarely sees how to prepare a response when the broker pushes back.',
+        idea: 'Post a four-slide rate-call prep carousel with total miles, one schedule constraint, a sample rate ask, and one follow-up question.',
+      },
+    ].map(row => normalize(row, row.id)) : load();
+    byId('research-sample-link').hidden = samplePreview;
 
     function normalize(row, id) {
-      const fields = ['name', 'handle', 'url', 'themes', 'frequency', 'notes'];
+      const fields = ['name', 'handle', 'url', 'themes', 'frequency', 'notes', 'idea'];
       const draft = Object.fromEntries(fields.map(key => [key, String(row[key] ?? '').trim()]));
       if (!draft.name || draft.name.length > 120) throw new Error('Enter a competitor name of 1 to 120 characters.');
       if (draft.handle && !/^@?[a-z0-9._]{1,30}$/i.test(draft.handle)) {
@@ -46,7 +70,7 @@
     }
 
     function save() {
-      if (!storageReadable) return;
+      if (samplePreview || !storageReadable) return;
       try {
         localStorage.setItem(storageKey, JSON.stringify(competitors));
         storageWarning.hidden = true;
@@ -88,6 +112,7 @@
       const title = element('h3', '', competitor.name);
       const identity = element('div', 'competitor-identity');
       if (competitor.handle) identity.append(element('span', '', competitor.handle));
+      if (samplePreview) identity.append(element('span', '', 'Fictional sample'));
       if (competitor.url) {
         const link = element('a', '', 'Open profile');
         link.href = competitor.url;
@@ -113,6 +138,7 @@
       for (const field of ['themes', 'frequency', 'notes']) {
         byId(`comparison-${field}`).textContent = selected ? selected[field] || 'Not recorded.' : 'Add a competitor to compare.';
       }
+      byId('comparison-idea').textContent = selected?.idea || defaultIdea;
     }
 
     function render(preferredId = picker.value) {

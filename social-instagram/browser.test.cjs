@@ -114,6 +114,7 @@ test('Instagram Studio browser workflow', async () => {
     await researchEditor.getByLabel('Content themes').fill('Rate call walkthroughs');
     await researchEditor.getByLabel('Posting frequency').fill('2 Reels in 7 days');
     await researchEditor.getByLabel('Notes').fill('Followers ask about empty miles.');
+    await researchEditor.getByLabel('ProfitLane content idea').fill('Make a Reel showing the miles to pickup.');
     await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
     const card = page.locator('.competitor-card').filter({ hasText: 'Dispatch test account' });
     await card.waitFor();
@@ -122,6 +123,7 @@ test('Instagram Studio browser workflow', async () => {
     assert.equal(await page.locator('#comparison-themes').textContent(), 'Rate call walkthroughs');
     assert.equal(await page.locator('#comparison-frequency').textContent(), '2 Reels in 7 days');
     assert.equal(await page.locator('#comparison-notes').textContent(), 'Followers ask about empty miles.');
+    assert.equal(await page.locator('#comparison-idea').textContent(), 'Make a Reel showing the miles to pickup.');
     await page.getByRole('button', { name: 'Add competitor' }).click();
     await researchEditor.getByLabel('Competitor name').fill('Owner-operator test account');
     await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
@@ -131,9 +133,11 @@ test('Instagram Studio browser workflow', async () => {
     await card.getByRole('button', { name: 'Edit' }).click();
     const researchEdit = page.getByRole('dialog', { name: 'Edit competitor' });
     await researchEdit.getByLabel('Posting frequency').fill('1 Reel and 2 Stories in a week');
+    await researchEdit.getByLabel('ProfitLane content idea').fill('Compare two offers with different empty miles.');
     await researchEdit.getByRole('button', { name: 'Save competitor' }).click();
     await page.reload();
     assert.equal(await page.locator('#comparison-frequency').textContent(), '1 Reel and 2 Stories in a week');
+    assert.equal(await page.locator('#comparison-idea').textContent(), 'Compare two offers with different empty miles.');
     await card.getByRole('button', { name: 'Delete' }).click();
     const researchDelete = page.getByRole('dialog', { name: 'Delete competitor?' });
     await researchDelete.getByRole('button', { name: 'Cancel' }).click();
@@ -151,6 +155,50 @@ test('Instagram Studio browser workflow', async () => {
       await page.locator('#' + tab.toLowerCase()).waitFor();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), tab + ' overflows the page');
     }
+    const savedResearch = await page.evaluate(() => localStorage.getItem('profitlane.instagram.competitors.v1'));
+    assert.ok(savedResearch);
+    await page.getByRole('link', { name: 'Try three fictional competitors' }).click();
+    await page.getByText('Fictional sample preview.', { exact: true }).waitFor();
+    const cards = page.locator('.competitor-card');
+    assert.equal(await cards.count(), 3);
+    assert.equal(await cards.getByText('Fictional sample', { exact: true }).count(), 3);
+    assert.equal(await cards.getByRole('link', { name: 'Open profile' }).count(), 0);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Fictional competitors overflow the page');
+    const comparisonPicker = page.locator('#comparison-competitor');
+    for (const [name, handle, theme, frequency, idea] of [
+      ['Dock Window Desk', 'fictional_dock_desk', /Appointment checklists/, /2 carousels and 3 Stories/, /detention-time Story quiz/],
+      ['Lane Notes Studio', 'fictional_lane_notes', /Lane breakdowns/, /4 Reels/, /two-offer Reel/],
+      ['Rate Call Workshop', 'fictional_rate_calls', /Sample broker calls/, /3 Reels and 1 carousel/, /rate-call prep carousel/],
+    ]) {
+      await comparisonPicker.selectOption({ label: `${name} · @${handle}` });
+      assert.match(await page.locator('#comparison-themes').textContent(), theme);
+      assert.match(await page.locator('#comparison-frequency').textContent(), frequency);
+      assert.match(await page.locator('#comparison-idea').textContent(), idea);
+    }
+    await page.getByRole('button', { name: 'Add competitor' }).click();
+    await researchEditor.getByLabel('Competitor name').fill('Preview-only test competitor');
+    await researchEditor.getByRole('button', { name: 'Save competitor' }).click();
+    const previewCard = cards.filter({ hasText: 'Preview-only test competitor' });
+    await previewCard.getByRole('button', { name: 'Edit' }).click();
+    await researchEdit.getByLabel('ProfitLane content idea').fill('Preview-only checklist');
+    await researchEdit.getByRole('button', { name: 'Save competitor' }).click();
+    assert.equal(await page.locator('#comparison-idea').textContent(), 'Preview-only checklist');
+    await previewCard.getByRole('button', { name: 'Delete' }).click();
+    await researchDelete.getByRole('button', { name: 'Delete competitor' }).click();
+    await previewCard.waitFor({ state: 'detached' });
+    const dockSample = cards.filter({ hasText: 'Dock Window Desk' });
+    await dockSample.getByRole('button', { name: 'Delete' }).click();
+    await researchDelete.getByRole('button', { name: 'Delete competitor' }).click();
+    await dockSample.waitFor({ state: 'detached' });
+    assert.equal(await cards.count(), 2);
+    assert.equal(await page.evaluate(() => localStorage.getItem('profitlane.instagram.competitors.v1')), savedResearch);
+    await page.reload();
+    await dockSample.waitFor();
+    assert.equal(await cards.count(), 3);
+    await page.getByRole('link', { name: 'Return to saved workspace' }).click();
+    await cards.filter({ hasText: 'Owner-operator test account' }).waitFor();
+    assert.equal(await cards.count(), 1);
+
     const savedPosts = await page.evaluate(() => localStorage.getItem('profitlane.instagram.posts.v1'));
     assert.ok(savedPosts);
     await nav.getByRole('link', { name: 'Posts' }).click();

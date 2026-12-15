@@ -92,7 +92,7 @@
   }
 
   function rate(value) {
-    return value === null ? '—' : `${number.format(Math.round(value * 100) / 100)}%`;
+    return value === null ? '—' : `${number.format(model.roundRate(value))}%`;
   }
 
   function measurement(value) {
@@ -122,6 +122,22 @@
     container.replaceChildren(...rows);
   }
 
+  function renderEngagementRanking(ranking) {
+    const list = byId('engagement-ranking');
+    const tiedForTop = ranking[1]?.rank === 1;
+    list.replaceChildren(...ranking.map(({ post, rate: engagementRate, rank }) => {
+      const entry = element('li', rank === 1 ? 'ranked-post is-top' : 'ranked-post');
+      const name = element('div', 'ranked-name');
+      name.append(element('strong', '', post.title));
+      if (rank === 1) name.append(element('span', 'ranked-tag', tiedForTop ? 'Tied for top' : 'Top post'));
+      if (post.fictionalSample) name.append(element('small', '', 'Fictional sample'));
+      entry.append(element('span', 'rank-number', `#${rank}`), name, element('strong', 'rank-rate', rate(engagementRate)));
+      return entry;
+    }));
+    list.hidden = ranking.length === 0;
+    byId('ranking-empty').hidden = ranking.length > 0;
+  }
+
   function renderOverview() {
     const summary = model.summarize(posts);
     byId('sample-totals').hidden = !summary.publishedWithViews.some(post => post.fictionalSample);
@@ -136,6 +152,7 @@
       card.append(element('span', '', name), element('strong', '', value), element('small', '', note));
       return card;
     }));
+    renderEngagementRanking(summary.engagementRanking);
     drawBars(byId('status-chart'), Object.entries(summary.counts));
     const top = [...summary.publishedWithViews].sort((a, b) => b.views - a.views || a.title.localeCompare(b.title)).slice(0, 5);
     drawBars(byId('views-chart'), top.map(post => [post.fictionalSample ? `${post.title} (sample)` : post.title, post.views]), 'Enter views for a published post to see it here.');

@@ -48,6 +48,8 @@ Once Angel has an approved Instagram account, copy the public post URL manually 
 
 The per-post engagement rate is **(likes + comments + shares) ÷ views × 100**. It appears once all four counts are entered and views are greater than zero. Overall engagement pools interactions and views from published posts with a measurable rate. It is weighted by views. Published views totals include every published post with a recorded view count. Audience actions can overlap, so the rate is a ratio of interactions to views.
 
+In **Overview**, use **Published post ranking** to compare individual posts by engagement rate. The ranking uses the displayed rate rounded to two decimal places and highlights the top post or posts tied for first. Enter all four metrics with views above zero for a published post to appear. Fictional sample posts are labeled in the ranking.
+
 ## When Angel launches
 
 Confirm the handle and profile photo with the team. Review scripts in Angel’s voice and replace classroom cover images with approved originals where available. Check the first week’s posts on a phone, use the proposed schedule as a starting point, and review the first metrics before changing the next cycle. Replace demo records or clear the site’s data before beginning an operational tracker. Only link the public calculator or invite pilot feedback after an appropriate destination is approved and tested.

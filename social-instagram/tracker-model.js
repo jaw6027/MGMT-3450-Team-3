@@ -19,6 +19,10 @@
     return (likes + comments + shares) / views * 100;
   }
 
+  function roundRate(value) {
+    return Math.round(value * 100) / 100;
+  }
+
   function validDate(value) {
     if (typeof value !== 'string' || !/^(?!0000)\d{4}-\d{2}-\d{2}$/.test(value)) return false;
     const parsed = new Date(`${value}T12:00:00Z`);
@@ -104,15 +108,23 @@
   function summarize(posts) {
     const counts = Object.fromEntries(statuses.map(status => [status, posts.filter(post => post.status === status).length]));
     const published = posts.filter(post => post.status === 'Published');
-    const rated = published.filter(post => engagement(post) !== null);
+    const rated = published.map(post => ({ post, rate: engagement(post) })).filter(entry => entry.rate !== null);
     const publishedWithViews = published.filter(post => post.views !== null);
-    const ratedViews = rated.reduce((sum, post) => sum + post.views, 0);
-    const interactions = rated.reduce((sum, post) => sum + post.likes + post.comments + post.shares, 0);
+    const ratedViews = rated.reduce((sum, { post }) => sum + post.views, 0);
+    const interactions = rated.reduce((sum, { post }) => sum + post.likes + post.comments + post.shares, 0);
+    const ranking = rated.map(({ post, rate }) => ({ post, rate: roundRate(rate) }))
+      .sort((a, b) => b.rate - a.rate || a.post.title.localeCompare(b.post.title));
+    let rank = 0;
+    const engagementRanking = ranking.map((entry, index) => {
+      if (entry.rate !== ranking[index - 1]?.rate) rank = index + 1;
+      return { ...entry, rank };
+    });
     return {
       counts, publishedWithViews,
       views: publishedWithViews.reduce((sum, post) => sum + post.views, 0),
       rate: ratedViews ? interactions / ratedViews * 100 : null,
       ratedCount: rated.length,
+      engagementRanking,
     };
   }
 
@@ -135,7 +147,7 @@
     return /^\d{4}-\d{2}$/.test(next) && !next.startsWith('0000') ? next : month;
   }
 
-  const model = { statuses, formats, metrics, storageKey, safeURL, engagement, normalizePost, seedPosts, sortByDate, filterPosts, summarize, monthDays, moveMonth };
+  const model = { statuses, formats, metrics, storageKey, safeURL, engagement, roundRate, normalizePost, seedPosts, sortByDate, filterPosts, summarize, monthDays, moveMonth };
   if (typeof module === 'object' && module.exports) module.exports = model;
   else window.instagramTracker = model;
 })();

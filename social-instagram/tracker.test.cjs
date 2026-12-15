@@ -91,6 +91,25 @@ test('six published samples are labeled and their totals use all four fictional 
   assert.equal(normalizePost({ ...draft, notes: samples[0].notes }, 'legacy', categories).fictionalSample, true);
 });
 
+test('published rankings share ranks at displayed precision and exclude unmeasurable posts', () => {
+  const sample = { status: 'Published', views: 1000, likes: 50, comments: 0, shares: 0 };
+  const posts = [
+    { ...sample, title: 'Zero interactions', likes: 0 },
+    { ...sample, title: 'B post', views: 1001 },
+    { ...sample, title: 'A post' },
+    { ...sample, title: 'No views', views: 0 },
+    { ...sample, title: 'Missing likes', likes: null },
+    { ...sample, title: 'Draft', status: 'Ready', likes: 1000 },
+  ];
+  const { engagementRanking } = summarize(posts);
+  assert.deepEqual(engagementRanking.map(({ post, rate, rank }) => [post.title, rate, rank]), [
+    ['A post', 5, 1],
+    ['B post', 5, 1],
+    ['Zero interactions', 0, 3],
+  ]);
+  assert.deepEqual(summarize(posts.slice(3)).engagementRanking, []);
+});
+
 test('calendar handles Monday starts, month boundaries, and leap days', () => {
   assert.deepEqual(monthDays('2027-02').slice(0, 2), ['2027-02-01', '2027-02-02']);
   assert.deepEqual(monthDays('2027-01').slice(0, 5), ['', '', '', '', '2027-01-01']);
